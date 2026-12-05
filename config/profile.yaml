@@ -1,0 +1,166 @@
+# Edit this file to match your resume.
+# Keep it public-safe: no phone number, email, address, or full resume text.
+# The scorer only needs skills, target titles, experience, and locations.
+
+experience_years: 1
+max_experience_years: 3
+remote_ok: true
+max_age_days: 45
+
+target_titles:
+  - Embedded Software Engineer
+  - Embedded Engineer
+  - Firmware Engineer
+  - Firmware Developer
+  - Electronics Engineer
+  - Hardware Design Engineer
+  - Hardware Engineer
+  - PCB Design Engineer
+  - VLSI Design Engineer
+  - Verification Engineer
+  - Application Engineer
+  - Field Application Engineer
+  - Test Engineer
+  - Hardware Test Engineer
+  - Validation Engineer
+  - Design Verification Engineer
+  - Reliability Engineer
+
+title_keywords:
+  - embedded
+  - firmware
+  - microcontroller
+  - rtos
+  - electronics
+  - hardware
+  - pcb
+  - vlsi
+  - fpga
+  - asic
+  - soc
+  - power electronics
+  - motor control
+  - automotive
+  - semiconductor
+  - test engineer
+  - validation
+  - verification
+  - reliability
+  - characterisation
+  - characterization
+  - analog
+  - digital design
+  - signal processing
+  - rf
+
+preferred_locations:
+  - Bengaluru
+  - Hyderabad
+  - Pune
+  - Chennai
+  - Noida
+  - Gurugram
+  - Mumbai
+  - Ahmedabad
+  - Coimbatore
+  - Kochi
+  - Thiruvananthapuram
+  - Remote
+  - India
+
+skills:
+  core:
+    - Embedded C
+    - C
+    - C++
+    - Microcontroller
+    - STM32
+    - ESP32
+    - ARM Cortex
+    - RTOS
+    - FreeRTOS
+    - UART
+    - SPI
+    - I2C
+    - CAN
+    - GPIO
+    - ADC
+    - PWM
+  nice:
+    - AUTOSAR
+    - Linux
+    - Yocto
+    - Device Driver
+    - Bootloader
+    - PCB
+    - Altium
+    - KiCad
+    - MATLAB
+    - Simulink
+    - Verilog
+    - VHDL
+    - SystemVerilog
+    - FPGA
+    - Python
+    - Git
+    - Debugging
+    - Oscilloscope
+    - Logic Analyzer
+
+domain_keywords:
+  - embedded
+  - firmware
+  - microcontroller
+  - rtos
+  - electronics
+  - hardware
+  - pcb
+  - vlsi
+  - fpga
+  - asic
+  - soc
+  - power electronics
+  - motor control
+  - automotive
+  - semiconductor
+  - iot
+  - sensors
+
+exclude_titles:
+  - Senior
+  - Sr.
+  - Staff
+  - Principal
+  - Lead
+  - Manager
+  - Director
+  - Head
+  - VP
+  - Sales
+  - Marketing
+  - Recruiter
+  - Intern
+  - Internship
+  - Trainee
+
+blacklist_companies: []
+
+dream_companies:
+  - Texas Instruments
+  - Qualcomm
+  - NXP
+  - STMicroelectronics
+  - Bosch
+  - Continental
+  - Medtronic
+  - Micron
+  - Aeva
+  - Alif Semiconductor
+  - Dozee
+
+scoring:
+  alert_threshold: 55
+  strong_threshold: 75
+  llm_top_n: 40
+  llm_weight: 0.7
+  first_run_limit: 10

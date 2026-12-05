@@ -1,0 +1,65 @@
+# Company ATS boards to watch.
+#
+# These were reachable when the scaffold was created, but companies change
+# ATS providers. If a board stops working, remove it or re-run:
+#   python scripts/discover_ats.py https://company.com/careers
+#
+# Add as many as you like. A failing board is logged and skipped.
+# The starter list is small on purpose: add companies you actually care about.
+
+greenhouse:
+  - token: gomotive        # Motive - India + hardware/firmware
+    name: Motive
+  - token: asteralabs      # Astera Labs - Bangalore SoC/IP validation
+    name: Astera Labs
+  - token: graphcore       # Graphcore - Bangalore silicon/embedded
+    name: Graphcore
+  - token: tenstorrent     # Tenstorrent - Bangalore CPU verification/RTL
+    name: Tenstorrent
+
+lever:
+  - slug: aeva             # Aeva - Bangalore LiDAR / embedded
+    name: Aeva
+  - slug: alifsemi         # Alif Semiconductor - MCU / embedded
+    name: Alif Semiconductor
+  - slug: dozee            # Dozee - Indian health-tech firmware
+    name: Dozee
+
+ashby:
+  - slug: quadric          # Quadric - Pune SoC RTL / verification
+    name: Quadric
+  - slug: axelera          # Axelera - edge AI, India-remote FAE roles
+    name: Axelera AI
+  # - slug: company-slug
+
+smartrecruiters: []
+  # - company: CompanyName
+
+# Workday entries are automatically filtered to the India country facet, so
+# one empty search per tenant is enough. Keep max_pages small (each page = 20
+# jobs) because Workday throttles aggressive clients with HTTP 429.
+workday:
+  - tenant: micron
+    wd: wd1
+    site: External
+    name: Micron
+    max_pages: 3
+
+  - tenant: flextronics
+    wd: wd1
+    site: Careers
+    name: Flex
+    max_pages: 2
+
+  - tenant: kla
+    wd: wd1
+    site: Search
+    name: KLA
+    max_pages: 2
+
+  # Verify before enabling (these returned HTTP 422 when scaffolded):
+  # - tenant: qualcomm
+  #   wd: wd5
+  #   site: External
+  #   name: Qualcomm
+  #   max_pages: 2

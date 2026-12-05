@@ -1,0 +1,6 @@
+requests>=2.32.0
+PyYAML>=6.0.2
+beautifulsoup4>=4.12.3
+playwright>=1.49.0
+python-dateutil>=2.9.0.post0
+python-dotenv>=1.0.1

@@ -1,0 +1,35 @@
+# Job-board searches. The runner rotates through these and runs max_searches
+# pairs per run, so every location gets covered over a few days.
+max_searches: 18
+max_pages: 1
+
+sources:
+  ats: true
+  shine: true
+  # Naukri and Foundit are behind Akamai and often return "Access Denied"
+  # from cloud runners. Leave them off until you test them from your network.
+  # An explicit --source naukri / --source foundit flag overrides these toggles
+  # for a single run, but Actions runs without flags, so keep them false here
+  # until they work reliably.
+  naukri: false
+  foundit: false
+
+searches:
+  - keyword: "embedded software engineer"
+    locations: [Bengaluru, Hyderabad, Pune, Chennai, Noida]
+  - keyword: "firmware engineer"
+    locations: [Bengaluru, Hyderabad, Pune, Chennai, Noida]
+  - keyword: "embedded c"
+    locations: [Bengaluru, Hyderabad, Pune, Chennai]
+  - keyword: "electronics engineer"
+    locations: [Bengaluru, Hyderabad, Pune, Chennai]
+  - keyword: "hardware design engineer"
+    locations: [Bengaluru, Hyderabad, Pune, Chennai]
+  - keyword: "pcb design engineer"
+    locations: [Bengaluru, Hyderabad, Pune]
+  - keyword: "vlsi design engineer"
+    locations: [Bengaluru, Hyderabad, Pune]
+  - keyword: "rtos"
+    locations: [Bengaluru, Hyderabad, Pune]
+  - keyword: "power electronics engineer"
+    locations: [Bengaluru, Pune, Chennai]

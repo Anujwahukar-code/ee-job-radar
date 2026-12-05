@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Local secrets
+.env
+
+# Logs / temp
+*.log
+state/*.tmp
+*.png
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
