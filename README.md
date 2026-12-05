@@ -232,7 +232,7 @@ The LLM result is blended with the keyword score (`llm_weight: 0.7`), so one bad
 
 **Workday returns 429.** Workday throttles by IP. The client spaces requests, respects `Retry-After`, and skips a tenant after two failures. If it happens on every run from your machine, rely on the ATS boards that work or run the scan from GitHub Actions, whose IPs are usually less throttled.
 
-**I changed my profile, but nothing new appears.** Every fetched job is marked seen, even if it did not alert. Delete `state/seen.json` (or set it back to `{}`) to rescore from scratch on the next run.
+**I changed my profile, but nothing new appears.** Jobs that pass the hard filters are marked seen, even if they did not alert; jobs that fail the filters are re-checked every run. Delete `state/seen.json` (or set it back to `{}`) to rescore everything from scratch on the next run.
 
 **Indeed/LinkedIn.** They block GitHub runner IPs. This scaffold intentionally does not use them in Actions. Run `JobSpy` locally if you need them.
 

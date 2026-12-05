@@ -215,7 +215,9 @@ def main() -> None:
     else:
         logger.info("No new alerts.")
 
-    state.mark_seen(unique)
+    # Only jobs that reached the scorer are marked seen. Unfiltered jobs stay
+    # eligible, so a profile/age change can surface them on a later run.
+    state.mark_seen(filtered)
     state.prune()
     state.save()
 
