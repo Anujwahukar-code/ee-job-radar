@@ -185,7 +185,12 @@ At ~2,000 tokens per job, 40 jobs/run × 3 runs/day = ~240K tokens/day. That is 
 
 The repo is intended to be **public** so standard GitHub Actions minutes are free. Never commit `.env` or API keys.
 
-1. Push the repo to GitHub.
+1. Push the repo to GitHub (first push only):
+   ```powershell
+   cd C:\Users\HP\Documents\ee-job-radar
+   & "C:\Program Files\Git\cmd\git.exe" push -u origin main
+   ```
+   A Git Credential Manager window opens; sign in to GitHub and approve. If you are on a headless shell, create a classic Personal Access Token with `repo` scope and use it as the password when Git asks.
 2. Go to **Settings → Secrets and variables → Actions**.
 3. Add repository secrets:
    - `TELEGRAM_BOT_TOKEN`
