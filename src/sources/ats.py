@@ -16,6 +16,7 @@ SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": USER_AGENT, "Accept": "application/json"})
 _WORKDAY_LAST_REQUEST = 0.0
 _WORKDAY_INDIA_FACET: dict[tuple[str, str, str], str | None] = {}
+_WORKDAY_BLOCKED = False
 
 
 def _get(url: str, **kwargs: Any) -> requests.Response:
@@ -122,7 +123,9 @@ def smartrecruiters(company: str, company_name: str | None = None) -> Iterator[J
 
 def _workday_post(endpoint: str, payload: dict[str, Any]) -> dict[str, Any]:
     """Workday rate-limits aggressive clients; space calls out and back off on 429."""
-    global _WORKDAY_LAST_REQUEST
+    global _WORKDAY_LAST_REQUEST, _WORKDAY_BLOCKED
+    if _WORKDAY_BLOCKED:
+        raise RuntimeError("Workday is rate-limiting this runner; skipping")
     headers = {"Accept": "application/json", "Content-Type": "application/json"}
     last_response: requests.Response | None = None
 
@@ -145,6 +148,8 @@ def _workday_post(endpoint: str, payload: dict[str, Any]) -> dict[str, Any]:
         return response.json()
 
     if last_response is not None:
+        if last_response.status_code == 429:
+            _WORKDAY_BLOCKED = True
         last_response.raise_for_status()
     raise RuntimeError("Workday request failed without a response")
 
@@ -325,6 +330,11 @@ def fetch_all(companies: dict[str, Any]) -> list[Job]:
             logger.warning("smartrecruiters/%s failed: %s", company, exc)
 
     for entry in companies.get("workday", []):
+        if _WORKDAY_BLOCKED:
+            logger.warning(
+                "workday: skipping remaining tenants after repeated 429s"
+            )
+            break
         if isinstance(entry, str):
             entry = {"tenant": entry, "site": "External", "wd": "wd1"}
         tenant = entry.get("tenant")
