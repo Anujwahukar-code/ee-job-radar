@@ -199,7 +199,7 @@ def main() -> None:
     if args.limit:
         alerts = alerts[: args.limit]
 
-    if first_run and alerts:
+    if first_run and len(alerts) > int(profile.get("scoring", {}).get("first_run_limit", 10)):
         first_limit = int(profile.get("scoring", {}).get("first_run_limit", 10))
         alerts = alerts[:first_limit]
         logger.info("First run: capped alerts to %d", first_limit)
