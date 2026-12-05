@@ -81,7 +81,7 @@ class LLMClient:
                     "name": "gemini",
                     "kind": "gemini",
                     "url": "https://generativelanguage.googleapis.com/v1beta/models",
-                    "model": os.getenv("GEMINI_MODEL", "").strip() or "gemini-2.0-flash",
+                    "model": os.getenv("GEMINI_MODEL", "").strip() or "gemini-2.5-flash",
                     "key": gemini_key,
                 }
             )

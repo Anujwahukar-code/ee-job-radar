@@ -201,7 +201,7 @@ The repo is intended to be **public** so standard GitHub Actions minutes are fre
 4. Optional repository **variables** (not secrets):
    - `GROQ_MODEL` (default `openai/gpt-oss-20b`)
    - `OPENROUTER_MODEL` (default `meta-llama/llama-3.3-70b-instruct:free`)
-   - `GEMINI_MODEL` (default `gemini-2.0-flash`)
+   - `GEMINI_MODEL` (default `gemini-2.5-flash`)
 5. Open the **Actions** tab, select **ee-job-radar**, and click **Run workflow** once to test.
 6. The workflow runs at **08:00, 14:00, and 20:00 IST** and commits `state/seen.json` back to `main` so you do not get duplicate alerts.
 
