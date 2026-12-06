@@ -42,7 +42,7 @@ def _extract_json(text: str) -> dict[str, Any] | None:
 
 
 class LLMClient:
-    """Small OpenAI-compatible client with OpenRouter -> Groq -> Gemini fallback."""
+    """Small OpenAI-compatible client with OpenRouter -> Requesty -> Gemini fallback."""
 
     def __init__(self, cache_path: Path):
         self.cache_path = cache_path
@@ -65,18 +65,18 @@ class LLMClient:
                 }
             )
 
-        groq_key = os.getenv("GROQ_API_KEY", "").strip()
-        if groq_key:
+        requesty_key = os.getenv("REQUESTY_API_KEY", "").strip()
+        if requesty_key:
             self.providers.append(
                 {
-                    "name": "groq",
+                    "name": "requesty",
                     "kind": "openai",
-                    "url": "https://api.groq.com/openai/v1/chat/completions",
-                    "model": os.getenv("GROQ_MODEL", "").strip()
-                    or "openai/gpt-oss-20b",
-                    "key": groq_key,
-                    "json_mode": True,
-                    "max_tokens": 700,
+                    "url": "https://router.requesty.ai/v1/chat/completions",
+                    "model": os.getenv("REQUESTY_MODEL", "").strip()
+                    or "nvidia/nemotron-3-ultra-550b-a55b",
+                    "key": requesty_key,
+                    "json_mode": False,
+                    "max_tokens": 1200,
                 }
             )
 
@@ -174,11 +174,7 @@ Scoring rules:
 
         name = provider["name"]
         model = provider["model"].lower()
-        if name == "groq" and "gpt-oss" in model:
-            payload.pop("max_tokens", None)
-            payload["max_completion_tokens"] = max_tokens
-            payload["reasoning_effort"] = "low"
-        elif "nemotron" in model or "gpt-oss" in model:
+        if "nemotron" in model or "gpt-oss" in model:
             # Reasoning models otherwise burn the whole budget before answering.
             payload["reasoning_effort"] = "low"
 
@@ -188,7 +184,7 @@ Scoring rules:
             "HTTP-Referer": "https://github.com/Anujwahukar-code/ee-job-radar",
             "X-Title": "ee-job-radar",
         }
-        timeout = 90 if name == "openrouter" else 45
+        timeout = 90 if name in {"openrouter", "requesty"} else 45
 
         def post(body: dict[str, Any]) -> requests.Response:
             return requests.post(provider["url"], headers=headers, json=body, timeout=timeout)
@@ -202,11 +198,12 @@ Scoring rules:
                 "does not exist",
                 "not a valid model",
                 "No endpoints found",
+                "Provider and/or model not supported",
             )
         ):
             raise RuntimeError(
                 f"model {provider['model']} is unavailable; clear "
-                f"OPENROUTER_MODEL/GROQ_MODEL or pick a current model "
+                f"OPENROUTER_MODEL/REQUESTY_MODEL or pick a current model "
                 f"(response: {response.text[:300]})"
             )
 

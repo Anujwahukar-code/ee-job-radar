@@ -168,20 +168,22 @@ Recommended order:
 | Provider | Free allowance (check current console) | Role |
 |---|---|---|
 | **OpenRouter** | 50 requests/day on `:free` models (more with credit) | Primary |
-| **Groq** | ~30 RPM, ~1,000 requests/day | Fallback |
+| **Requesty** | 600+ models; Nemotron 3 Ultra is listed at $0 | Fallback |
 | **Gemini** | Free tier for a Flash model | Second fallback |
 
 Add whichever keys you have:
 
 ```env
 OPENROUTER_API_KEY=sk-or-...
-GROQ_API_KEY=gsk_...
+REQUESTY_API_KEY=...
 GEMINI_API_KEY=...
 ```
 
-The default OpenRouter model is `nvidia/nemotron-3-ultra-550b-a55b:free`. Its free endpoint does **not** support `response_format`, so the client detects that on the first call and stops sending JSON mode for the rest of the run. Reasoning is capped with `reasoning_effort: low` so the model answers instead of thinking through the whole token budget.
+The default OpenRouter model is `nvidia/nemotron-3-ultra-550b-a55b:free`. It accepts JSON mode, but if a given model rejects `response_format` the client detects that on the first call and stops sending it for the rest of the run. Reasoning is capped with `reasoning_effort: low` so the model answers instead of thinking through the whole token budget.
 
-OpenRouter `:free` models are capped at roughly **50 requests/day** (1,000/day if you have bought $10 of credit). The default `llm_top_n: 40` plus three runs a day can exceed that; if you see `rate limited`, either lower `llm_top_n` or rely on the Groq fallback, which takes over automatically. Keyword-only alerts continue to work even with no provider available.
+OpenRouter `:free` models are capped at roughly **50 requests/day** (1,000/day if you have bought $10 of credit). The default `llm_top_n: 40` plus three runs a day can exceed that; if you see `rate limited`, the next provider takes over automatically and keyword-only alerts continue to work if all of them fail.
+
+The Requesty fallback uses `nvidia/nemotron-3-ultra-550b-a55b`, the same model as the OpenRouter default but without the `:free` suffix. Requesty lists that model at **$0** in and out, so the 5% service fee is also $0. Its endpoint does not advertise JSON-object mode, so the client skips `response_format` for Requesty and parses the JSON out of the reply. Get current IDs from `https://router.requesty.ai/v1/models`.
 
 ## 6. GitHub Actions setup
 
@@ -197,12 +199,12 @@ The repo is intended to be **public** so standard GitHub Actions minutes are fre
 3. Add repository secrets:
    - `TELEGRAM_BOT_TOKEN`
    - `TELEGRAM_CHAT_ID`
-   - `GROQ_API_KEY` (optional)
    - `OPENROUTER_API_KEY` (optional)
+   - `REQUESTY_API_KEY` (optional)
    - `GEMINI_API_KEY` (optional)
 4. Optional repository **variables** (not secrets):
-   - `GROQ_MODEL` (default `openai/gpt-oss-20b`)
    - `OPENROUTER_MODEL` (default `nvidia/nemotron-3-ultra-550b-a55b:free`)
+   - `REQUESTY_MODEL` (default `nvidia/nemotron-3-ultra-550b-a55b`)
    - `GEMINI_MODEL` (default `gemini-2.5-flash`)
 5. Open the **Actions** tab, select **ee-job-radar**, and click **Run workflow** once to test.
 6. The workflow runs at **08:00, 14:00, and 20:00 IST** and commits `state/seen.json` back to `main` so you do not get duplicate alerts.
@@ -224,7 +226,7 @@ The LLM result is blended with the keyword score (`llm_weight: 0.7`), so one bad
 |---|---|
 | GitHub Actions (public repo) | ₹0 |
 | Telegram Bot API | ₹0 |
-| Groq / OpenRouter / Gemini free tiers | ₹0 |
+| OpenRouter / Requesty / Gemini free tiers | ₹0 |
 | State storage (JSON in repo) | ₹0 |
 | Server / database / domain | ₹0 |
 | **Total** | **₹0/month** |
@@ -245,7 +247,14 @@ The LLM result is blended with the keyword score (`llm_weight: 0.7`), so one bad
 
 **Telegram sends nothing.** The bot must have received at least one message from you. Recheck `TELEGRAM_CHAT_ID` via `getUpdates`. Also check that the workflow has the secrets set.
 
-**Groq returns 400 Bad Request or 404 model_not_found.** Manual workflow runs first execute **Probe LLM**, which scores one synthetic job and prints the result. Check that step first. The log prints the provider's response body. The default model is `openai/gpt-oss-20b`, which Groq still serves; `llama-3.3-70b-versatile` was retired. If you set a `GROQ_MODEL` variable, delete it or point it at a current model from `https://console.groq.com/docs/models`. The client retries without `response_format`, then with a minimal payload, and disables a failing provider for the rest of the run instead of retrying every job.
+**LLM provider fails (400, 404, 429, 402).** Manual workflow runs first execute **Probe LLM**, which scores one synthetic job and prints the provider order and result. Check that step first. The probe lists providers as `openrouter(...), requesty(...), gemini(...)`; the first one that answers wins.
+
+- `404 Provider and/or model not supported` (Requesty) or `404 model_not_found` (OpenRouter): the model ID is stale or misspelled. Verify it against `https://router.requesty.ai/v1/models` or `https://openrouter.ai/models`, then fix or remove the `*_MODEL` variable so the default applies.
+- `401` / `403 Invalid authorization token`: the key is wrong or was saved as a repository **Variable** instead of a **Secret**. The workflow reads keys from `secrets.*` and model names from `vars.*`.
+- `429 rate limited`: OpenRouter's `:free` allowance is exhausted. The next provider takes over; no action needed unless every provider is rate limited.
+- `400` on the first request: the client retries without `response_format`/`reasoning_effort`, then with a minimal payload, and disables that provider for the rest of the run instead of retrying every job.
+
+Keyword-only scoring still works when every provider fails, so alerts are never blocked.
 
 **No new alerts on a re-run.** This is normal. The first run marked every job that passed the filters as seen. The next run only evaluates jobs it has not seen, so a quiet second run is expected.
 
@@ -266,7 +275,7 @@ src/
   main.py            # pipeline
   filter.py          # hard filters + keyword score
   score.py           # LLM rerank
-  llm.py             # OpenRouter -> Groq -> Gemini fallback
+  llm.py             # OpenRouter -> Requesty -> Gemini fallback
   notify.py          # Telegram digest
   state.py           # seen-job dedupe
   sources/
@@ -294,7 +303,7 @@ scripts/
 - [ ] Add GitHub secrets.
 - [ ] Trigger the workflow manually once.
 - [ ] After the first run, check that `state/seen.json` was committed and the next run does not repeat alerts.
-- [ ] Add `GROQ_API_KEY` and confirm the LLM rerank improves the ordering.
+- [ ] Add `OPENROUTER_API_KEY` and confirm the LLM rerank improves the ordering.
 
 ## Disclaimer
 
