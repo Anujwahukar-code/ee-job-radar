@@ -48,6 +48,7 @@ class LLMClient:
         self.cache_path = cache_path
         self.cache = _load_json(cache_path)
         self.providers: list[dict[str, str]] = []
+        self._disabled: set[str] = set()
 
         groq_key = os.getenv("GROQ_API_KEY", "").strip()
         if groq_key:
@@ -56,7 +57,8 @@ class LLMClient:
                     "name": "groq",
                     "kind": "openai",
                     "url": "https://api.groq.com/openai/v1/chat/completions",
-                    "model": os.getenv("GROQ_MODEL", "").strip() or "openai/gpt-oss-20b",
+                    "model": os.getenv("GROQ_MODEL", "").strip()
+                    or "llama-3.3-70b-versatile",
                     "key": groq_key,
                 }
             )
@@ -99,6 +101,8 @@ class LLMClient:
 
         prompt = self._build_prompt(job, profile)
         for provider in self.providers:
+            if provider["name"] in self._disabled:
+                continue
             try:
                 if provider["kind"] == "gemini":
                     result = self._call_gemini(provider, prompt)
@@ -108,7 +112,12 @@ class LLMClient:
                     self.cache[cache_key] = result
                     return result
             except Exception as exc:  # noqa: BLE001 - provider failures should be isolated
-                logger.warning("LLM provider %s failed: %s", provider["name"], exc)
+                logger.warning(
+                    "LLM provider %s failed: %s (disabled for this run)",
+                    provider["name"],
+                    exc,
+                )
+                self._disabled.add(provider["name"])
         return None
 
     def save(self) -> None:
@@ -152,27 +161,58 @@ Scoring rules:
             "model": provider["model"],
             "messages": [{"role": "user", "content": prompt}],
             "temperature": 0.1,
-            "max_tokens": 220,
+            "max_tokens": 400,
             "response_format": {"type": "json_object"},
         }
+        if provider["name"] == "groq" and "gpt-oss" in provider["model"].lower():
+            payload.pop("max_tokens", None)
+            payload["max_completion_tokens"] = 700
+            payload["reasoning_effort"] = "low"
+
         headers = {
             "Authorization": f"Bearer {provider['key']}",
             "Content-Type": "application/json",
             "HTTP-Referer": "https://github.com/Anujwahukar-code/ee-job-radar",
             "X-Title": "ee-job-radar",
         }
-        response = requests.post(provider["url"], headers=headers, json=payload, timeout=45)
 
-        # Some free models reject response_format by name; retry once without it.
-        if response.status_code == 400 and "response_format" in response.text:
-            payload.pop("response_format", None)
-            response = requests.post(provider["url"], headers=headers, json=payload, timeout=45)
+        def post(body: dict[str, Any]) -> requests.Response:
+            return requests.post(provider["url"], headers=headers, json=body, timeout=45)
+
+        response = post(payload)
+
+        # JSON mode is the most common incompatibility with free models.
+        if response.status_code == 400:
+            logger.warning(
+                "LLM %s rejected the JSON-mode request: %s",
+                provider["name"],
+                response.text[:500],
+            )
+            fallback = dict(payload)
+            fallback.pop("response_format", None)
+            response = post(fallback)
+
+        # Last resort: strip optional parameters entirely.
+        if response.status_code == 400:
+            logger.warning(
+                "LLM %s rejected the reduced request: %s",
+                provider["name"],
+                response.text[:500],
+            )
+            response = post(
+                {"model": provider["model"], "messages": payload["messages"]}
+            )
 
         if response.status_code == 429:
             raise RuntimeError("rate limited")
-        response.raise_for_status()
-        content = response.json()["choices"][0]["message"]["content"]
-        return _extract_json(content)
+        if response.status_code >= 400:
+            raise RuntimeError(f"HTTP {response.status_code}: {response.text[:400]}")
+
+        try:
+            content = response.json()["choices"][0]["message"]["content"]
+        except (KeyError, IndexError, TypeError, ValueError) as exc:
+            raise RuntimeError(f"unexpected response shape: {exc}") from exc
+        return _extract_json(content or "")
 
     @staticmethod
     def _call_gemini(provider: dict[str, str], prompt: str) -> dict[str, Any] | None:

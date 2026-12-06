@@ -199,7 +199,7 @@ The repo is intended to be **public** so standard GitHub Actions minutes are fre
    - `OPENROUTER_API_KEY` (optional)
    - `GEMINI_API_KEY` (optional)
 4. Optional repository **variables** (not secrets):
-   - `GROQ_MODEL` (default `openai/gpt-oss-20b`)
+   - `GROQ_MODEL` (default `llama-3.3-70b-versatile`; `openai/gpt-oss-20b` also works)
    - `OPENROUTER_MODEL` (default `meta-llama/llama-3.3-70b-instruct:free`)
    - `GEMINI_MODEL` (default `gemini-2.5-flash`)
 5. Open the **Actions** tab, select **ee-job-radar**, and click **Run workflow** once to test.
@@ -242,6 +242,10 @@ The LLM result is blended with the keyword score (`llm_weight: 0.7`), so one bad
 **Indeed/LinkedIn.** They block GitHub runner IPs. This scaffold intentionally does not use them in Actions. Run `JobSpy` locally if you need them.
 
 **Telegram sends nothing.** The bot must have received at least one message from you. Recheck `TELEGRAM_CHAT_ID` via `getUpdates`. Also check that the workflow has the secrets set.
+
+**Groq returns 400 Bad Request.** The log now prints the provider's response body. The most common causes are a retired model ID or a model that rejects JSON mode. The default is `llama-3.3-70b-versatile`. If you set `GROQ_MODEL` yourself, check the current list at `https://console.groq.com/docs/models`. The client retries without `response_format`, then with a minimal payload, and disables a failing provider for the rest of the run instead of retrying every job.
+
+**No new alerts on a re-run.** This is normal. The first run marked every job that passed the filters as seen. The next run only evaluates jobs it has not seen, so a quiet second run is expected.
 
 **`git` is not recognized on Windows.** Git may be installed but not on PATH. Either add `C:\Program Files\Git\cmd` to PATH, or use the full path:
 
