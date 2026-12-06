@@ -183,7 +183,7 @@ The default OpenRouter model is `nvidia/nemotron-3-ultra-550b-a55b:free`. It acc
 
 OpenRouter `:free` models are capped at roughly **50 requests/day** (1,000/day if you have bought $10 of credit). The default `llm_top_n: 40` plus three runs a day can exceed that; if you see `rate limited`, the next provider takes over automatically and keyword-only alerts continue to work if all of them fail.
 
-The Requesty fallback uses `nvidia/nemotron-3-ultra-550b-a55b`, the same model as the OpenRouter default but without the `:free` suffix. Requesty lists that model at **$0** in and out, so the 5% service fee is also $0. Its endpoint does not advertise JSON-object mode, so the client skips `response_format` for Requesty and parses the JSON out of the reply. Get current IDs from `https://router.requesty.ai/v1/models`.
+The Requesty fallback uses `nemotron-3-ultra-550b-a55b`, the same model as the OpenRouter default but as a Requesty **managed policy** name (no `nvidia/` prefix). Requesty lists that model at **$0** in and out, so the 5% service fee is also $0. The managed name lets Requesty pick the provider; `nvidia/nemotron-3-ultra-550b-a55b` also works and pins NVIDIA. Its endpoint does not advertise JSON-object mode, so the client skips `response_format` for Requesty and parses the JSON out of the reply. Get current IDs from `https://router.requesty.ai/v1/models/managed`.
 
 ## 6. GitHub Actions setup
 
@@ -204,7 +204,7 @@ The repo is intended to be **public** so standard GitHub Actions minutes are fre
    - `GEMINI_API_KEY` (optional)
 4. Optional repository **variables** (not secrets):
    - `OPENROUTER_MODEL` (default `nvidia/nemotron-3-ultra-550b-a55b:free`)
-   - `REQUESTY_MODEL` (default `nvidia/nemotron-3-ultra-550b-a55b`)
+   - `REQUESTY_MODEL` (default `nemotron-3-ultra-550b-a55b`)
    - `GEMINI_MODEL` (default `gemini-2.5-flash`)
 5. Open the **Actions** tab, select **ee-job-radar**, and click **Run workflow** once to test.
 6. The workflow runs at **08:00, 14:00, and 20:00 IST** and commits `state/seen.json` back to `main` so you do not get duplicate alerts.

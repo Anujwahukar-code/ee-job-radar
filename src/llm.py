@@ -73,7 +73,7 @@ class LLMClient:
                     "kind": "openai",
                     "url": "https://router.requesty.ai/v1/chat/completions",
                     "model": os.getenv("REQUESTY_MODEL", "").strip()
-                    or "nvidia/nemotron-3-ultra-550b-a55b",
+                    or "nemotron-3-ultra-550b-a55b",
                     "key": requesty_key,
                     "json_mode": False,
                     "max_tokens": 1200,
