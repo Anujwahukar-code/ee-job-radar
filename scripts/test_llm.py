@@ -24,6 +24,11 @@ def main() -> None:
         print("No LLM keys configured; keyword-only mode is active.")
         return
 
+    print(
+        "Providers in order:",
+        ", ".join(f"{p['name']}({p['model']})" for p in client.providers),
+    )
+
     job = Job(
         source="probe",
         source_id="probe-1",

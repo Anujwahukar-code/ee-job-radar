@@ -167,19 +167,21 @@ Recommended order:
 
 | Provider | Free allowance (check current console) | Role |
 |---|---|---|
-| **Groq** | ~30 RPM, ~1,000 requests/day, ~200K tokens/day | Primary |
-| **OpenRouter** | 20 RPM, 50 requests/day on `:free` models | Fallback |
+| **OpenRouter** | 50 requests/day on `:free` models (more with credit) | Primary |
+| **Groq** | ~30 RPM, ~1,000 requests/day | Fallback |
 | **Gemini** | Free tier for a Flash model | Second fallback |
 
 Add whichever keys you have:
 
 ```env
-GROQ_API_KEY=gsk_...
 OPENROUTER_API_KEY=sk-or-...
+GROQ_API_KEY=gsk_...
 GEMINI_API_KEY=...
 ```
 
-At ~2,000 tokens per job, 40 jobs/run × 3 runs/day = ~240K tokens/day. That is slightly above Groq's free daily token cap, so the default config is conservative: `llm_top_n: 40`, and the runner often scores fewer than 40 new jobs. If you hit 429s, lower `llm_top_n` to 20 or run twice a day. Keyword-only alerts continue to work.
+The default OpenRouter model is `nvidia/nemotron-3-ultra-550b-a55b:free`. Its free endpoint does **not** support `response_format`, so the client detects that on the first call and stops sending JSON mode for the rest of the run. Reasoning is capped with `reasoning_effort: low` so the model answers instead of thinking through the whole token budget.
+
+OpenRouter `:free` models are capped at roughly **50 requests/day** (1,000/day if you have bought $10 of credit). The default `llm_top_n: 40` plus three runs a day can exceed that; if you see `rate limited`, either lower `llm_top_n` or rely on the Groq fallback, which takes over automatically. Keyword-only alerts continue to work even with no provider available.
 
 ## 6. GitHub Actions setup
 
@@ -200,7 +202,7 @@ The repo is intended to be **public** so standard GitHub Actions minutes are fre
    - `GEMINI_API_KEY` (optional)
 4. Optional repository **variables** (not secrets):
    - `GROQ_MODEL` (default `openai/gpt-oss-20b`)
-   - `OPENROUTER_MODEL` (default `meta-llama/llama-3.3-70b-instruct:free`)
+   - `OPENROUTER_MODEL` (default `nvidia/nemotron-3-ultra-550b-a55b:free`)
    - `GEMINI_MODEL` (default `gemini-2.5-flash`)
 5. Open the **Actions** tab, select **ee-job-radar**, and click **Run workflow** once to test.
 6. The workflow runs at **08:00, 14:00, and 20:00 IST** and commits `state/seen.json` back to `main` so you do not get duplicate alerts.
@@ -264,7 +266,7 @@ src/
   main.py            # pipeline
   filter.py          # hard filters + keyword score
   score.py           # LLM rerank
-  llm.py             # Groq -> OpenRouter -> Gemini fallback
+  llm.py             # OpenRouter -> Groq -> Gemini fallback
   notify.py          # Telegram digest
   state.py           # seen-job dedupe
   sources/

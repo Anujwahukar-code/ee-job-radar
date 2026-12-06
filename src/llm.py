@@ -42,13 +42,28 @@ def _extract_json(text: str) -> dict[str, Any] | None:
 
 
 class LLMClient:
-    """Small OpenAI-compatible client with Groq -> OpenRouter -> Gemini fallback."""
+    """Small OpenAI-compatible client with OpenRouter -> Groq -> Gemini fallback."""
 
     def __init__(self, cache_path: Path):
         self.cache_path = cache_path
         self.cache = _load_json(cache_path)
-        self.providers: list[dict[str, str]] = []
+        self.providers: list[dict[str, Any]] = []
         self._disabled: set[str] = set()
+
+        openrouter_key = os.getenv("OPENROUTER_API_KEY", "").strip()
+        if openrouter_key:
+            self.providers.append(
+                {
+                    "name": "openrouter",
+                    "kind": "openai",
+                    "url": "https://openrouter.ai/api/v1/chat/completions",
+                    "model": os.getenv("OPENROUTER_MODEL", "").strip()
+                    or "nvidia/nemotron-3-ultra-550b-a55b:free",
+                    "key": openrouter_key,
+                    "json_mode": True,
+                    "max_tokens": 1200,
+                }
+            )
 
         groq_key = os.getenv("GROQ_API_KEY", "").strip()
         if groq_key:
@@ -60,19 +75,8 @@ class LLMClient:
                     "model": os.getenv("GROQ_MODEL", "").strip()
                     or "openai/gpt-oss-20b",
                     "key": groq_key,
-                }
-            )
-
-        openrouter_key = os.getenv("OPENROUTER_API_KEY", "").strip()
-        if openrouter_key:
-            self.providers.append(
-                {
-                    "name": "openrouter",
-                    "kind": "openai",
-                    "url": "https://openrouter.ai/api/v1/chat/completions",
-                    "model": os.getenv("OPENROUTER_MODEL", "").strip()
-                    or "meta-llama/llama-3.3-70b-instruct:free",
-                    "key": openrouter_key,
+                    "json_mode": True,
+                    "max_tokens": 700,
                 }
             )
 
@@ -156,17 +160,26 @@ Scoring rules:
 """
 
     @staticmethod
-    def _call_openai_compatible(provider: dict[str, str], prompt: str) -> dict[str, Any] | None:
+    def _call_openai_compatible(provider: dict[str, Any], prompt: str) -> dict[str, Any] | None:
+        messages = [{"role": "user", "content": prompt}]
+        max_tokens = int(provider.get("max_tokens", 500))
         payload: dict[str, Any] = {
             "model": provider["model"],
-            "messages": [{"role": "user", "content": prompt}],
+            "messages": messages,
             "temperature": 0.1,
-            "max_tokens": 400,
-            "response_format": {"type": "json_object"},
+            "max_tokens": max_tokens,
         }
-        if provider["name"] == "groq" and "gpt-oss" in provider["model"].lower():
+        if provider.get("json_mode", True):
+            payload["response_format"] = {"type": "json_object"}
+
+        name = provider["name"]
+        model = provider["model"].lower()
+        if name == "groq" and "gpt-oss" in model:
             payload.pop("max_tokens", None)
-            payload["max_completion_tokens"] = 700
+            payload["max_completion_tokens"] = max_tokens
+            payload["reasoning_effort"] = "low"
+        elif "nemotron" in model or "gpt-oss" in model:
+            # Reasoning models otherwise burn the whole budget before answering.
             payload["reasoning_effort"] = "low"
 
         headers = {
@@ -175,41 +188,49 @@ Scoring rules:
             "HTTP-Referer": "https://github.com/Anujwahukar-code/ee-job-radar",
             "X-Title": "ee-job-radar",
         }
+        timeout = 90 if name == "openrouter" else 45
 
         def post(body: dict[str, Any]) -> requests.Response:
-            return requests.post(provider["url"], headers=headers, json=body, timeout=45)
+            return requests.post(provider["url"], headers=headers, json=body, timeout=timeout)
 
         response = post(payload)
 
-        if response.status_code >= 400 and (
-            "model_not_found" in response.text or "does not exist" in response.text
+        if response.status_code >= 400 and any(
+            marker in response.text
+            for marker in (
+                "model_not_found",
+                "does not exist",
+                "not a valid model",
+                "No endpoints found",
+            )
         ):
             raise RuntimeError(
-                f"model {provider['model']} is unavailable; clear GROQ_MODEL/OPENROUTER_MODEL "
-                f"or pick a current model (response: {response.text[:300]})"
+                f"model {provider['model']} is unavailable; clear "
+                f"OPENROUTER_MODEL/GROQ_MODEL or pick a current model "
+                f"(response: {response.text[:300]})"
             )
 
-        # JSON mode is the most common incompatibility with free models.
+        # Free models often reject JSON mode, reasoning_effort, or extra params.
         if response.status_code == 400:
             logger.warning(
-                "LLM %s rejected the JSON-mode request: %s",
-                provider["name"],
+                "LLM %s rejected the full request: %s",
+                name,
                 response.text[:500],
             )
             fallback = dict(payload)
             fallback.pop("response_format", None)
+            fallback.pop("reasoning_effort", None)
+            provider["json_mode"] = False
             response = post(fallback)
 
         # Last resort: strip optional parameters entirely.
         if response.status_code == 400:
             logger.warning(
                 "LLM %s rejected the reduced request: %s",
-                provider["name"],
+                name,
                 response.text[:500],
             )
-            response = post(
-                {"model": provider["model"], "messages": payload["messages"]}
-            )
+            response = post({"model": provider["model"], "messages": messages})
 
         if response.status_code == 429:
             raise RuntimeError("rate limited")
@@ -217,10 +238,15 @@ Scoring rules:
             raise RuntimeError(f"HTTP {response.status_code}: {response.text[:400]}")
 
         try:
-            content = response.json()["choices"][0]["message"]["content"]
+            message = response.json()["choices"][0]["message"]
         except (KeyError, IndexError, TypeError, ValueError) as exc:
             raise RuntimeError(f"unexpected response shape: {exc}") from exc
-        return _extract_json(content or "")
+
+        content = message.get("content") or ""
+        result = _extract_json(content)
+        if result is None and message.get("reasoning"):
+            result = _extract_json(message["reasoning"] or "")
+        return result
 
     @staticmethod
     def _call_gemini(provider: dict[str, str], prompt: str) -> dict[str, Any] | None:
@@ -232,11 +258,11 @@ Scoring rules:
                 "contents": [{"parts": [{"text": prompt}]}],
                 "generationConfig": {
                     "temperature": 0.1,
-                    "maxOutputTokens": 220,
+                    "maxOutputTokens": 800,
                     "responseMimeType": "application/json",
                 },
             },
-            timeout=45,
+            timeout=75,
         )
         if response.status_code == 429:
             raise RuntimeError("rate limited")
