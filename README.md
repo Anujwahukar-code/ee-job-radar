@@ -243,7 +243,7 @@ The LLM result is blended with the keyword score (`llm_weight: 0.7`), so one bad
 
 **Telegram sends nothing.** The bot must have received at least one message from you. Recheck `TELEGRAM_CHAT_ID` via `getUpdates`. Also check that the workflow has the secrets set.
 
-**Groq returns 400 Bad Request.** The log now prints the provider's response body. The most common causes are a retired model ID or a model that rejects JSON mode. The default is `llama-3.3-70b-versatile`. If you set `GROQ_MODEL` yourself, check the current list at `https://console.groq.com/docs/models`. The client retries without `response_format`, then with a minimal payload, and disables a failing provider for the rest of the run instead of retrying every job.
+**Groq returns 400 Bad Request.** Manual workflow runs first execute **Probe LLM**, which scores one synthetic job and prints the result. Check that step first. The log also prints the provider's response body. The most common causes are a retired model ID or a model that rejects JSON mode. The default is `llama-3.3-70b-versatile`. If you set `GROQ_MODEL` yourself, check the current list at `https://console.groq.com/docs/models`. The client retries without `response_format`, then with a minimal payload, and disables a failing provider for the rest of the run instead of retrying every job.
 
 **No new alerts on a re-run.** This is normal. The first run marked every job that passed the filters as seen. The next run only evaluates jobs it has not seen, so a quiet second run is expected.
 
@@ -275,6 +275,7 @@ src/
 scripts/
   discover_ats.py    # find a company's ATS + YAML snippet
   smoke_test.py      # offline sanity check
+  test_llm.py        # one-shot LLM key probe
 .github/workflows/
   scan.yml           # scheduled GitHub Actions run
 ```
