@@ -77,8 +77,6 @@ skills:
     - STM32
     - ESP32
     - ARM Cortex
-    - RTOS
-    - FreeRTOS
     - UART
     - SPI
     - I2C
