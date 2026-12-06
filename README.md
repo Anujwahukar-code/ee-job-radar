@@ -199,7 +199,7 @@ The repo is intended to be **public** so standard GitHub Actions minutes are fre
    - `OPENROUTER_API_KEY` (optional)
    - `GEMINI_API_KEY` (optional)
 4. Optional repository **variables** (not secrets):
-   - `GROQ_MODEL` (default `llama-3.3-70b-versatile`; `openai/gpt-oss-20b` also works)
+   - `GROQ_MODEL` (default `openai/gpt-oss-20b`)
    - `OPENROUTER_MODEL` (default `meta-llama/llama-3.3-70b-instruct:free`)
    - `GEMINI_MODEL` (default `gemini-2.5-flash`)
 5. Open the **Actions** tab, select **ee-job-radar**, and click **Run workflow** once to test.
@@ -243,7 +243,7 @@ The LLM result is blended with the keyword score (`llm_weight: 0.7`), so one bad
 
 **Telegram sends nothing.** The bot must have received at least one message from you. Recheck `TELEGRAM_CHAT_ID` via `getUpdates`. Also check that the workflow has the secrets set.
 
-**Groq returns 400 Bad Request.** Manual workflow runs first execute **Probe LLM**, which scores one synthetic job and prints the result. Check that step first. The log also prints the provider's response body. The most common causes are a retired model ID or a model that rejects JSON mode. The default is `llama-3.3-70b-versatile`. If you set `GROQ_MODEL` yourself, check the current list at `https://console.groq.com/docs/models`. The client retries without `response_format`, then with a minimal payload, and disables a failing provider for the rest of the run instead of retrying every job.
+**Groq returns 400 Bad Request or 404 model_not_found.** Manual workflow runs first execute **Probe LLM**, which scores one synthetic job and prints the result. Check that step first. The log prints the provider's response body. The default model is `openai/gpt-oss-20b`, which Groq still serves; `llama-3.3-70b-versatile` was retired. If you set a `GROQ_MODEL` variable, delete it or point it at a current model from `https://console.groq.com/docs/models`. The client retries without `response_format`, then with a minimal payload, and disables a failing provider for the rest of the run instead of retrying every job.
 
 **No new alerts on a re-run.** This is normal. The first run marked every job that passed the filters as seen. The next run only evaluates jobs it has not seen, so a quiet second run is expected.
 

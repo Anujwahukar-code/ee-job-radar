@@ -58,7 +58,7 @@ class LLMClient:
                     "kind": "openai",
                     "url": "https://api.groq.com/openai/v1/chat/completions",
                     "model": os.getenv("GROQ_MODEL", "").strip()
-                    or "llama-3.3-70b-versatile",
+                    or "openai/gpt-oss-20b",
                     "key": groq_key,
                 }
             )
@@ -180,6 +180,14 @@ Scoring rules:
             return requests.post(provider["url"], headers=headers, json=body, timeout=45)
 
         response = post(payload)
+
+        if response.status_code >= 400 and (
+            "model_not_found" in response.text or "does not exist" in response.text
+        ):
+            raise RuntimeError(
+                f"model {provider['model']} is unavailable; clear GROQ_MODEL/OPENROUTER_MODEL "
+                f"or pick a current model (response: {response.text[:300]})"
+            )
 
         # JSON mode is the most common incompatibility with free models.
         if response.status_code == 400:

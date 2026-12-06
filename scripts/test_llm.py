@@ -40,8 +40,9 @@ def main() -> None:
 
     result = client.rerank(job, profile)
     if not result:
-        print("LLM probe failed for every configured provider. See the warnings above.")
-        raise SystemExit(1)
+        print("LLM probe FAILED for every configured provider. See the warnings above.")
+        print("Keyword-only scoring still works, so alerts are not blocked.")
+        return
 
     print("LLM probe OK:", result)
 
