@@ -1,1 +1,565 @@
-{}
+{
+  "d8f7798d6dc71b72dc95f3a509fafefea5750e710fa3f08df476f937e17cc138": {
+    "score": 75,
+    "matched": [
+      "Embedded C",
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "missing": [],
+    "reason": "Experience requirement (2-6 years) exceeds candidate's 1 year."
+  },
+  "c352c287cc5f23bb2e057efcd24bf566aef0da4ab81c2d27c8ba70c52e7054f9": {
+    "score": 65,
+    "matched": [
+      "Microcontrollers",
+      "PCB Design"
+    ],
+    "missing": [
+      "Digital Circuit Design",
+      "Mixed Signal Design",
+      "3-7 years experience"
+    ],
+    "reason": "Partial skill match with experience gap."
+  },
+  "f171effbcbcc3e259e6609efe0329fdcbe0991c1443199a6ddd78b73ba3baaaa": {
+    "score": 75,
+    "matched": [
+      "Microcontroller",
+      "Debugging",
+      "MATLAB",
+      "Simulink",
+      "PCB",
+      "Altium",
+      "KiCad"
+    ],
+    "missing": [
+      "Signal Generators",
+      "Circuit Simulation"
+    ],
+    "reason": "Role matches embedded/electronics hardware with microcontroller and debugging experience, but lacks explicit signal generator and circuit simulation expertise."
+  },
+  "300df78b4fb2838d9f80a8f365d2a6b4eb490bbae3207fa37d9316c69fdb49c6": {
+    "score": 70,
+    "matched": [
+      "C",
+      "C++",
+      "Linux"
+    ],
+    "missing": [
+      "Embedded Linux",
+      "Linux Kernel"
+    ],
+    "reason": "Candidate matches core languages but lacks explicit Embedded Linux and Linux Kernel experience required by the role."
+  },
+  "748d073574d81b98259eb2650e62c973cb2a5b2b708549ffd872a189cb8c95f2": {
+    "score": 40,
+    "matched": [
+      "C",
+      "Python"
+    ],
+    "missing": [
+      "RTOS",
+      "Linux",
+      "3-7 years experience"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; missing RTOS and Linux expertise."
+  },
+  "d5a10f49f5da48bd1f5f437c62a4108a15a83e4087f1d6b2c396bb97465a02be": {
+    "score": 70,
+    "matched": [
+      "Microcontroller"
+    ],
+    "missing": [
+      "Power electronics design",
+      "FreeRTOS",
+      "RTOS"
+    ],
+    "reason": "Role matches target titles and location, but candidate lacks power electronics design and RTOS experience."
+  },
+  "ee5b2cf0b7b9030e2c532d7dcb5d64a75bcd62c661e07d3e50758b8c8be61750": {
+    "score": 70,
+    "matched": [
+      "PCB design",
+      "Altium",
+      "KiCad"
+    ],
+    "missing": [
+      "component selection",
+      "design review",
+      "technical communication"
+    ],
+    "reason": "Hardware-focused role matches candidate's PCB design interest but lacks embedded firmware requirements."
+  },
+  "5b3fee065b86752a0965560c2a13be29e5a78fde9f42752418a24a8180cce23c": {
+    "score": 75,
+    "matched": [
+      "Firmware",
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "Linux",
+      "Device Driver",
+      "Bootloader"
+    ],
+    "missing": [
+      "BSP"
+    ],
+    "reason": "Strong alignment with firmware and microcontroller skills, but lacks explicit BSP experience required by the role."
+  },
+  "30653206b86abd861b6b2d3bd882885b01a42d22396249c031c30610fdde790c": {
+    "score": 90,
+    "matched": [
+      "Embedded C",
+      "C",
+      "UART"
+    ],
+    "missing": [
+      "Keil C"
+    ],
+    "reason": "Role matches candidate's embedded software focus, experience range, and preferred location with strong core skill overlap."
+  },
+  "4a517a23b280393f710508780bcb88e02d5e0392630b05c1be9d376f7abc7435": {
+    "score": 65,
+    "matched": [
+      "Testing",
+      "Data Analysis",
+      "Root Cause Analysis",
+      "Debugging",
+      "Oscilloscope",
+      "Logic Analyzer",
+      "Python",
+      "MATLAB"
+    ],
+    "missing": [
+      "Power Electronics"
+    ],
+    "reason": "Candidate's embedded firmware background partially aligns with test role but lacks core power electronics experience."
+  },
+  "7506ded7fbad88a5fa828432fbc8cee0cb248d36131c0ec26532a2a258af42db": {
+    "score": 65,
+    "matched": [
+      "UART",
+      "Debugging"
+    ],
+    "missing": [
+      "hardware testing",
+      "validation",
+      "2-6 years experience"
+    ],
+    "reason": "Experience requirement (2-6 years) exceeds candidate's 1 year; core skills partially match (UART, debugging) but hardware testing/validation not explicitly in profile."
+  },
+  "b57b8cd5884bb1102d27ee2c63ad548baf0770b6af9e0a2d5f2212e9e958dc57": {
+    "score": 30,
+    "matched": [
+      "Location: Bengaluru"
+    ],
+    "missing": [
+      "3-7 years experience required",
+      "Board bringup",
+      "Hardware debugging",
+      "Assembly",
+      "Validation"
+    ],
+    "reason": "Experience gap and skill mismatch: role requires senior hardware board bringup experience, candidate has 1 year firmware background."
+  },
+  "7dda3bf63b5ba00ede47ebab27b0c8513177f4e170b0014eae5ff7814aff7795": {
+    "score": 75,
+    "matched": [
+      "Embedded C",
+      "C++"
+    ],
+    "missing": [
+      "Linux kernel",
+      "system programming",
+      "OpenEmbedded"
+    ],
+    "reason": "Good match for embedded Linux role but missing specific Linux kernel and OpenEmbedded experience."
+  },
+  "f0b51cb71b6e96ca00bfc97f77765ef69f146bdd600a143e00ae4daefbc2dc4e": {
+    "score": 65,
+    "matched": [
+      "Microcontrollers",
+      "Python"
+    ],
+    "missing": [
+      "Raspberry Pi",
+      "embedded Linux",
+      "2-6 years experience"
+    ],
+    "reason": "Candidate has microcontroller and Python skills but lacks Raspberry Pi and embedded Linux experience, and has only 1 year vs required 2-6 years."
+  },
+  "d8b3bff48efbd952b41ec88412a706ffcadccdd7d45ae273a4d8dfde0132ac22": {
+    "score": 20,
+    "matched": [
+      "Location: Bengaluru",
+      "Experience range: 1-5 years"
+    ],
+    "missing": [
+      "Embedded C",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "PCB design",
+      "Altium",
+      "KiCad"
+    ],
+    "reason": "Job appears to be IT hardware support, not embedded hardware design; core embedded skills not required."
+  },
+  "f89651745819207cdde189be057703ebef5adb91200157da1fa1f530b6b08fde": {
+    "score": 10,
+    "matched": [],
+    "missing": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM"
+    ],
+    "reason": "Role is IT hardware support (desktop/laptop/printer troubleshooting), not embedded/electronics design."
+  },
+  "ccfaea96af18bea6a912ef2a2fca37df3ee27d2a3c387145de3dc8b1b1e42634": {
+    "score": 55,
+    "matched": [
+      "Pune location",
+      "Hardware Engineer title",
+      "PCB design (nice-to-have)"
+    ],
+    "missing": [
+      "2-5 years experience (candidate has 1 year)",
+      "Display design expertise",
+      "Hardware design core skills (schematic, layout)"
+    ],
+    "reason": "Role requires more experience and display design skills not in candidate profile."
+  },
+  "af78c2fb603cf9d5a2030c4467bb6b78ddbe254214321ac1a19ad1f8f2b43ac7": {
+    "score": 75,
+    "matched": [
+      "Embedded Systems",
+      "Microcontrollers"
+    ],
+    "missing": [
+      "Arduino",
+      "Raspberry Pi"
+    ],
+    "reason": "Role matches embedded focus and location, but requires Arduino/Raspberry Pi not in candidate's core skills."
+  },
+  "2ec9dfdca9d18640e217ec054437dd6be035d3e6c0654a56bd2d492db2245a1e": {
+    "score": 55,
+    "matched": [
+      "Verilog",
+      "SystemVerilog"
+    ],
+    "missing": [
+      "RTL Design",
+      "ASIC Design"
+    ],
+    "reason": "Candidate has HDL skills as nice-to-have but core embedded software experience does not align with RTL design role."
+  },
+  "794eea2a37a4d7bcfa251b1f04ebb2c9c197299fbdc8f447cb6d4adaa65e9068": {
+    "score": 70,
+    "matched": [
+      "C",
+      "C++",
+      "embedded systems",
+      "debugging"
+    ],
+    "missing": [
+      "3-7 years experience"
+    ],
+    "reason": "Role requires 3-7 years experience, candidate has 1 year."
+  },
+  "b5e175e5d771ffa1278eb661b34ee86a5059ddeecd94f01d44d096d1ea4ecbfe": {
+    "score": 70,
+    "matched": [
+      "Embedded C",
+      "Python",
+      "C",
+      "C++"
+    ],
+    "missing": [
+      "TI microcontroller experience",
+      "Flash memory expertise",
+      "2+ years experience"
+    ],
+    "reason": "Role matches embedded firmware but requires more experience and TI/Flash memory expertise."
+  },
+  "571e3335a4c7351586b6271a5ee28d9cbd173e4fd61dbd72c17ac1a54b6bcc12": {
+    "score": 60,
+    "matched": [
+      "C",
+      "C++",
+      "Python",
+      "Noida"
+    ],
+    "missing": [
+      "Encryption",
+      "Camera Driver and Pipeline",
+      "2-6 years experience"
+    ],
+    "reason": "Role requires 2-6 years experience and camera driver specialization; candidate has 1 year experience but matches core C/C++/Python skills and location."
+  },
+  "8a0e521abb41e139d7d76496309886e932dde27bcb1da0f614b83660101d9d12": {
+    "score": 30,
+    "matched": [
+      "C",
+      "C++"
+    ],
+    "missing": [
+      "3-7 years experience",
+      "Embedded microcontroller experience",
+      "Peripheral interfaces (UART, SPI, I2C, CAN)",
+      "Data Structures",
+      "Algorithms"
+    ],
+    "reason": "Senior role requires 3-7 years experience and embedded-specific skills not fully matched."
+  },
+  "1086d158e2cf259035f0ee2e69c6281cefd0226e44d4a38038ab1061a4952d1b": {
+    "score": 65,
+    "matched": [
+      "communication protocols (UART, SPI, I2C, CAN)",
+      "peripherals (GPIO, ADC, PWM)",
+      "microcontroller experience (STM32, ESP32, ARM Cortex)",
+      "Embedded C, C, C++"
+    ],
+    "missing": [
+      "RTOS experience",
+      "embedded Linux experience",
+      "2+ years experience (candidate has 1 year)"
+    ],
+    "reason": "Candidate matches core embedded skills but lacks required RTOS and embedded Linux experience, and has only 1 year vs 2-6 years required."
+  },
+  "1ee5349aef060c29210e19f88eece68d9105306055e2b84741b508d434d8d69a": {
+    "score": 70,
+    "matched": [
+      "PCB designs"
+    ],
+    "missing": [
+      "hardware testing",
+      "hardware components",
+      "schematics"
+    ],
+    "reason": "Role matches target title and location, but core firmware skills don't align with hardware design requirements."
+  },
+  "e2e7ab549e52ab462cd1ae621aaf4c67e6fe302f05862caa3615ced0ff4e8eec": {
+    "score": 70,
+    "matched": [
+      "hardware validation",
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "Debugging",
+      "Oscilloscope",
+      "Logic Analyzer"
+    ],
+    "missing": [
+      "validation reports",
+      "Battery Management Systems",
+      "power electronics"
+    ],
+    "reason": "Role aligns with hardware validation and core embedded skills, but candidate lacks specific BMS and power electronics experience."
+  },
+  "137c83e57bd8ab468109bd5bb50121da24791db2f63dcf6539f254dcf15f8497": {
+    "score": 88,
+    "matched": [
+      "C",
+      "C++",
+      "Embedded Systems",
+      "Microcontroller",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM"
+    ],
+    "missing": [
+      "RTOS",
+      "Audio Processing"
+    ],
+    "reason": "Good match for embedded software role with core C/C++ skills, but lacks explicit RTOS and audio experience."
+  },
+  "cc6d5cbe020b1ea984c5c08d4e0629800eb6dd31dc3dd82ee554569d5c135f9b": {
+    "score": 20,
+    "matched": [
+      "hardware"
+    ],
+    "missing": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "PCB",
+      "Altium",
+      "KiCad",
+      "networking"
+    ],
+    "reason": "Role is IT hardware/networking support, not embedded/electronics hardware design; minimal skill overlap."
+  },
+  "1441e39bde280feb95bd7076a4e6a85e3572808833f25b7c8e6fcf52252be849": {
+    "score": 55,
+    "matched": [
+      "Hardware Engineer title",
+      "Hyderabad location"
+    ],
+    "missing": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "PCB",
+      "Altium",
+      "KiCad",
+      "MATLAB",
+      "Simulink",
+      "Verilog",
+      "VHDL",
+      "SystemVerilog",
+      "FPGA",
+      "Python",
+      "Git",
+      "Debugging",
+      "Oscilloscope",
+      "Logic Analyzer"
+    ],
+    "reason": "Job description lacks detail on required skills; only title and location match."
+  },
+  "3c8e599c76321d830c0fae3be54d8017565a9b91cf82872500722187a80a9958": {
+    "score": 70,
+    "matched": [
+      "SPI"
+    ],
+    "missing": [
+      "Regression Testing",
+      "Integration Testing",
+      "System Testing"
+    ],
+    "reason": "Embedded testing role matches target titles and location, but lacks specific testing skills."
+  },
+  "841ccebd9c76ef5f8d50e54fc42c02fe7c368adf89df82528667565029a9f6dd": {
+    "score": 75,
+    "matched": [
+      "Embedded C",
+      "Microcontroller development boards"
+    ],
+    "missing": [
+      "Arduino",
+      "assembly language"
+    ],
+    "reason": "Candidate has Embedded C and microcontroller board experience but lacks Arduino and assembly language required by the role."
+  },
+  "7a95806de963bbd70375fe0503de753e4c2ed0f68b9059b968192d12db9b91e3": {
+    "score": 5,
+    "matched": [],
+    "missing": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "AUTOSAR",
+      "Linux",
+      "Yocto",
+      "Device Driver",
+      "Bootloader",
+      "PCB",
+      "Altium",
+      "KiCad",
+      "MATLAB",
+      "Simulink",
+      "Verilog",
+      "VHDL",
+      "SystemVerilog",
+      "FPGA",
+      "Python",
+      "Git",
+      "Debugging",
+      "Oscilloscope",
+      "Logic Analyzer"
+    ],
+    "reason": "Role is a legal/commercial counsel position in Europe, not an embedded engineering role in India."
+  },
+  "971e20da1873ab045ce18c9ad7bfeeaf84493d9b315ff27e50054a4534688b01": {
+    "score": 35,
+    "matched": [
+      "Linux",
+      "Debugging"
+    ],
+    "missing": [
+      "Android",
+      "Linux Kernel Configuration",
+      "Kernel Building",
+      "Debug trace logs"
+    ],
+    "reason": "Experience and skill mismatch: requires 2-6 years and Linux kernel/Android expertise."
+  }
+}
