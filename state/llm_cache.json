@@ -833,5 +833,265 @@
       "PWM"
     ],
     "reason": "Role is a repair technician position, not an embedded/hardware engineering development role matching candidate's core skills."
+  },
+  "b3d4d7f67d98187ec7181d7d2c5d0af9b1734a38edaed38db6b933279ef3d2ec": {
+    "score": 65,
+    "matched": [
+      "Embedded C",
+      "PCB"
+    ],
+    "missing": [
+      "Hardware Design",
+      "PCB Designing",
+      "Circuit Designing"
+    ],
+    "reason": "Partial skill match with experience gap; candidate has embedded C and PCB basics but lacks core hardware design experience."
+  },
+  "8ef8c0ef8fc61fd87610fa460f88b89aea777d8afd4aa7328e93a0d1398a3410": {
+    "score": 55,
+    "matched": [
+      "Microcontroller",
+      "C",
+      "C++"
+    ],
+    "missing": [
+      "Board Bringup",
+      "3-7 years experience"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year."
+  },
+  "fe4e9483fd97b1e6f213c373b93a8190d2140afcb1f65b495d2335635d7c0153": {
+    "score": 55,
+    "matched": [
+      "PCB",
+      "Altium Designer"
+    ],
+    "missing": [
+      "Hardware Design",
+      "Circuit Design",
+      "Schematic",
+      "2-6 years experience"
+    ],
+    "reason": "Role requires 2-6 years experience and deeper hardware design skills; candidate has 1 year and PCB/Altium as nice-to-have only."
+  },
+  "dce1b3550fef2533a607a478b079c398cf554406b7c66de8d6eb3613fc03a088": {
+    "score": 35,
+    "matched": [
+      "C",
+      "Python",
+      "Linux"
+    ],
+    "missing": [
+      "RTOS",
+      "3-7 years experience"
+    ],
+    "reason": "Candidate has only 1 year experience vs 3-7 required, and lacks RTOS expertise."
+  },
+  "7d2dca65efa81ea09d0faa34a4654eec4282b492134d25d5ff67eb3ab1edbbc5": {
+    "score": 65,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "ARM Cortex",
+      "Linux",
+      "Device Driver",
+      "Bootloader"
+    ],
+    "missing": [
+      "Embedded Linux",
+      "BSP"
+    ],
+    "reason": "Role requires Embedded Linux and BSP experience not in candidate's core skills, though nice-to-have exposure exists."
+  },
+  "6e96b1069a71f23db36c63ff521b346b18c929e861f0212f7f1f7c2da8f1738d": {
+    "score": 90,
+    "matched": [
+      "Firmware",
+      "Embedded Linux",
+      "drivers",
+      "BSP",
+      "Embedded C",
+      "C",
+      "Microcontroller",
+      "ARM Cortex"
+    ],
+    "missing": [],
+    "reason": "Strong match for embedded firmware role with required Linux, drivers, BSP skills and preferred location."
+  },
+  "0bcc834b21ed42f385d90d6458dfda4f3f54ecac57d767a88b1dba42ef33bcfd": {
+    "score": 30,
+    "matched": [
+      "Electronics Engineer",
+      "Pune"
+    ],
+    "missing": [
+      "Embedded C",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "PCB Design",
+      "VLSI",
+      "Verification",
+      "Firmware"
+    ],
+    "reason": "Generic electronics role with no embedded/hardware skill requirements mentioned."
+  },
+  "8c6c5cfc21102eee58c3e879db356e6b44fa15d24866582e218f935ec40ccf6b": {
+    "score": 78,
+    "matched": [
+      "Embedded C",
+      "C++",
+      "Linux",
+      "PCB"
+    ],
+    "missing": [
+      "Arduino",
+      "Raspberry Pi"
+    ],
+    "reason": "Good match for embedded role with core Embedded C and PCB skills, but lacks explicit Arduino and Raspberry Pi experience."
+  },
+  "ca3f73df7c66ef83136fe2553c19d774e6d10744bb56cbdb5e57f5ea5b320900": {
+    "score": 55,
+    "matched": [
+      "ARM"
+    ],
+    "missing": [
+      "PIC",
+      "AVR",
+      "soldering",
+      "2-6 years experience"
+    ],
+    "reason": "Partial skill match (ARM only), experience requirement higher than candidate's 1 year."
+  },
+  "3b4d5603936e0aa7e21e1f056f59533400cbf14e7c3fa7794488261ed888c191": {
+    "score": 55,
+    "matched": [
+      "Embedded C",
+      "C",
+      "Firmware",
+      "Microcontroller"
+    ],
+    "missing": [
+      "3-7 years experience",
+      "Agile methodologies"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year."
+  },
+  "9b46efd91765d5bfddc463dff58ebceb9cd4fa4ff520db06096fe4eb92e90aef": {
+    "score": 55,
+    "matched": [
+      "Embedded C",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "AUTOSAR"
+    ],
+    "missing": [
+      "3-7 years experience",
+      "diagnostics",
+      "power management",
+      "deep AUTOSAR experience"
+    ],
+    "reason": "Candidate has 1 year experience vs 3-7 required; AUTOSAR listed as nice-to-have not core."
+  },
+  "26c0dfd81a883d47bbd7e1b11e3f05d1b264c171cf1cf08f1d2ae048a31a17fc": {
+    "score": 35,
+    "matched": [
+      "C",
+      "Embedded C",
+      "C++"
+    ],
+    "missing": [
+      "RAS",
+      "memory subsystem initialization",
+      "3-7 years experience"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; missing memory subsystem and RAS expertise."
+  },
+  "906e41ab6350128e23caaad9ce80f603776e8ac8c977f3ff405ab88064d839f2": {
+    "score": 15,
+    "matched": [
+      "PCB"
+    ],
+    "missing": [
+      "Soldering",
+      "Capacitors",
+      "Chipset",
+      "PCB Assembly",
+      "2-6 years experience"
+    ],
+    "reason": "Job is a PCB assembly/soldering technician role, not an embedded firmware/software engineering position."
+  },
+  "36f159650979e097618af660b22403f81ec7b7e43d0c41083dd912513e67c541": {
+    "score": 55,
+    "matched": [
+      "PCB design"
+    ],
+    "missing": [
+      "Electrical Engineering",
+      "System Architecture",
+      "Circuit Design"
+    ],
+    "reason": "Candidate has PCB design skill but lacks required electrical engineering, system architecture, and circuit design experience; also experience level is below requirement."
+  },
+  "672251dc1e674695a1508ef532a8bb59d983c4a4509e0c445a22af19d59a5217": {
+    "score": 85,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM"
+    ],
+    "missing": [
+      "Arduino"
+    ],
+    "reason": "Good match for firmware role with strong microcontroller and peripheral experience; missing explicit Arduino but skills transferable."
+  },
+  "51911539a1b3ceac777e327244d2f0191a4112a5f0b236775681cfd7b7c152bb": {
+    "score": 15,
+    "matched": [
+      "PCB"
+    ],
+    "missing": [
+      "Soldering",
+      "Manual Soldering",
+      "Capacitors",
+      "Chipset"
+    ],
+    "reason": "Role is a PCB assembly technician requiring manual soldering, not an embedded/hardware engineering position."
+  },
+  "6ab8ad8e4527c2926374c34170788fd8cf6e73c7db04bdd484c5bad7f34f8f6f": {
+    "score": 65,
+    "matched": [
+      "embedded systems",
+      "Python"
+    ],
+    "missing": [
+      "machine learning",
+      "system integration testing",
+      "2-4 years experience"
+    ],
+    "reason": "Partial match: firmware role aligns but experience gap and missing ML/testing skills."
   }
 }

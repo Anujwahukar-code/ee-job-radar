@@ -1,4 +1,18 @@
 {
+  "01fd053aa2ee9a7b3fe516cbb0e90546a0fcc13a": {
+    "company": "United Industries Plastic",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Walk-in | Firmware Developer"
+  },
+  "06e826e24187c672146f7240a9fd22912cd8a88c": {
+    "company": "MPS Circuits",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Firmware Engineer"
+  },
   "0827f069ce2567e2f7ddc5078ed13708809857b0": {
     "company": "GITS RECRUITMENT PRIVATE LIMITED",
     "first_seen": "2026-12-06T10:47:38.218318+00:00",
@@ -61,6 +75,13 @@
     "last_seen": "2026-12-08T03:56:48.993281+00:00",
     "source": "shine",
     "title": "ASIC Design Mid Level Professional (Hyderabad)"
+  },
+  "1724d81bcda2080db79bbfa491d8a48860b62327": {
+    "company": "Randstad Sourceright",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Embedded/Firmware Engineer"
   },
   "183b863923587107c9e8875353463f84f506e7a3": {
     "company": "controlytics ai private limited",
@@ -125,6 +146,13 @@
     "source": "shine",
     "title": "Electronics Engineer (Power and Energy Industry)"
   },
+  "2ec79914638cdd30091823ec1490ae26540eb442": {
+    "company": "Visco technologies",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Embedded Engineer-Robotics (Nungambakkam)"
+  },
   "2eef119ac2db08ff96e6f87b892643e1ce0c37b9": {
     "company": "Genius Consultants",
     "first_seen": "2026-12-09T15:37:24.567730+00:00",
@@ -138,6 +166,13 @@
     "last_seen": "2026-12-09T15:37:24.567730+00:00",
     "source": "shine",
     "title": "Embedded C Professional"
+  },
+  "30b293c94f34d0d910b9be1bcde478d27c21a200": {
+    "company": "Millicon Consultant Engineers Pvt Ltd",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Electronics Technician - PCB, PCB Assembly, Soldering"
   },
   "32edfb47caaa990bc1db7c127f4a934e5a5953dd": {
     "company": "OptimHire",
@@ -258,6 +293,13 @@
     "source": "shine",
     "title": "Engineer - Hardware validation"
   },
+  "4ba6e4a3c40006f159f7eaea44b60e1685d7e234": {
+    "company": "Source-Right",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Embedded/Firmware Engineer (CE35ST RM 4638)"
+  },
   "4c1b21620191ea5aa9b266ec97f52b99d2fc24bf": {
     "company": "Gayatri Comtek Lab",
     "first_seen": "2026-12-06T10:47:38.218318+00:00",
@@ -300,6 +342,13 @@
     "source": "shine",
     "title": "PCB Layout Designer"
   },
+  "54eb281d338bc2d93b4d47961af3a2cf748e568d": {
+    "company": "B-SAFE FACILITIES INDIA PRIVATE LIMITED",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Electronics Engineer - BE Electronics, BE Electricles"
+  },
   "5572b4cb1cd508e38c46a840127beb862d717b41": {
     "company": "GITS RECRUITMENT PRIVATE LIMITED",
     "first_seen": "2026-12-06T10:47:38.218318+00:00",
@@ -320,6 +369,13 @@
     "last_seen": "2026-12-08T03:56:48.993281+00:00",
     "source": "shine",
     "title": "Hardware Engineer"
+  },
+  "5cf5e05af69ea63114e0e2ce365cba95b9604e3a": {
+    "company": "Niagara Automations",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Embedded Developer (Athipalayam)"
   },
   "5f47117f32bd7e2701f586b6ba47ea7ff1fc8326": {
     "company": "CLUIX Pvt Ltd",
@@ -355,6 +411,20 @@
     "last_seen": "2026-12-09T15:37:24.567730+00:00",
     "source": "shine",
     "title": "Electronics Technician"
+  },
+  "61e258f5814846c6fc22acf5cae67b470b3e934b": {
+    "company": "Right Advisors Private Limited",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Hardware Design Engineer - Embedded Engineering, PCB Designing, PCB Layout"
+  },
+  "62cb4d2121e5e67d8ad90f48dd119a29d49f200e": {
+    "company": "Millicon Consultant Engineers Pvt Ltd",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "PCB Assembly Technician - Soldering, Manual Soldering, Capacitors"
   },
   "63653c3db1165cf66b9ba8cd1a4330c535891f6e": {
     "company": "Capgemini",
@@ -468,6 +538,13 @@
     "source": "shine",
     "title": "Electronics Design Engineer (Ambattur)"
   },
+  "75ea2135e608f540b08bf79f5a17d818133a0d9d": {
+    "company": "Sii Poland",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Embedded C Autosar Engineer (f/m/x) (Bengaluru)"
+  },
   "764501a20422245cca6ad2ed9be175d8518604fe": {
     "company": "Softdel Systems",
     "first_seen": "2026-12-08T03:56:48.993281+00:00",
@@ -551,6 +628,13 @@
     "last_seen": "2026-12-08T03:56:48.993281+00:00",
     "source": "shine",
     "title": "Jr. Embedded Testing Engineer"
+  },
+  "8ac6d28625fedf7b92ca01e05a5be92c9c46cf53": {
+    "company": "Right Advisors Private Limited",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Hardware Design Engineer - PCB Layout, Circuit Design, Altium Designer"
   },
   "8b35f69fe89e091256fc4b3c829dd870e958ed92": {
     "company": "KG Invicta Services Private Limited",
@@ -811,6 +895,13 @@
     "source": "shine",
     "title": "Embedded Firmware Developer"
   },
+  "b5a0932dac6bd42c4bdbaa92528391b04d9a7e28": {
+    "company": "iqlabs.io",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Hardware Systems Design Engineer Analog & Digital"
+  },
   "b86df92049aca98fb15d2bbb649ac79ecef91afd": {
     "company": "Capgemini Engineering",
     "first_seen": "2026-12-08T03:56:48.993281+00:00",
@@ -832,12 +923,33 @@
     "source": "shine",
     "title": "Electronics Service Engineer"
   },
+  "bd8d907965d7ea629b4d301525518c19ae28fab4": {
+    "company": "Anvayrobo",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Embedded Systems & Robotics Kit Engineer"
+  },
   "bea480eb0892933f53a531f3b09b9d8a6c57156a": {
     "company": "Visco technologies",
     "first_seen": "2026-12-09T15:37:24.567730+00:00",
     "last_seen": "2026-12-09T15:37:24.567730+00:00",
     "source": "shine",
     "title": "Embedded Engineer-Robotics (Nungambakkam)"
+  },
+  "bfd8b4b4794961a035a461c32fac2d4518fe096d": {
+    "company": "Mercor Inc.",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Firmware Engineer - Fully Remote | Up to $120/hr"
+  },
+  "c4fec886b2e919689b21635a7f4429a78454b360": {
+    "company": "Logitech",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Firmware Engineer"
   },
   "c56e84b71f31dc8196c8fd736c949914710846e8": {
     "company": "SPowerZ Solutions Pvt Ltd.",
@@ -1000,6 +1112,13 @@
     "source": "shine",
     "title": "End\\-to\\-End Electronics Engineer Prototype to Production"
   },
+  "de7355e8cf69281217e1a8744d450c002c780529": {
+    "company": "Randstad Sourceright",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Embedded/Firmware Engineer"
+  },
   "df157956c6cd8f39bd50486b575a12a97491b328": {
     "company": "G-TEK CORPORATION PRIVATE LIMITED",
     "first_seen": "2026-12-06T10:47:38.218318+00:00",
@@ -1042,6 +1161,13 @@
     "source": "shine",
     "title": "Robotics & Embedded Systems Engineer"
   },
+  "e2453a5206ad3f48b137f25a967e5893facb8270": {
+    "company": "Sii Poland",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Embedded C Autosar Engineer (f/m/x) (Bengaluru)"
+  },
   "e2de2c134249dc525ebd43ac0c6423d07e4123af": {
     "company": "Kandou AI",
     "first_seen": "2026-12-06T10:47:38.218318+00:00",
@@ -1077,6 +1203,13 @@
     "source": "shine",
     "title": "Sr C++ Embedded Engineer"
   },
+  "e8340977c5b29a67cb6f726e143f91a5bab137bc": {
+    "company": "KritiLabs Technologies",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Engineer - Firmware (2-4 Yrs) (Chennai)"
+  },
   "e8750cc6e9f9db9a8f974a9bbd17c9cc5ad0bb1f": {
     "company": "United Industries Plastic",
     "first_seen": "2026-12-06T10:47:38.218318+00:00",
@@ -1104,6 +1237,13 @@
     "last_seen": "2026-12-06T10:47:38.218318+00:00",
     "source": "shine",
     "title": "Hardware Development Engineer"
+  },
+  "ec0412621296cce866d1552cbf69ece7f9f57d50": {
+    "company": "IQuest Management Consultants Pvt Ltd. Hiring For Client of Iquest Consultant",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Embedded Firmware Engineer -RTOS"
   },
   "ecbabe14a28f5417fc6c62dfe312f5d14c5b1eb7": {
     "company": "UST",
@@ -1160,6 +1300,13 @@
     "last_seen": "2026-12-06T10:47:38.218318+00:00",
     "source": "shine",
     "title": "Firmware / Device Driver Developer | Mirafra Technologies | Bangalore"
+  },
+  "f64bb10459154277905829c34d5cf94d20328ced": {
+    "company": "NVIDIA Corporation",
+    "first_seen": "2026-12-10T17:24:18.189893+00:00",
+    "last_seen": "2026-12-10T17:24:18.189893+00:00",
+    "source": "shine",
+    "title": "Memory Subsystem Firmware Engineer"
   },
   "f6cf5b382a3b75cdedd0ff58ee98fd7101114c68": {
     "company": "KG Invicta Services Private Limited",
