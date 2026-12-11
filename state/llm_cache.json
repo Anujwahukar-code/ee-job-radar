@@ -1093,5 +1093,209 @@
       "2-4 years experience"
     ],
     "reason": "Partial match: firmware role aligns but experience gap and missing ML/testing skills."
+  },
+  "5d5b35c3b07408b6b5589d27ac1c39bb5c6fd57bc03b58666f346b983360615c": {
+    "score": 55,
+    "matched": [
+      "C",
+      "PCB"
+    ],
+    "missing": [
+      "PCB designing",
+      "PCB layout design",
+      "embedded hardware",
+      "2-5 years experience"
+    ],
+    "reason": "Candidate has 1 year experience vs 2-5 required; stronger in embedded software than PCB hardware design."
+  },
+  "28a3bcc9ea23826d8f1a814c541904aecbd349535562fd924062b9bb873668fa": {
+    "score": 55,
+    "matched": [
+      "C",
+      "Embedded C"
+    ],
+    "missing": [
+      "PCB Designing",
+      "PLC Layout",
+      "Hardware Design",
+      "3-6 years experience"
+    ],
+    "reason": "Experience requirement (3-6 years) exceeds candidate's 1 year; missing PLC layout and PCB design expertise."
+  },
+  "8dcd02f1feb2a4000a9a1f511171bfe03e6686f3627714ab0952c471d4eb1de3": {
+    "score": 80,
+    "matched": [
+      "Embedded Systems Engineer title matches target titles",
+      "Bengaluru location in preferred locations",
+      "Entry-level experience (0 years) aligns with candidate's 1 year"
+    ],
+    "missing": [
+      "Specific embedded skills (C, microcontrollers, protocols) not detailed in job description"
+    ],
+    "reason": "Job title and location match candidate preferences, but description lacks detail to confirm core skill alignment."
+  },
+  "f13df763087388b037a2ba038286308cee4afff7a54757508e51a35edadb4be8": {
+    "score": 70,
+    "matched": [
+      "Embedded Systems",
+      "Engineering",
+      "Location: Pune"
+    ],
+    "missing": [
+      "CDAC Embedded"
+    ],
+    "reason": "Role requires CDAC Embedded certification which candidate lacks."
+  },
+  "b9a4d5ff4b917f64fe05cb4439dde5987e7341c2b2e838a60f6088a55ca16740": {
+    "score": 10,
+    "matched": [
+      "testing"
+    ],
+    "missing": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "AUTOSAR",
+      "Linux",
+      "Yocto",
+      "Device Driver",
+      "Bootloader",
+      "PCB",
+      "Altium",
+      "KiCad",
+      "MATLAB",
+      "Simulink",
+      "Verilog",
+      "VHDL",
+      "SystemVerilog",
+      "FPGA",
+      "Python",
+      "Git",
+      "Debugging",
+      "Oscilloscope",
+      "Logic Analyzer"
+    ],
+    "reason": "Role is a technician position focused on soldering/assembly, not an engineering role matching candidate's embedded/software/hardware design skills."
+  },
+  "07bb1972ca535c49313e6c5104c9fef64288dd1b7064a5ae9afe2231b7b5199e": {
+    "score": 15,
+    "matched": [],
+    "missing": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "AUTOSAR",
+      "Linux",
+      "Yocto",
+      "Device Driver",
+      "Bootloader",
+      "PCB",
+      "Altium",
+      "KiCad",
+      "MATLAB",
+      "Simulink",
+      "Verilog",
+      "VHDL",
+      "SystemVerilog",
+      "FPGA",
+      "Python",
+      "Git",
+      "Debugging",
+      "Oscilloscope",
+      "Logic Analyzer"
+    ],
+    "reason": "Technician role with installation/servicing focus, location mismatch, and no overlap with candidate's embedded engineering skills."
+  },
+  "e3217c719cbd44bc367a58230921032512fe005b33938aa300ab5a8874c000d4": {
+    "score": 25,
+    "matched": [
+      "Hyderabad location",
+      "VLSI Design Engineer target title"
+    ],
+    "missing": [
+      "ASIC device technology",
+      "Silicon yield engineering",
+      "Semiconductor process knowledge",
+      "Device physics",
+      "Yield analysis",
+      "TCAD simulation",
+      "Failure analysis"
+    ],
+    "reason": "Role is ASIC device technology and silicon yield engineering, not embedded software/firmware; core skills mismatch."
+  },
+  "9ca959ad99131cf919e2e3e9746501f116dcf7562e5c979af5f58a2d96715c45": {
+    "score": 40,
+    "matched": [
+      "Reliability Engineer",
+      "Python",
+      "Git",
+      "Debugging",
+      "Verilog",
+      "VHDL",
+      "SystemVerilog",
+      "FPGA"
+    ],
+    "missing": [
+      "ASIC reliability analysis",
+      "Semiconductor physics",
+      "Failure mechanism analysis",
+      "Reliability modeling",
+      "Stress testing",
+      "JEDEC standards"
+    ],
+    "reason": "Role focuses on ASIC reliability analysis requiring semiconductor expertise, while candidate's background is embedded firmware/hardware design."
+  },
+  "d38c55c7504da510898d5f61fe9cae106eddb6baa8952028d3ce7061eef7f58e": {
+    "score": 35,
+    "matched": [
+      "C",
+      "C++",
+      "Python",
+      "Debugging",
+      "Oscilloscope",
+      "Logic Analyzer"
+    ],
+    "missing": [
+      "ASIC product engineering",
+      "Characterization",
+      "Validation",
+      "Verilog",
+      "VHDL",
+      "SystemVerilog",
+      "FPGA",
+      "PCB design",
+      "Altium",
+      "KiCad",
+      "MATLAB",
+      "Simulink",
+      "AUTOSAR",
+      "Linux",
+      "Yocto",
+      "Device Driver",
+      "Bootloader"
+    ],
+    "reason": "Role focuses on ASIC product engineering/technician tasks, not embedded firmware development."
   }
 }
