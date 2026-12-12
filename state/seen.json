@@ -69,6 +69,13 @@
     "source": "workday",
     "title": "ASIC Product Engineering Technician"
   },
+  "10b0e0f0480918a2dff14d1f623a0144546227bc": {
+    "company": "Randstad Sourceright",
+    "first_seen": "2026-12-12T17:23:30.360071+00:00",
+    "last_seen": "2026-12-12T17:23:30.360071+00:00",
+    "source": "shine",
+    "title": "Embedded/Firmware Engineer"
+  },
   "137da5b1cd912e24f2f16edf4f28ff0182e9e21b": {
     "company": "Levenex It Services",
     "first_seen": "2026-12-06T10:47:38.218318+00:00",
@@ -180,6 +187,13 @@
     "last_seen": "2026-12-10T17:24:18.189893+00:00",
     "source": "shine",
     "title": "Electronics Technician - PCB, PCB Assembly, Soldering"
+  },
+  "32a0fe4ae01ef5a50d6f5fa7191066dc6627bc38": {
+    "company": "Millicon Consultant Engineers Pvt Ltd",
+    "first_seen": "2026-12-12T17:23:30.360071+00:00",
+    "last_seen": "2026-12-12T17:23:30.360071+00:00",
+    "source": "shine",
+    "title": "PCB Testing Executive - Electronics, Assembly, Functional Testing"
   },
   "32edfb47caaa990bc1db7c127f4a934e5a5953dd": {
     "company": "OptimHire",
@@ -363,6 +377,13 @@
     "source": "shine",
     "title": "Signal Integrity Engineer - Power Integrity, PCB"
   },
+  "58bf0a71345284cb613a6a3c8ec99a08eb496c02": {
+    "company": "Creatigrity Technologies Pvt Ltd",
+    "first_seen": "2026-12-12T17:23:30.360071+00:00",
+    "last_seen": "2026-12-12T17:23:30.360071+00:00",
+    "source": "shine",
+    "title": "Embedded Software Engineer - Stm32, Embedded C, Firmware"
+  },
   "5ab48ce34997705da8b7e5d0f60c714792d1c95f": {
     "company": "Ultraviolette Automotive",
     "first_seen": "2026-12-08T03:56:48.993281+00:00",
@@ -482,6 +503,13 @@
     "source": "shine",
     "title": "Firmware & Software Validation Engineer (Mumbai)"
   },
+  "67ef9f80c27ce5376d7333704676f31cc373965d": {
+    "company": "pixaflip technologies",
+    "first_seen": "2026-12-12T17:23:30.360071+00:00",
+    "last_seen": "2026-12-12T17:23:30.360071+00:00",
+    "source": "shine",
+    "title": "Embedded Systems & Controls Engineer (ESP32/Arduino | Automation)"
+  },
   "69692ac6430a49f70c39830b11ff691146d50cd3": {
     "company": "Creative Newtech",
     "first_seen": "2026-12-06T10:47:38.218318+00:00",
@@ -559,6 +587,13 @@
     "source": "shine",
     "title": "Embedded Software Engineer Chennai (India)"
   },
+  "71a9d17779a21b84d71012271c0edf28b81a3e16": {
+    "company": "Miniaturize Electronics Pvt Ltd",
+    "first_seen": "2026-12-12T17:23:30.360071+00:00",
+    "last_seen": "2026-12-12T17:23:30.360071+00:00",
+    "source": "shine",
+    "title": "PCB ASSEMBLER"
+  },
   "721e3c8bba564b9b0af7e20c07dca26edfae0acd": {
     "company": "Sunrisesys",
     "first_seen": "2026-12-08T03:56:48.993281+00:00",
@@ -586,6 +621,20 @@
     "last_seen": "2026-12-08T03:56:48.993281+00:00",
     "source": "shine",
     "title": "Software Engineer - Embedded Systems (Fresher)"
+  },
+  "7a06a7a93deaf3646a3181cc34245c8f535d39f6": {
+    "company": "Creatigrity Technologies Pvt Ltd",
+    "first_seen": "2026-12-12T17:23:30.360071+00:00",
+    "last_seen": "2026-12-12T17:23:30.360071+00:00",
+    "source": "shine",
+    "title": "Embedded Software Engineer - Stm32, Embedded C, Firmware"
+  },
+  "7a2725bf67a290c6b5072fdbbd161cbf39f99bc2": {
+    "company": "Ultimate Recruiters",
+    "first_seen": "2026-12-12T17:23:30.360071+00:00",
+    "last_seen": "2026-12-12T17:23:30.360071+00:00",
+    "source": "shine",
+    "title": "Hardware Engineer - Repair, Troubleshooting"
   },
   "7a8112be881f9dc02a62fffa7298eeb6090af306": {
     "company": "Capgemini Engineering",
@@ -657,6 +706,20 @@
     "source": "shine",
     "title": "FPGA Design Engineer"
   },
+  "83795fefd364b9103b4ec6aeaceeb031d1585ca4": {
+    "company": "JOBS HUB HR",
+    "first_seen": "2026-12-12T17:23:30.360071+00:00",
+    "last_seen": "2026-12-12T17:23:30.360071+00:00",
+    "source": "shine",
+    "title": "Application Engineer - Power Electronics, Power Quality"
+  },
+  "83efe47e2a430aab7add0fcfef57097ac1f3093d": {
+    "company": "Creatigrity Technologies Pvt Ltd",
+    "first_seen": "2026-12-12T17:23:30.360071+00:00",
+    "last_seen": "2026-12-12T17:23:30.360071+00:00",
+    "source": "shine",
+    "title": "Embedded Software Engineer - Stm32, Embedded C, Firmware"
+  },
   "8528a6f4abd5aa7397f01f0ace6bbfeeaf168906": {
     "company": "MAS INDUSTRIES PVT LTD",
     "first_seen": "2026-12-08T03:56:48.993281+00:00",
@@ -726,6 +789,13 @@
     "last_seen": "2026-12-09T15:37:24.567730+00:00",
     "source": "shine",
     "title": "Firmware Engineer - Fully Remote | Up to $120/hr"
+  },
+  "94c1931819b24c7b0b4ae1c6632258f9386b60cd": {
+    "company": "Super One Infotech Pvt. Ltd.",
+    "first_seen": "2026-12-12T17:23:30.360071+00:00",
+    "last_seen": "2026-12-12T17:23:30.360071+00:00",
+    "source": "shine",
+    "title": "PCB Layout Engineer - Dc-dc Converters"
   },
   "9541354a9019614c7b74808fffbe4aec9d45899f": {
     "company": "Sii Poland",
@@ -894,6 +964,13 @@
     "last_seen": "2026-12-06T10:47:38.218318+00:00",
     "source": "ashby",
     "title": "SoC RTL Design Engineer"
+  },
+  "ae1e50a128b5c2d169b7c876fd510f5e48cc1cf1": {
+    "company": "Siera IT Services Private Limited",
+    "first_seen": "2026-12-12T17:23:30.360071+00:00",
+    "last_seen": "2026-12-12T17:23:30.360071+00:00",
+    "source": "shine",
+    "title": "Embedded Systems Engineer - Matlab, DSP"
   },
   "ae840bece363ceca965b1191ee2b99dc4fad96d7": {
     "company": "Super One Infotech Pvt. Ltd.",
@@ -1119,6 +1196,13 @@
     "source": "ashby",
     "title": "Commercial Counsel — AI Hardware"
   },
+  "d2261969e92865623aae28e3616d2c850413d5c8": {
+    "company": "Creatigrity Technologies Pvt Ltd",
+    "first_seen": "2026-12-12T17:23:30.360071+00:00",
+    "last_seen": "2026-12-12T17:23:30.360071+00:00",
+    "source": "shine",
+    "title": "Embedded Software Engineer - Stm32, Embedded C, Firmware"
+  },
   "d34a7834853b2ae6d34b29b2f811463dc5dd99c4": {
     "company": "7RD",
     "first_seen": "2026-12-06T10:47:38.218318+00:00",
@@ -1307,6 +1391,20 @@
     "last_seen": "2026-12-06T10:47:38.218318+00:00",
     "source": "shine",
     "title": "Tester I - Embedded Testing (Bengaluru)"
+  },
+  "edc1d4dfcb758c5c270be011640f6dc5a4907c3a": {
+    "company": "Super One Infotech Pvt. Ltd.",
+    "first_seen": "2026-12-12T17:23:30.360071+00:00",
+    "last_seen": "2026-12-12T17:23:30.360071+00:00",
+    "source": "shine",
+    "title": "PCB Layout Engineer - Dc-dc Converters"
+  },
+  "eff20aa165b2cd06ffb02500da9791fea75e927b": {
+    "company": "GS Infotech",
+    "first_seen": "2026-12-12T17:23:30.360071+00:00",
+    "last_seen": "2026-12-12T17:23:30.360071+00:00",
+    "source": "shine",
+    "title": "Electronics Engineer PCB Design, Testing & Debugging"
   },
   "f05d37a61e0886fc41e95dbb8f7e6c8a41e94c3f": {
     "company": "LIVEC STAFFING SERVICES PRIVATE LIMITED",

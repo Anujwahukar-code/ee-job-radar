@@ -1297,5 +1297,142 @@
       "Bootloader"
     ],
     "reason": "Role focuses on ASIC product engineering/technician tasks, not embedded firmware development."
+  },
+  "6c91b545338fcd6f09ccc21b7c51772802c89df2feae01b73d85ac1aeebfb0cd": {
+    "score": 95,
+    "matched": [
+      "Embedded C",
+      "Firmware",
+      "Embedded Software",
+      "STM32"
+    ],
+    "missing": [],
+    "reason": "Strong match for embedded software role with required STM32 and Embedded C skills in preferred location."
+  },
+  "2d455b4fda5943d2a1f98858fa77bd2265ca0d2d9f05dfc8d08de584ce0e7881": {
+    "score": 40,
+    "matched": [
+      "Debugging",
+      "PCB",
+      "Altium"
+    ],
+    "missing": [
+      "Testing",
+      "PCB Design"
+    ],
+    "reason": "Experience mismatch (1 yr vs 3-7 yrs) and core embedded skills not required for PCB design role."
+  },
+  "28bb095ae9f6a60a19bde1b7efd3abf82e66d1f87a69080850089a6e8d31022e": {
+    "score": 20,
+    "matched": [],
+    "missing": [
+      "power electronics",
+      "power quality",
+      "application engineering"
+    ],
+    "reason": "Role requires power electronics and application engineering expertise, which are not in candidate's embedded firmware/hardware skill set."
+  },
+  "e6c3261f99cda11a1123bc7001ebbea2be27dfb1726d57074274cd9a35f15fb4": {
+    "score": 78,
+    "matched": [
+      "Embedded C",
+      "Linux",
+      "Device Driver",
+      "Bootloader"
+    ],
+    "missing": [
+      "BSP"
+    ],
+    "reason": "Good match for embedded firmware role with Linux and driver experience, but BSP experience not explicitly listed."
+  },
+  "651bfa751c9b6dd067ab697a3ef270e141f6451edef74ed06df9240d53c9ece4": {
+    "score": 45,
+    "matched": [
+      "hardware engineering"
+    ],
+    "missing": [
+      "repair",
+      "troubleshooting",
+      "2-3 years experience"
+    ],
+    "reason": "Role emphasizes hardware repair/troubleshooting with 2-3 years experience, while candidate has 1 year embedded software background and limited repair exposure."
+  },
+  "47cf89f405d1351ff93c0192733d3f5a01a0d6f4e79d6642f9590341ef545f40": {
+    "score": 30,
+    "matched": [
+      "PCB"
+    ],
+    "missing": [
+      "PCB testing",
+      "assembly",
+      "functional testing",
+      "2-5 years experience"
+    ],
+    "reason": "Role requires 2-5 years in PCB assembly/testing; candidate has 1 year embedded software experience."
+  },
+  "f87b03cd6140b1084d1b4ab73926b39417e5afb756dfd3a484c30af8b1c2b5eb": {
+    "score": 50,
+    "matched": [
+      "Embedded Systems",
+      "MATLAB"
+    ],
+    "missing": [
+      "DSP",
+      "2 years experience"
+    ],
+    "reason": "Candidate has MATLAB but lacks DSP and required experience."
+  },
+  "e2c70e085e7a1425c515966679046ee2ecc9ba8f1e7a688fe18b09f5931420c2": {
+    "score": 35,
+    "matched": [
+      "PCB"
+    ],
+    "missing": [
+      "PCB Layout",
+      "DC-DC Converters",
+      "2-7 years experience"
+    ],
+    "reason": "Core skills mismatch; candidate lacks PCB layout and DC-DC converter experience."
+  },
+  "d2468601e1bb7055ad8a6f4d3670ccba195c65cc02e2bf9c6caf31706609f68a": {
+    "score": 15,
+    "matched": [
+      "PCB"
+    ],
+    "missing": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "AUTOSAR",
+      "Linux",
+      "Yocto",
+      "Device Driver",
+      "Bootloader",
+      "Altium",
+      "KiCad",
+      "MATLAB",
+      "Simulink",
+      "Verilog",
+      "VHDL",
+      "SystemVerilog",
+      "FPGA",
+      "Python",
+      "Git",
+      "Debugging",
+      "Oscilloscope",
+      "Logic Analyzer"
+    ],
+    "reason": "Role is PCB assembly technician, not aligned with candidate's embedded software/hardware engineering background."
   }
 }
