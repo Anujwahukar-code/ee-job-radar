@@ -1434,5 +1434,133 @@
       "Logic Analyzer"
     ],
     "reason": "Role is PCB assembly technician, not aligned with candidate's embedded software/hardware engineering background."
+  },
+  "7b2cf9ffb324ab7d5f9b5e4c9eaf797f2c7381f8b471435955714cb71b5ce3a7": {
+    "score": 90,
+    "matched": [
+      "Embedded C",
+      "Firmware",
+      "STM32",
+      "Embedded Software"
+    ],
+    "missing": [
+      "C",
+      "C++",
+      "Microcontroller",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM"
+    ],
+    "reason": "Strong match for embedded firmware role with STM32 and Embedded C in preferred location."
+  },
+  "7652eeb1878594e0d844cc377f6443f0a69c850a38549a7f366284e921cb68ed": {
+    "score": 20,
+    "matched": [
+      "Bengaluru location",
+      "0-1 year experience"
+    ],
+    "missing": [
+      "Power Electronics",
+      "Power Quality",
+      "Application Engineering"
+    ],
+    "reason": "Role requires power electronics and power quality expertise not present in candidate's embedded firmware skillset."
+  },
+  "4435cc4f62f528960459ee06278f0be97470ec1eff7cc880b218711f5d574498": {
+    "score": 55,
+    "matched": [
+      "Hardware Design Engineer",
+      "Pune"
+    ],
+    "missing": [
+      "2-7 years experience",
+      "specific hardware design skills (schematic capture, PCB layout, Altium/KiCad)"
+    ],
+    "reason": "Experience requirement exceeds candidate's 1 year; job description lacks detail on required skills."
+  },
+  "d9ed8ebca4c93455b81f496df0afcb0015a595dc596d05820fb7058fa379da71": {
+    "score": 55,
+    "matched": [
+      "Embedded C",
+      "Linux",
+      "Device Driver"
+    ],
+    "missing": [
+      "Linux Device Drivers",
+      "Embedded Linux",
+      "Linux Kernel"
+    ],
+    "reason": "Candidate has Embedded C and some Linux knowledge but lacks required Linux kernel and device driver experience, and has only 1 year vs 2-5 years required."
+  },
+  "be726d6b2526f9b664d70d9d033a66e0c5935b07050d830287d9e258aed0101c": {
+    "score": 65,
+    "matched": [
+      "Altium Designer",
+      "PCB",
+      "Hyderabad"
+    ],
+    "missing": [
+      "Cadence Allegro",
+      "OrCAD PCB Designer",
+      "PCB layout principles"
+    ],
+    "reason": "Candidate has Altium and PCB basics but lacks required Cadence Allegro and OrCAD experience."
+  },
+  "f333b03cc998956c4b7f8c3a4ca0cbf7b8d274e42f66f6dbb1a0e9f34aee7fb2": {
+    "score": 45,
+    "matched": [
+      "PCB"
+    ],
+    "missing": [
+      "DC-DC converters",
+      "PCB layout",
+      "2+ years experience"
+    ],
+    "reason": "Candidate has PCB design interest but lacks DC-DC converter experience and required years."
+  },
+  "46797fd2af47df460b027d8890091f264fe2e9c1e5e5871b027ae06084b02b04": {
+    "score": 55,
+    "matched": [
+      "Embedded Systems",
+      "MATLAB"
+    ],
+    "missing": [
+      "DSP",
+      "2 years experience"
+    ],
+    "reason": "Candidate has 1 year experience vs 2 required, lacks DSP experience, but matches embedded systems and MATLAB."
+  },
+  "04e634a7c8f60920beba4780e2fed5703ee750b131cf932cf5ae7c01a9b3569d": {
+    "score": 90,
+    "matched": [
+      "Embedded Systems Engineer title matches target",
+      "Hyderabad location preferred",
+      "Core embedded skills (C, microcontrollers, protocols) likely relevant"
+    ],
+    "missing": [
+      "Specific skill requirements not detailed in posting",
+      "Nice-to-have skills (AUTOSAR, Linux, etc.) not mentioned"
+    ],
+    "reason": "Role matches target title and location; core embedded skills align with typical requirements."
+  },
+  "bed70cb910da53c60aec87a64d92069b781b762f6e151ff2df24103744b8a26d": {
+    "score": 50,
+    "matched": [
+      "communication protocols",
+      "Python"
+    ],
+    "missing": [
+      "regression testing",
+      "embedded testing",
+      "automation testing",
+      "3-7 years experience"
+    ],
+    "reason": "Experience gap (1 vs 3-7 years) and limited testing-specific skills."
   }
 }
