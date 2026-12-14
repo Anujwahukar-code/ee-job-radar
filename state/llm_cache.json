@@ -1562,5 +1562,31 @@
       "3-7 years experience"
     ],
     "reason": "Experience gap (1 vs 3-7 years) and limited testing-specific skills."
+  },
+  "7d9febcf30ac5d4152c2b83cccc0a358c540b7c2a01d3c737198b07b1eae5391": {
+    "score": 45,
+    "matched": [
+      "I2C",
+      "SPI",
+      "UART"
+    ],
+    "missing": [
+      "SoCs",
+      "3-7 years experience"
+    ],
+    "reason": "Role requires 3-7 years experience, candidate has 1 year; core communication protocols match."
+  },
+  "b430060f04c24a3db6f12aad1a100557603935f5dd5f63107807465381ff9a64": {
+    "score": 45,
+    "matched": [
+      "PCB Design",
+      "Altium Designer",
+      "KiCad"
+    ],
+    "missing": [
+      "Schematic Capture",
+      "Training Experience"
+    ],
+    "reason": "Role is a PCB design trainer position, not a core embedded/hardware engineering role; candidate's primary experience is firmware/embedded software."
   }
 }
