@@ -1588,5 +1588,157 @@
       "Training Experience"
     ],
     "reason": "Role is a PCB design trainer position, not a core embedded/hardware engineering role; candidate's primary experience is firmware/embedded software."
+  },
+  "91a670a6ad3edcc3dc7f0a9aadc328af1f55e28e029b595c585cac82d85a368d": {
+    "score": 85,
+    "matched": [
+      "Embedded C",
+      "C++"
+    ],
+    "missing": [
+      "BMS",
+      "Board Bringup",
+      "Automotive"
+    ],
+    "reason": "Good match for embedded C/C++ role in Hyderabad, but lacks BMS and automotive experience."
+  },
+  "1d0f93366151c8c1a652b83098a42a86ed8f948be9513fe3582ba7c973d6a7db": {
+    "score": 90,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Python",
+      "Linux"
+    ],
+    "missing": [],
+    "reason": "Role matches core embedded skills and preferred location."
+  },
+  "1e7604f0a9dffcf301d2a233d2003ec4266757a8075d47015ae216b7fe839d82": {
+    "score": 90,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Python",
+      "Linux"
+    ],
+    "missing": [],
+    "reason": "Strong match for embedded C development with required C++, Python, Linux skills and location preference."
+  },
+  "469df2cc293a2bb3de55d2fc0059744bb892fabcd1bf7fabe36297c6b1eba32e": {
+    "score": 55,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM"
+    ],
+    "missing": [
+      "BMS (Battery Management System) experience",
+      "3+ years experience"
+    ],
+    "reason": "Role matches core embedded skills but requires 3-8 years experience while candidate has 1 year."
+  },
+  "b4b66be79ece90bd406fcb56fb454c9c5e2dd0c9d01e69d41efd46a8d7954513": {
+    "score": 45,
+    "matched": [
+      "C",
+      "C++",
+      "Linux"
+    ],
+    "missing": [
+      "Gstreamer",
+      "GDB"
+    ],
+    "reason": "Experience requirement (2-4 years) exceeds candidate's 1 year; missing Gstreamer and GDB expertise."
+  },
+  "265b63a26628c7406f0333d741fddcb32900c3d2e7a82af102edf3d1c1d58eae": {
+    "score": 55,
+    "matched": [],
+    "missing": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM"
+    ],
+    "reason": "Job description is generic and does not specify required technical skills matching candidate's embedded expertise."
+  },
+  "dd76aa00de457e2c9b2798ea04f4684ae222940906194722af09b489ca12218e": {
+    "score": 30,
+    "matched": [
+      "Embedded Systems",
+      "C",
+      "C++"
+    ],
+    "missing": [
+      "3-8 years experience",
+      "Audio Drivers",
+      "ALSA",
+      "Digital Radio",
+      "DAB"
+    ],
+    "reason": "Experience requirement (3-8 years) exceeds candidate's 1 year; lacks audio-specific skills like ALSA and digital radio."
+  },
+  "589ff380ccee2d4c0e24d7392fc6ae3d794f561c56889850e7714804b22e1bc9": {
+    "score": 70,
+    "matched": [
+      "Embedded C",
+      "C"
+    ],
+    "missing": [],
+    "reason": "Experience requirement (2-5 years) exceeds candidate's 1 year; location includes Coimbatore (preferred) but also other cities."
+  },
+  "f586324f722f8e8fbbe48f484c71a7b08c5cca55a82254d9d73bd9c05bf2d214": {
+    "score": 65,
+    "matched": [
+      "Embedded C"
+    ],
+    "missing": [
+      "2-5 years experience"
+    ],
+    "reason": "Candidate has 1 year experience vs 2-5 years required."
+  },
+  "6b9d81dbd28db1961436493506bd08901ea49266c12c827cb2b2b69a92423d4a": {
+    "score": 30,
+    "matched": [
+      "Electronics"
+    ],
+    "missing": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "Experience (2-7 years required)"
+    ],
+    "reason": "Job description lacks detail; experience requirement exceeds candidate's 1 year; core embedded skills not mentioned."
   }
 }
