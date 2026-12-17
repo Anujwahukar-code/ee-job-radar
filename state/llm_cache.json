@@ -1740,5 +1740,365 @@
       "Experience (2-7 years required)"
     ],
     "reason": "Job description lacks detail; experience requirement exceeds candidate's 1 year; core embedded skills not mentioned."
+  },
+  "505c73aab4c76a5a09c238461e1692fadf0b41d74f2c2567c3ae30a3e410a52f": {
+    "score": 35,
+    "matched": [
+      "Hardware Design Engineer",
+      "PCB Design",
+      "Testing"
+    ],
+    "missing": [
+      "Analog Circuit Design",
+      "Digital Circuit Design",
+      "Power Electronics",
+      "3-8 years experience"
+    ],
+    "reason": "Role requires 3-8 years experience and analog/digital hardware design skills, while candidate has 1 year firmware background."
+  },
+  "868c75ed3fb8e6b21b7f7f88e59765ee2ed2f94456149a3b7390cc89b7e1d182": {
+    "score": 70,
+    "matched": [
+      "C",
+      "Embedded C",
+      "Linux"
+    ],
+    "missing": [
+      "Networking",
+      "2-4 years experience",
+      "RDK/RDK-B experience"
+    ],
+    "reason": "Core skills match but experience requirement higher and missing networking/RDK expertise."
+  },
+  "39f548fc202e2605270db983f519edec3acc3d92844fcd592a93c5da50b8a64c": {
+    "score": 55,
+    "matched": [
+      "PCB"
+    ],
+    "missing": [
+      "Automotive electronics design",
+      "ECU hardware development",
+      "3-7 years experience"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; missing automotive/ECU expertise."
+  },
+  "133e3a4353b91bb0442a36abb0e1a963647401507dd654f334dd7bf628c42251": {
+    "score": 60,
+    "matched": [
+      "UART",
+      "Linux"
+    ],
+    "missing": [
+      "RTOS",
+      "Embedded Linux"
+    ],
+    "reason": "Candidate has 1 year experience vs 2-6 required, and lacks RTOS expertise."
+  },
+  "4599febb24e20b6f6ded0cc9e66d83d927749cee03e78bc6edf96ca26f2bdf18": {
+    "score": 65,
+    "matched": [
+      "Embedded Design",
+      "PCB Designing"
+    ],
+    "missing": [
+      "Hardware Design",
+      "Circuit Designing",
+      "2-4 years experience"
+    ],
+    "reason": "Candidate has 1 year experience vs 2-4 required; core skills are firmware-focused while role emphasizes hardware/PCB design."
+  },
+  "975fc44bf2269b49ee302bcc2113cd24573091698a66529879595fd54ed103ed": {
+    "score": 78,
+    "matched": [
+      "Embedded C",
+      "C++",
+      "Microcontrollers"
+    ],
+    "missing": [
+      "Ethernet",
+      "UDS"
+    ],
+    "reason": "Good match for embedded role in preferred location, but missing Ethernet and UDS experience."
+  },
+  "8c5d7775b8d6c297acd260c5e8873ab1204fd57a43d57a3c310a0c4cead48263": {
+    "score": 85,
+    "matched": [
+      "Embedded C"
+    ],
+    "missing": [
+      "BSP",
+      "Testing",
+      "Validation"
+    ],
+    "reason": "Role matches embedded software focus with core Embedded C skill and location preference, but lacks explicit BSP and testing/validation experience."
+  },
+  "cf408ed48f1b4d07b11d302fed64fc33d2a8d31d4abe55efddbe2bfb95adb6ce": {
+    "score": 40,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++"
+    ],
+    "missing": [
+      "Embedded Linux",
+      "QNX",
+      "RTOS",
+      "AUTOSAR",
+      "3-7 years experience"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; core skills mismatch with required Embedded Linux, QNX, AUTOSAR."
+  },
+  "eadb438fac4c4c0fd5c8e24ce1b0afc2adbf8994422dc04ea4525b895ef6c0f5": {
+    "score": 25,
+    "matched": [],
+    "missing": [
+      "Signal Processing",
+      "Embedded Linux",
+      "FreeRTOS",
+      "ARM Cortex A53/A72"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; core skills mismatch for Signal Processing, Embedded Linux, FreeRTOS, and ARM Cortex A53/A72."
+  },
+  "312713f6d8fe12ee43bc2b57d83837ee0e9d25a833273775b9abe7e4d6c9e538": {
+    "score": 45,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "PCB"
+    ],
+    "missing": [
+      "BMS",
+      "ESS",
+      "Root Cause Analysis",
+      "PCB Designing"
+    ],
+    "reason": "Experience mismatch (1yr vs 3-5yr) and missing BMS/ESS domain expertise."
+  },
+  "db4c7af27500cc9855f9893a1d3120645116b7aac2d8b3dfbe8f78263e302e15": {
+    "score": 35,
+    "matched": [
+      "Altium",
+      "KiCad"
+    ],
+    "missing": [
+      "SoCs",
+      "x86",
+      "2-6 years experience"
+    ],
+    "reason": "Candidate has 1 year experience vs 2-6 required, lacks SoCs/x86 expertise, only matches Altium/KiCad from nice-to-have skills."
+  },
+  "ca17f35054f2083357e2501f2c1514a7f29062cd5fd0832039affffbcc12f588": {
+    "score": 35,
+    "matched": [
+      "Electronics Engineer title matches target",
+      "Hyderabad location matches preference"
+    ],
+    "missing": [
+      "3-5 years experience required (candidate has 1 year)",
+      "Specific hardware design skills not detailed in job description"
+    ],
+    "reason": "Experience requirement not met and job description too vague to confirm core skill alignment."
+  },
+  "9221a96f74b02f2b035f9310ba673d6323667747348f21c16896e3c3bb62c338": {
+    "score": 35,
+    "matched": [],
+    "missing": [
+      "PLC programming",
+      "Structured Text",
+      "PROFINET",
+      "3-7 years experience"
+    ],
+    "reason": "Role requires PLC automation experience and 3-7 years, candidate has 1 year with microcontroller focus."
+  },
+  "22dfdae075972c17050532bf22a07ae3c0bb1833e78b095294ad63cce2ed3078": {
+    "score": 20,
+    "matched": [
+      "Location: Chennai"
+    ],
+    "missing": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM"
+    ],
+    "reason": "Role focuses on regulatory compliance, not embedded development; requires 3-7 years experience."
+  },
+  "a610ac8222118db4947b7b99773eead342b96c67e0117c7d923f67254284dede": {
+    "score": 45,
+    "matched": [
+      "Title: Electronics Engineer",
+      "Location: Bengaluru",
+      "Experience: Entry-level (0 years)"
+    ],
+    "missing": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM"
+    ],
+    "reason": "Job description only mentions 'electronics' without specifying required embedded/hardware skills."
+  },
+  "0fe4d8b8aba91faeaa6eddcda2a02669abff95831b34e85e6f6934eefc84c34b": {
+    "score": 35,
+    "matched": [],
+    "missing": [
+      "Microsoft Azure",
+      "wireless technologies",
+      "management"
+    ],
+    "reason": "Job requires Azure and wireless technologies not in candidate's profile."
+  },
+  "9ccd361de1961fc8396e6608cacb696ab906bf378d251253f29a996bd2a99b84": {
+    "score": 40,
+    "matched": [
+      "Hardware Design Engineer"
+    ],
+    "missing": [
+      "2-7 years experience",
+      "Hardware design development skills (schematic capture, PCB layout)",
+      "Specific hardware design tools (Altium, KiCad, etc.)"
+    ],
+    "reason": "Experience requirement exceeds candidate's 1 year; core skills are embedded software not hardware design."
+  },
+  "c3343910df3462df9e4656039daaba0cf85d8403ed4f8f88180e2abc946e7108": {
+    "score": 35,
+    "matched": [
+      "Embedded C"
+    ],
+    "missing": [
+      "AUTOSAR",
+      "EtherNet IP",
+      "UDS",
+      "3-7 years experience"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; missing required AUTOSAR, EtherNet IP, UDS."
+  },
+  "e15d22b97acc956c42c3af8fa9f04e1d9bbca4516a9e0117439ab1a0e41809ba": {
+    "score": 55,
+    "matched": [
+      "Embedded C",
+      "CAN"
+    ],
+    "missing": [
+      "CANoe",
+      "Canalyser",
+      "J1939",
+      "3-7 years experience"
+    ],
+    "reason": "Experience mismatch (1yr vs 3-7yrs) and missing automotive tools (CANoe, Canalyser, J1939)."
+  },
+  "73c2ad779da22d8a3a28d88e952bb0322c45fd2a1e58693f6027b1098493b1db": {
+    "score": 35,
+    "matched": [],
+    "missing": [
+      "circuit analysis",
+      "environmental testing",
+      "Digital Circuit Design",
+      "electronics circuit design",
+      "3-7 years experience"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; core hardware design skills not strongly matched."
+  },
+  "2da92202df07b40cdc66476531fa50734cc8fb62d3906edc8de597e4082a13f7": {
+    "score": 35,
+    "matched": [
+      "hardware development"
+    ],
+    "missing": [
+      "safety analysis",
+      "DFMEA",
+      "DFA",
+      "hardware safety standards",
+      "ISO 26262"
+    ],
+    "reason": "Candidate lacks safety analysis, DFMEA, and DFA experience required for hardware safety role."
+  },
+  "a14f68ab21d50e7725cc985119ada60a2123752c2b3a465eee2aed02d5350b3c": {
+    "score": 30,
+    "matched": [],
+    "missing": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM"
+    ],
+    "reason": "Role focuses on software/hardware testing and IT management, not embedded firmware or hardware development; candidate's core embedded skills are not required."
+  },
+  "8accddf241b2ccba0a20157a74f1a7118b9c481412d1cd0eb8e330785a96dde1": {
+    "score": 15,
+    "matched": [
+      "Location: Bengaluru"
+    ],
+    "missing": [
+      "power amplifiers",
+      "filters",
+      "antennas",
+      "signal generators",
+      "3-7 years experience"
+    ],
+    "reason": "Role requires RF hardware technician experience (3-7 years) not matching candidate's 1-year embedded software background."
+  },
+  "c08c7559d8478ad556c24ebaed9a68799fed2915a13cefc31cbf023b3aa192eb": {
+    "score": 20,
+    "matched": [
+      "hardware"
+    ],
+    "missing": [
+      "autocad",
+      "eplan",
+      "electrical design"
+    ],
+    "reason": "Role focuses on AutoCAD/EPLAN-based electrical design, not embedded firmware or microcontroller development."
+  },
+  "09f91432ce6d86f72dfd14965062fc8b4d7950d53cc5a3740ee8c7a07f603442": {
+    "score": 10,
+    "matched": [],
+    "missing": [
+      "RF design",
+      "RF planning",
+      "IBS design",
+      "2-5 years experience"
+    ],
+    "reason": "Role is RF design engineering, not embedded software/firmware; candidate lacks RF skills and required experience."
   }
 }
