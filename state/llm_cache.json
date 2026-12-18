@@ -2100,5 +2100,299 @@
       "2-5 years experience"
     ],
     "reason": "Role is RF design engineering, not embedded software/firmware; candidate lacks RF skills and required experience."
+  },
+  "aca67987c81488c8c00094c0447f8a95956955efd96a45a0f7d99eae8a0410da": {
+    "score": 90,
+    "matched": [
+      "microcontrollers",
+      "embedded systems",
+      "UART",
+      "SPI"
+    ],
+    "missing": [],
+    "reason": "Job requires core embedded skills that match candidate's experience with microcontrollers and communication protocols."
+  },
+  "08f1dd81d620dffdad2936bf8b7fedbcce3886b38f32c5daa479957c7b4ef3b9": {
+    "score": 80,
+    "matched": [
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex"
+    ],
+    "missing": [
+      "RTOS"
+    ],
+    "reason": "Matches core embedded skills but lacks explicit RTOS experience."
+  },
+  "2c41cefb548a018b967f0bdb80ded60a7990d88e2b2db38833e5e34164ee3b11": {
+    "score": 60,
+    "matched": [
+      "firmware",
+      "embedded systems",
+      "microcontrollers",
+      "SPI"
+    ],
+    "missing": [],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year."
+  },
+  "26444f9116369a7766bbe1153df1e0c8de42d455335deea71c769c8d63f4adb7": {
+    "score": 70,
+    "matched": [
+      "C",
+      "Python",
+      "debugging",
+      "embedded systems"
+    ],
+    "missing": [],
+    "reason": "Experience requirement (2-6 years) exceeds candidate's 1 year."
+  },
+  "14f04e8063eeef9cb1ac0f6af33675864183507f11bc6fc26602e0c3d41a0792": {
+    "score": 60,
+    "matched": [
+      "C",
+      "Embedded C",
+      "Linux"
+    ],
+    "missing": [
+      "Networking",
+      "RDK/RDK-B",
+      "2-4 years experience"
+    ],
+    "reason": "Candidate has 1 year experience vs 2-4 required, lacks networking and RDK expertise."
+  },
+  "341883707fc8e35f0533dc751d24ed04873be4d67140b834a8595699c53995e5": {
+    "score": 85,
+    "matched": [
+      "Embedded C"
+    ],
+    "missing": [
+      "BSP",
+      "Testing",
+      "Validation"
+    ],
+    "reason": "Core skill Embedded C matches; BSP, testing, validation not explicitly listed in profile."
+  },
+  "ad5f7ad81d93ce7fa226a19954826974a1289a09b1d99a329c941659221151c1": {
+    "score": 30,
+    "matched": [
+      "PCB"
+    ],
+    "missing": [
+      "OrCAD",
+      "Virtuoso",
+      "Allegro",
+      "PSpice",
+      "Cadence"
+    ],
+    "reason": "Candidate lacks required Cadence/OrCAD/Virtuoso/Allegro/PSpice expertise for PCB design role."
+  },
+  "6ecbd038ddf79a266f68047560a7679b3750bc60b03ad33f9c53bbae83467a20": {
+    "score": 55,
+    "matched": [
+      "C programming language",
+      "firmware development environments"
+    ],
+    "missing": [
+      "project leadership",
+      "continuous improvement",
+      "2-6 years experience"
+    ],
+    "reason": "Experience requirement (2-6 years) exceeds candidate's 1 year; limited skill match beyond C language."
+  },
+  "a534c49a069de7e39c4c10e063ed5ca5c3fb35f0b20f17321f00b31293a83311": {
+    "score": 85,
+    "matched": [
+      "Embedded C",
+      "C++",
+      "Linux"
+    ],
+    "missing": [],
+    "reason": "Good match for embedded Linux role with matching core skills and preferred location."
+  },
+  "bfc883480c5d23e582f6d44644f785adb31ec5adfb655ce0a4d90c8635c5f51c": {
+    "score": 55,
+    "matched": [
+      "Embedded C",
+      "C"
+    ],
+    "missing": [
+      "RTOS",
+      "Embedded Linux",
+      "3-7 years experience"
+    ],
+    "reason": "Experience gap (1 vs 3-7 years) and missing RTOS/Embedded Linux expertise."
+  },
+  "672b31265565038427ccd83eb2f55f7c1b22f9c546e3f99ed7dc853b48c7e4ad": {
+    "score": 55,
+    "matched": [
+      "debugging",
+      "interfaces (UART, SPI, I2C, CAN)"
+    ],
+    "missing": [
+      "middleware",
+      "coding standards",
+      "3-7 years experience"
+    ],
+    "reason": "Role matches embedded firmware but requires significantly more experience than candidate has."
+  },
+  "524fd2110765c53721b9c4384cb8531f58e307c4f768a2c4887a41c1f57eadc1": {
+    "score": 95,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Python",
+      "Linux"
+    ],
+    "missing": [],
+    "reason": "Strong match for embedded C developer role with required skills and preferred location."
+  },
+  "238ef5636c92786bd44a65573c37b1e70c8173856e2948173767529ef732136b": {
+    "score": 30,
+    "matched": [],
+    "missing": [
+      "PLC programming",
+      "Structured Text",
+      "PROFINET",
+      "3-7 years experience"
+    ],
+    "reason": "Candidate lacks required PLC/automation skills and has insufficient experience for this 3-7 year role."
+  },
+  "8598de5a177746bd70a72b5505cc91e04ead6eabb9b13da61b33899ab39dbe1e": {
+    "score": 55,
+    "matched": [
+      "Embedded C",
+      "AUTOSAR"
+    ],
+    "missing": [
+      "EtherNet IP",
+      "UDS"
+    ],
+    "reason": "Partial skill match but experience gap (1yr vs 3-7yrs) and missing EtherNet IP/UDS."
+  },
+  "d1a421d70f60915e07a5276ae31b727a9f16a0be0301b032e5bf786aa43b0aed": {
+    "score": 45,
+    "matched": [
+      "C",
+      "C++",
+      "Linux"
+    ],
+    "missing": [
+      "3-7 years experience",
+      "Object Oriented Programming",
+      "design patterns",
+      "TCP/IP"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; missing OOP, design patterns, TCP/IP."
+  },
+  "8a7ad6017fe0183c3029557969cf3012c8de506836cb36dad452b272cf144332": {
+    "score": 55,
+    "matched": [
+      "C",
+      "C++"
+    ],
+    "missing": [
+      "Assembly",
+      "Linux",
+      "3-7 years experience"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; missing Assembly and Linux skills."
+  },
+  "63241b45e4cff2449e807a781d0fc8b704f4ab88ccf1b0b3e338dff0b6aaa9e2": {
+    "score": 45,
+    "matched": [
+      "C++"
+    ],
+    "missing": [
+      "Embedded Linux",
+      "CMake",
+      "GDB",
+      "Valgrind",
+      "Qt/QML",
+      "2-6 years experience"
+    ],
+    "reason": "Candidate has C++ but lacks required Embedded Linux, Qt/QML, and build/debug tools; experience below minimum."
+  },
+  "2f3184cd6aa906bd177d7f34c570b39122ee2be8e57e4c4b246e8d8b4028a6d0": {
+    "score": 35,
+    "matched": [
+      "FPGA"
+    ],
+    "missing": [
+      "Vivado tool knowledge",
+      "FPGA flow awareness",
+      "Digital design",
+      "Logic Design",
+      "2-6 years experience"
+    ],
+    "reason": "Experience mismatch and core embedded skills not aligned with FPGA design requirements."
+  },
+  "638cdb544b203e787b78e12b2e473efd8634174880351715bce26468552de243": {
+    "score": 5,
+    "matched": [
+      "Chennai"
+    ],
+    "missing": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM"
+    ],
+    "reason": "Role is procurement/buyer, not embedded/electronics engineering."
+  },
+  "7a22961341eb6863854b5f0702313be0a863e215b06a61c89c3ebfc53fbb3f13": {
+    "score": 20,
+    "matched": [
+      "electronics"
+    ],
+    "missing": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "AUTOSAR",
+      "Linux",
+      "Yocto",
+      "Device Driver",
+      "Bootloader",
+      "PCB",
+      "Altium",
+      "KiCad",
+      "MATLAB",
+      "Simulink",
+      "Verilog",
+      "VHDL",
+      "SystemVerilog",
+      "FPGA",
+      "Python",
+      "Git",
+      "Debugging",
+      "Oscilloscope",
+      "Logic Analyzer"
+    ],
+    "reason": "Generic fresher role lacking embedded/hardware specifics matching candidate's core skills."
   }
 }
