@@ -2394,5 +2394,37 @@
       "Logic Analyzer"
     ],
     "reason": "Generic fresher role lacking embedded/hardware specifics matching candidate's core skills."
+  },
+  "9f50572f136d94c752985dbe2e94cefb2f4dc70ae6c772eaf6abf8abaf9d43d2": {
+    "score": 20,
+    "matched": [
+      "Location: Bengaluru",
+      "Experience range: 1-5 years"
+    ],
+    "missing": [
+      "Embedded software/firmware skills",
+      "Microcontroller experience (STM32, ESP32)",
+      "Communication protocols (UART, SPI, I2C, CAN)",
+      "Hardware design tools (Altium, KiCad)",
+      "Relevant embedded/electronics role"
+    ],
+    "reason": "Role is computer repair, not embedded/electronics/hardware design."
+  },
+  "284821e303a757b6670fd4df2b02c293b17992d4b996af15b7cb40ac90e1761e": {
+    "score": 65,
+    "matched": [
+      "PCB",
+      "Altium",
+      "KiCad",
+      "Debugging",
+      "Oscilloscope",
+      "Logic Analyzer"
+    ],
+    "missing": [
+      "schematic capture",
+      "hardware testing",
+      "validation"
+    ],
+    "reason": "Candidate has hardware design tools and test equipment experience but lacks explicit schematic capture and validation background."
   }
 }
