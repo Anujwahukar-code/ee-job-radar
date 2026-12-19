@@ -2659,5 +2659,17 @@
       "electronics technician experience"
     ],
     "reason": "Role is an ITI technician position, not an engineering role matching candidate's embedded software/hardware skills."
+  },
+  "72cd694e190ab313cfa99ed624f0ce2d47d48ce4478e6eef6ce4157db9bf6806": {
+    "score": 45,
+    "matched": [
+      "PCB"
+    ],
+    "missing": [
+      "PCIe",
+      "USB",
+      "DDR"
+    ],
+    "reason": "Role matches target title but core embedded software skills don't align with PCB design requirements like PCIe, USB, DDR."
   }
 }
