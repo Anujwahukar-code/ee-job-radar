@@ -2426,5 +2426,238 @@
       "validation"
     ],
     "reason": "Candidate has hardware design tools and test equipment experience but lacks explicit schematic capture and validation background."
+  },
+  "9537c6569bf44f8b5ade1897fe38c9f80c4da0d63191311e55e943e2c419c2ab": {
+    "score": 80,
+    "matched": [
+      "C",
+      "C++",
+      "microcontrollers"
+    ],
+    "missing": [
+      "RTOS"
+    ],
+    "reason": "Good match for embedded software role with core C/C++ and microcontroller skills, but RTOS experience not explicitly listed."
+  },
+  "a5614b48e6c955b1fbb9ec8c32031ad3871bbdea29df1841ec06cafbf5e28be6": {
+    "score": 55,
+    "matched": [
+      "Embedded C",
+      "C"
+    ],
+    "missing": [
+      "BIOS",
+      "UEFI",
+      "System Firmware"
+    ],
+    "reason": "Candidate lacks BIOS/UEFI experience and has only 1 year vs required 3 years."
+  },
+  "51e2f3198157224403ed18abdef2be65346784744b83b3de77a5a2fe6e8ce52d": {
+    "score": 70,
+    "matched": [
+      "C",
+      "Python",
+      "embedded systems",
+      "debugging"
+    ],
+    "missing": [
+      "2-6 years experience",
+      "verification methodologies"
+    ],
+    "reason": "Experience requirement exceeds candidate's 1 year; core skills partially match."
+  },
+  "02ddc77579da8c2890007fdc7b55b1cff21ad97f172890be3ab3a3ef516f19fe": {
+    "score": 65,
+    "matched": [
+      "PCB",
+      "Hardware",
+      "Electronics"
+    ],
+    "missing": [
+      "2-7 years experience",
+      "NPD experience"
+    ],
+    "reason": "Role matches target titles and location, but requires more experience than candidate has."
+  },
+  "36756ee9bea881f366fad592efcf880d862a16e0486981719d7554473220ff9d": {
+    "score": 65,
+    "matched": [
+      "PCB"
+    ],
+    "missing": [
+      "OrCAD",
+      "Virtuoso",
+      "Allegro",
+      "PSpice"
+    ],
+    "reason": "Role matches target PCB design but requires specific Cadence tools not in candidate profile."
+  },
+  "7888717afa79cd42cfb23ef0e981edd3f0391781b86dc5604d26fc3965791335": {
+    "score": 65,
+    "matched": [
+      "Electronics"
+    ],
+    "missing": [
+      "PCBA"
+    ],
+    "reason": "Role matches electronics hardware but lacks detail on embedded firmware core skills."
+  },
+  "8e96b31ef4bfed2e174bbfdc9ee294256f97fb1002323d00b9b790d0e0e32662": {
+    "score": 70,
+    "matched": [
+      "Verilog",
+      "Debugging"
+    ],
+    "missing": [
+      "design verification",
+      "problem solving"
+    ],
+    "reason": "Role matches target title and location; candidate has Verilog and debugging but lacks explicit design verification experience."
+  },
+  "b51a0274d60964647cdd7a879b0e878aadd819b5b2d2948e1d7a10c8c37e259a": {
+    "score": 70,
+    "matched": [
+      "Testing",
+      "Validation",
+      "Root Cause Analysis",
+      "Debugging",
+      "Oscilloscope",
+      "Logic Analyzer",
+      "PCB",
+      "MATLAB",
+      "Simulink",
+      "Python",
+      "Git"
+    ],
+    "missing": [
+      "Power Electronics",
+      "AUTOSAR",
+      "Linux",
+      "Yocto",
+      "Device Driver",
+      "Bootloader",
+      "Verilog",
+      "VHDL",
+      "FPGA"
+    ],
+    "reason": "Candidate has relevant embedded/hardware debugging skills but lacks direct power electronics domain experience."
+  },
+  "7c695fdee571f83098f5fcc1cbbd2a8fa3f15c88d913b3dbd730cba6b5fecba8": {
+    "score": 30,
+    "matched": [
+      "Chennai"
+    ],
+    "missing": [
+      "power electronics"
+    ],
+    "reason": "Role requires power electronics expertise not in candidate's skillset."
+  },
+  "978d840834b9512733989aaf290e76b7cc10e70b074890f1a19c555ef44e6cca": {
+    "score": 25,
+    "matched": [
+      "Electronics Engineer title",
+      "Chennai location"
+    ],
+    "missing": [
+      "Embedded C",
+      "Microcontroller (STM32/ESP32/ARM Cortex)",
+      "Communication protocols (UART/SPI/I2C/CAN)",
+      "PCB design tools (Altium/KiCad)",
+      "Hardware debugging tools (Oscilloscope/Logic Analyzer)"
+    ],
+    "reason": "Job description focuses on technical support and documentation without mentioning embedded/hardware development skills."
+  },
+  "f4583b3dea651ba8e1add790b73124d5350d19daad0da8aace9713ec9baf7f14": {
+    "score": 65,
+    "matched": [],
+    "missing": [],
+    "reason": "Job description lacks specific skill requirements; generic electronics engineer role with matching experience and location."
+  },
+  "8afca05f0a64f9a10dcc0109d9ae3a2c9a7e2c0356ae7ecbcbcd30017bf4a147": {
+    "score": 40,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "Debugging"
+    ],
+    "missing": [
+      "Middleware",
+      "Coding standards",
+      "3-7 years experience"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; middleware and coding standards not explicitly in profile."
+  },
+  "c1ab8e5d08bbc877bbf5b738deb35c429b5d1074ad8d2fdeae06f9a26608fdf6": {
+    "score": 35,
+    "matched": [
+      "FPGA",
+      "VLSI Design Engineer"
+    ],
+    "missing": [
+      "ASIC design",
+      "VLSI design",
+      "Trainer experience",
+      "2 years experience"
+    ],
+    "reason": "Role is a VLSI trainer requiring 2+ years ASIC/FPGA design experience, mismatched with candidate's 1-year embedded firmware background."
+  },
+  "0a9a6229c45923a57d4b95462eb1f8e12076bd1be45017a16d69c81ee771e10c": {
+    "score": 40,
+    "matched": [
+      "VLSI",
+      "FPGA"
+    ],
+    "missing": [
+      "ASIC design",
+      "Semiconductor",
+      "Training experience",
+      "2 years experience"
+    ],
+    "reason": "Candidate's embedded firmware focus and 1 year experience don't align with VLSI trainer role requiring ASIC design and 2 years experience."
+  },
+  "aec0f34fd99c363062bfe71745b67f6131be989d8367d3bc8200e035bfcb1bf6": {
+    "score": 30,
+    "matched": [
+      "PCB (nice-to-have)",
+      "Pune location"
+    ],
+    "missing": [
+      "SMT",
+      "Production",
+      "Project Execution",
+      "2-7 years experience"
+    ],
+    "reason": "Job focuses on PCB production/SMT, not embedded firmware/design; candidate has 1 year vs 2-7 required."
+  },
+  "7d0f88560a4c0695bdda1d989fd1be3e97c1b4f931acee9da90e6fca37b072b6": {
+    "score": 75,
+    "matched": [
+      "Embedded Systems Engineer title aligns with target titles",
+      "Location Mumbai matches preferred locations",
+      "Experience 0-1 years matches candidate's 1 year"
+    ],
+    "missing": [
+      "Specific core skills (Embedded C, STM32, etc.) not mentioned in job description"
+    ],
+    "reason": "Job description lacks detail but title and location match candidate profile."
+  },
+  "352e974689685cbb0c97fee5bd621196d8d819b491df4bd8bce94f1f00bd61fd": {
+    "score": 15,
+    "matched": [],
+    "missing": [
+      "ITI qualification",
+      "electronics technician experience"
+    ],
+    "reason": "Role is an ITI technician position, not an engineering role matching candidate's embedded software/hardware skills."
   }
 }
