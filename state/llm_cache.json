@@ -2671,5 +2671,212 @@
       "DDR"
     ],
     "reason": "Role matches target title but core embedded software skills don't align with PCB design requirements like PCIe, USB, DDR."
+  },
+  "a93bef1d67c0c5a1d194e40553498c16d0bb8a5878ef2e1c777868d6eaab3166": {
+    "score": 80,
+    "matched": [
+      "Embedded",
+      "I2C",
+      "Microcontrollers"
+    ],
+    "missing": [
+      "Machine Learning"
+    ],
+    "reason": "Good match for firmware role with core embedded skills, but missing required machine learning experience."
+  },
+  "3cf859a56732657d3b629944f8ff6e458d88991928915c6102510bcb2fba98eb": {
+    "score": 35,
+    "matched": [
+      "Embedded",
+      "I2C",
+      "Microcontrollers"
+    ],
+    "missing": [
+      "3-7 years experience",
+      "Hardware design experience"
+    ],
+    "reason": "Experience mismatch (1 yr vs 3-7 yrs) and role leans hardware design over firmware."
+  },
+  "7c5a58854d6e471b02199cd8ae44121ff4136c9fa761b076b8026a802e8b3f03": {
+    "score": 35,
+    "matched": [
+      "Embedded",
+      "Oscilloscope",
+      "Hyderabad"
+    ],
+    "missing": [
+      "3-7 years experience",
+      "Power hardware expertise",
+      "Observability"
+    ],
+    "reason": "Candidate has only 1 year experience vs 3-7 required, and role focuses on power hardware while candidate's core skills are firmware-oriented."
+  },
+  "06bdaf137f200490af14ce72d9a100b68f90a876607e02b7fe66c2bf7a01b870": {
+    "score": 70,
+    "matched": [
+      "Embedded",
+      "Altium"
+    ],
+    "missing": [
+      "Data Science"
+    ],
+    "reason": "Good match for embedded hardware role but missing Data Science requirement."
+  },
+  "46bedb15a7d7ee9e8d80d035c27cf56514cf641c8be4475946877c267946774d": {
+    "score": 55,
+    "matched": [
+      "Embedded",
+      "C",
+      "C++",
+      "Microcontroller",
+      "ARM Cortex"
+    ],
+    "missing": [
+      "INTEGRITY RTOS",
+      "CMake",
+      "3-7 years experience",
+      "Consulting"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; missing INTEGRITY RTOS and CMake expertise."
+  },
+  "54485da7134cd4b831aef7c1c1a25e4c0f7026d1c45b87d107cb4451bc6718a1": {
+    "score": 75,
+    "matched": [
+      "Embedded",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM"
+    ],
+    "missing": [
+      "Cloud",
+      "Data Science",
+      "Communication Skills"
+    ],
+    "reason": "Role matches target title and location with strong embedded skill alignment, but requires Cloud and Data Science not in candidate profile."
+  },
+  "6671e2f6ef4bb384a12cb36b00d5612e44f5e07730007597b0840dbcb9f37541": {
+    "score": 55,
+    "matched": [
+      "Embedded"
+    ],
+    "missing": [
+      "Automation",
+      "Ethernet",
+      "Fire Safety",
+      "3-7 years experience"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; only Embedded skill matches."
+  },
+  "bf04a1c11bcb82ae5f14c080b08e761133d85c095c61d7d6d6eb0afb7ed9609d": {
+    "score": 20,
+    "matched": [],
+    "missing": [
+      "API",
+      "Bash",
+      "Data Science"
+    ],
+    "reason": "Job requires API, Bash, and Data Science which do not align with candidate's embedded firmware skillset."
+  },
+  "8b782faef7b405a3a4c0152a9e20aa0bd48cc4803fa0de2358c927bdb56876db": {
+    "score": 15,
+    "matched": [],
+    "missing": [
+      "Android",
+      "Automation",
+      "Bash",
+      "Data Science"
+    ],
+    "reason": "Job requires Android, Automation, Bash, Data Science and 3-7 years experience, not matching candidate's embedded firmware skills and 1 year experience."
+  },
+  "a8b755b92438a39d9a3e7351da87712381b926b58f54e61119e17066f2d34538": {
+    "score": 55,
+    "matched": [
+      "Hardware Design Engineer title matches target",
+      "Location Bengaluru matches preferred",
+      "PCB design skills (Altium, KiCad) in nice-to-have"
+    ],
+    "missing": [
+      "3-4 years experience required (candidate has 1 year)",
+      "Battery hardware design expertise",
+      "Power electronics/analog design experience"
+    ],
+    "reason": "Role matches target title and location but requires more experience and specific battery hardware expertise."
+  },
+  "9bb3d8a01e8cc634a52a5ed90a8fe0f98423201544e082f1fda33d9674aa685e": {
+    "score": 45,
+    "matched": [
+      "Hardware Design",
+      "Bengaluru"
+    ],
+    "missing": [
+      "BMS",
+      "3-4 years experience"
+    ],
+    "reason": "Experience requirement (3-4 years) exceeds candidate's 1 year; BMS-specific experience not indicated."
+  },
+  "023aacbb1b1f27231d3512a24e540357062730305c20b145b2ecfaa583921fcd": {
+    "score": 45,
+    "matched": [
+      "C++",
+      "Python",
+      "Linux"
+    ],
+    "missing": [
+      "Embedded Linux experience",
+      "Networking products experience",
+      "3-7 years experience"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; job description includes irrelevant non-embedded requirements."
+  },
+  "3c879a71a255f8f2cf317a021786c35fa45971aaf82204715d8cc4d70623b5b3": {
+    "score": 45,
+    "matched": [
+      "C++",
+      "Linux",
+      "Embedded"
+    ],
+    "missing": [
+      "Gstreamer",
+      "GDB",
+      "2-4 years experience"
+    ],
+    "reason": "Role requires Gstreamer multimedia framework and 2-4 years experience; candidate has 1 year and lacks Gstreamer."
+  },
+  "25cd08a9a1eda42edfd1c033abff4d2c61e8b3e816e19dc7c444283601020c5a": {
+    "score": 30,
+    "matched": [
+      "Bengaluru location",
+      "VLSI/Verification role aligns with target titles"
+    ],
+    "missing": [
+      "3-7 years experience required (candidate has 1 year)",
+      "RTL coding",
+      "Synthesis",
+      "Verilog/VHDL/SystemVerilog",
+      "FPGA experience"
+    ],
+    "reason": "Experience requirement far exceeds candidate's 1 year and core embedded skills don't match VLSI RTL design needs."
+  },
+  "681651114e0a92eeca65ed2482f9348fdb68363e7c72b21936469c12a14c6d78": {
+    "score": 35,
+    "matched": [],
+    "missing": [
+      "Bitbucket",
+      "Business Analysis",
+      "Communication Skills",
+      "Embedded Software",
+      "3-7 years experience"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year and core embedded skills not explicitly matched."
   }
 }

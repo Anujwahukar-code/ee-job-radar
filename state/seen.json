@@ -223,6 +223,13 @@
     "source": "shine",
     "title": "Test Engineer Software - Embedded"
   },
+  "1f91235ecc89a1dfc73a599a7e768abe084ebbb3": {
+    "company": "Bull",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "FIRMWARE ENGINEER"
+  },
   "1fb20b85601472b3822e107ef0b3eceb0e7eb0a4": {
     "company": "Capgemini Engineering",
     "first_seen": "2026-12-21T22:14:41.435924+00:00",
@@ -306,6 +313,13 @@
     "last_seen": "2026-12-08T03:56:48.993281+00:00",
     "source": "shine",
     "title": "Walk-in || Embedded Software Engineer- Urgent Hiring- Wagholi (Pune)"
+  },
+  "27e9a68c4d2f0e949ffe8435bae98695e1dd6188": {
+    "company": "Vicara",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "Firmware Engineer"
   },
   "2a7b067619ec000e7a1c8ddaf4d89ac2505167ca": {
     "company": "CONSULTBAE INDIA PRIVATE LIMITED",
@@ -713,6 +727,13 @@
     "source": "shine",
     "title": "Embedded Software & Hardware Engineer"
   },
+  "49e5f1af147b42d851da57769f65a762ec67fae3": {
+    "company": "MEEDEN LABS PRIVATE LIMITED",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "Hardware Design Engineer - Battery Center OF Excellence"
+  },
   "4a558be583b1675f3c6ca3ac035d139836d45765": {
     "company": "Ultraviolette Automotive",
     "first_seen": "2026-12-08T03:56:48.993281+00:00",
@@ -818,6 +839,13 @@
     "source": "shine",
     "title": "Embedded Firmware Engineer - Bios, Uefi, System Firmware"
   },
+  "5371b30d729ca1bd37db7be3c45e398471b74ada": {
+    "company": "Alignity Solutions",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "Software Developer / Embedded Software Engineer - INTEGRITY RTOS"
+  },
   "53c53dd572be535fce985412a532b74518c4c5de": {
     "company": "AarnaHRSolutionsPvtLtd",
     "first_seen": "2026-12-17T09:00:53.591377+00:00",
@@ -866,6 +894,13 @@
     "last_seen": "2026-12-18T08:56:19.745879+00:00",
     "source": "shine",
     "title": "PCB Design Engineer - Cadence, Orcad, Virtuoso"
+  },
+  "588f4f0f70188e473fe47a01de04ac37e6ec6fdb": {
+    "company": "Capgemini Engineering",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "Embedded Linux, C++/Python & Networking Products"
   },
   "58bf0a71345284cb613a6a3c8ec99a08eb496c02": {
     "company": "Creatigrity Technologies Pvt Ltd",
@@ -1133,6 +1168,13 @@
     "source": "shine",
     "title": "Embedded software engineer"
   },
+  "6c8ca7442b821ecc27dc55c940c3c95467fa5118": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "Embedded Software Engineer"
+  },
   "6cd6655b7327a119202845659cb2b39b998ddef2": {
     "company": "Softdel",
     "first_seen": "2026-12-08T03:56:48.993281+00:00",
@@ -1167,6 +1209,13 @@
     "last_seen": "2026-12-06T10:47:38.218318+00:00",
     "source": "shine",
     "title": "Electronics Engineer (DesignSpark PCB Specialist)"
+  },
+  "6fdd254cc524ad95b8ec4ca8d79b45810fc42e77": {
+    "company": "Texas Instruments India",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "Design Verification Engineer"
   },
   "7031ef5be7201f7fdced5942328c798dfc138982": {
     "company": "Inspiration Manpower Consultancy",
@@ -1203,12 +1252,26 @@
     "source": "shine",
     "title": "PCB ASSEMBLER"
   },
+  "7202f60a88186df2102965e16b6d3768ffe73dec": {
+    "company": "Cadence",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "Firmware Engineer II"
+  },
   "721e3c8bba564b9b0af7e20c07dca26edfae0acd": {
     "company": "Sunrisesys",
     "first_seen": "2026-12-08T03:56:48.993281+00:00",
     "last_seen": "2026-12-08T03:56:48.993281+00:00",
     "source": "shine",
     "title": "FPGA Design engineer"
+  },
+  "725b473584489568895d6ae151fcad71ef51e128": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "Embedded Software Engineer"
   },
   "7396ecf3defb1170589a241597ef1828e9ade119": {
     "company": "IT Business Management Solutions India Private Limited",
@@ -1651,6 +1714,13 @@
     "source": "shine",
     "title": "Embedded Systems Engineer"
   },
+  "9bdec8fb119bd9b64df4315a5ff3dffac7a2e52a": {
+    "company": "Harvested Robotics",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "Embedded Hardware Engineer"
+  },
   "9d1a169bb0f02ab5a0feac8103d098fd47c88b28": {
     "company": "OneIoT",
     "first_seen": "2026-12-09T15:37:24.567730+00:00",
@@ -1826,12 +1896,26 @@
     "source": "shine",
     "title": "Electronics Engineer - Pcba"
   },
+  "ab20eee76b0040f4eb8da24df21e6f7cefa43124": {
+    "company": "Harvested Robotics",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "Embedded Hardware Engineer - Power"
+  },
   "ab5941007a28f0fe01b64736dad61faf2db52f60": {
     "company": "Search With Mind",
     "first_seen": "2026-12-17T09:00:53.591377+00:00",
     "last_seen": "2026-12-17T09:00:53.591377+00:00",
     "source": "shine",
     "title": "Hardware Design Engineer - Design Development"
+  },
+  "ac4178256cbc585bfac902ced6b48e13dc6c25d1": {
+    "company": "Synopsys",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "VLSI Digital Design and Verification Apprenticeship"
   },
   "adaefdb097827f0a91eb45cc8ec3025cbdc0d9cb": {
     "company": "ALTEN India",
@@ -1910,6 +1994,13 @@
     "source": "shine",
     "title": "Engineer Embedded C (Nacharam)"
   },
+  "b1698af800b63c6aa9f642d2d338acaa34484426": {
+    "company": "Harvested Robotics",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "Firmware Engineer"
+  },
   "b1776cae023a8021c84ec01a9e2df0f5cdce7610": {
     "company": "Placement Local",
     "first_seen": "2026-12-19T08:33:11.579231+00:00",
@@ -1944,6 +2035,13 @@
     "last_seen": "2026-12-19T08:33:11.579231+00:00",
     "source": "shine",
     "title": "Electronics Engineer - Pcba"
+  },
+  "b490d3aa304910a0831068f65461e779ae434124": {
+    "company": "MEEDEN LABS PRIVATE LIMITED",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "Hardware Design Engineer - BMS"
   },
   "b5a0932dac6bd42c4bdbaa92528391b04d9a7e28": {
     "company": "iqlabs.io",
@@ -2029,6 +2127,13 @@
     "source": "shine",
     "title": "Embedded Software Engineer - Embedded C, BSP, Testing"
   },
+  "bced552f1ef606122f59aa960ea9e43b06fb4a14": {
+    "company": "Capgemini",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "Firmware Engineer"
+  },
   "bd69dcb3a88037c13b4ab077fb995f71bd08536b": {
     "company": "Groupe SII",
     "first_seen": "2026-12-17T09:00:53.591377+00:00",
@@ -2063,6 +2168,13 @@
     "last_seen": "2026-12-09T15:37:24.567730+00:00",
     "source": "shine",
     "title": "Embedded Engineer-Robotics (Nungambakkam)"
+  },
+  "bf1b7f542e844bcba22094e9a1d8ee9db8c596ad": {
+    "company": "Honeywell International",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "Embedded Engr II"
   },
   "bf48d5d20b6a95e00cb9fe5d2aa2bf2fee12c6e0": {
     "company": "Danfoss",
@@ -2274,6 +2386,13 @@
     "source": "shine",
     "title": "Electronics Engineer"
   },
+  "ce1f580c95a135b558f651a8712be91945dc6af3": {
+    "company": "Sanlayan",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "Engineer/Sr Engineer Embedded Software"
+  },
   "ce247af14d0e9fd03969c9770b0f6ac5295de7eb": {
     "company": "Info Origin Inc.",
     "first_seen": "2026-12-08T03:56:48.993281+00:00",
@@ -2427,6 +2546,13 @@
     "last_seen": "2026-12-17T09:00:53.591377+00:00",
     "source": "shine",
     "title": "Software Developer - Software Testing, Hardware Testing, Test Systems"
+  },
+  "ddbd477ca48f8eb0193e2eb7e7ac90bc4c996f86": {
+    "company": "LIVEC STAFFING SERVICES PRIVATE LIMITED",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "Embedded C++ Developer - Linux, Gstreamer, GDB"
   },
   "de21eb976eb4933670e6ca8367411112a28a7e6d": {
     "company": "GS Infotech",
@@ -2658,6 +2784,13 @@
     "last_seen": "2026-12-12T17:23:30.360071+00:00",
     "source": "shine",
     "title": "PCB Layout Engineer - Dc-dc Converters"
+  },
+  "ee816459c5fca9557ef9811044614baac30be022": {
+    "company": "Automios",
+    "first_seen": "2026-12-22T09:33:36.492027+00:00",
+    "last_seen": "2026-12-22T09:33:36.492027+00:00",
+    "source": "shine",
+    "title": "Embedded Systems Hardware Engineer"
   },
   "eff20aa165b2cd06ffb02500da9791fea75e927b": {
     "company": "GS Infotech",
