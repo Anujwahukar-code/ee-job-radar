@@ -2878,5 +2878,18 @@
       "3-7 years experience"
     ],
     "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year and core embedded skills not explicitly matched."
+  },
+  "6dd8b35941373ee98e53e4ee6a269e76bd45cf54d3d411f9790132cbae06aebc": {
+    "score": 35,
+    "matched": [
+      "Electronics Engineer",
+      "Bengaluru"
+    ],
+    "missing": [
+      "wiring diagrams",
+      "wiring harness",
+      "harness design documentation"
+    ],
+    "reason": "Role focuses on wiring harness design, not embedded software/firmware or PCB design."
   }
 }
