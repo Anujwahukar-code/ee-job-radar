@@ -20,6 +20,13 @@
     "source": "shine",
     "title": "Walk-in | Firmware Developer"
   },
+  "037099c67f75da8cb8ef1b0c4f77a579080a9cf2": {
+    "company": "People First Consultants Pvt Ltd",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Automation Engineer - Hardware Design, PLC, Servo"
+  },
   "051e760e384a1047a21feedfc4472a7e387a99c1": {
     "company": "AarnaHRSolutionsPvtLtd",
     "first_seen": "2026-12-17T09:00:53.591377+00:00",
@@ -188,12 +195,26 @@
     "source": "shine",
     "title": "Embedded/Firmware Engineer"
   },
+  "17503057b3a1dd387f6cd72b1e455a5d83aa8bce": {
+    "company": "AMETEK",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Electronics Technician"
+  },
   "183b863923587107c9e8875353463f84f506e7a3": {
     "company": "controlytics ai private limited",
     "first_seen": "2026-12-09T15:37:24.567730+00:00",
     "last_seen": "2026-12-09T15:37:24.567730+00:00",
     "source": "shine",
     "title": "Firmware Developer"
+  },
+  "1907d3d1dd2f07cd220c9ca38b035b374278d137": {
+    "company": "NTECH IT SOLUTIONS PRIVATE LIMITED",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Embedded Software Engineer - Bios, Uefi, Embedded C"
   },
   "1956d64f6e10558fae97c607d9b66ecb7c376711": {
     "company": "N.T. BLOOMFIELD ENTERPRISES (NATIONAL TECHNOLOGY)",
@@ -215,6 +236,20 @@
     "last_seen": "2026-12-06T10:47:38.218318+00:00",
     "source": "shine",
     "title": "Firmware Engineer"
+  },
+  "1e0e668c1846f45e412ceacdfb3e01502946eaa4": {
+    "company": "Quantumsolution",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Design Verification Engineer ( pipeline experience)"
+  },
+  "1e5f60537fa47bb79bfaa713703f87ad4cf2d5e1": {
+    "company": "Tradesmen Garments",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Electronics Technician - Repair AND Maintenance, Installation"
   },
   "1f083f7bffe94697a94c3fef68eb48def081556f": {
     "company": "Festo Corporation",
@@ -404,6 +439,13 @@
     "last_seen": "2026-12-09T15:37:24.567730+00:00",
     "source": "shine",
     "title": "Electronics Quality Engineer"
+  },
+  "30214554f71329678cf0b88e01e254f08844a185": {
+    "company": "SPEED",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "J_1380 - Embedded Software Engineer (Embedded C & RTOS)"
   },
   "30a9bccc4297cf9459cb8edfec4cf74cbfbd9c86": {
     "company": "IDESLABS PRIVATE LIMITED",
@@ -629,6 +671,13 @@
     "source": "shine",
     "title": "Power Electronics Engineer - Liteon"
   },
+  "42af58db88986691d9a02637e9183964a8fab4d7": {
+    "company": "Ohmium",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Junior Engineer - Power electronics, Testing and Validation"
+  },
   "43a06c4cd72b0a26d246aec16819e4b88d884aaf": {
     "company": "Honeywell Aerospace",
     "first_seen": "2026-12-17T09:00:53.591377+00:00",
@@ -804,6 +853,13 @@
     "source": "shine",
     "title": "Embedded Firmware Engineer -RTOS"
   },
+  "50a498bdf60be5bd7040b0dc202400ef9a5b062b": {
+    "company": "Truminds Software Systems",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Embedded Developer"
+  },
   "50e1d939afd6984354ac34b9114899288c62fb94": {
     "company": "Industrial Scientific",
     "first_seen": "2026-12-18T08:56:19.745879+00:00",
@@ -916,6 +972,13 @@
     "source": "shine",
     "title": "Engineer - Hardware validation"
   },
+  "5adf8221b01658aab3dd5cd6020687e99edf76c9": {
+    "company": "SPEED",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "J_1379 - Electronics Hardware Design Engineer"
+  },
   "5af360eda6aa2a981200b1616c08a1b404fcef08": {
     "company": "Vact Technologies",
     "first_seen": "2026-12-08T03:56:48.993281+00:00",
@@ -936,6 +999,13 @@
     "last_seen": "2026-12-10T17:24:18.189893+00:00",
     "source": "shine",
     "title": "Embedded Developer (Athipalayam)"
+  },
+  "5d0d05fdb1ec1650d582bb0b530f54ae50c7c645": {
+    "company": "Tradesmen Garments",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Electronics Technician - Repair AND Maintenance, Installation"
   },
   "5d74c82afbd687361224941cebe2ac4c9a5ff358": {
     "company": "SyncroSquad",
@@ -985,6 +1055,13 @@
     "last_seen": "2026-12-13T16:39:17.765097+00:00",
     "source": "shine",
     "title": "Application Engineer - Power Electronics, Power Quality"
+  },
+  "60fdcff125c1947162d641a0766fbfd54c103dcc": {
+    "company": "Aeron Systems",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Embedded Product Test Engineer"
   },
   "611b974a096445074acaba94da66e6e38b462c94": {
     "company": "Delta IoT Solutions PVT LTD.",
@@ -1343,6 +1420,13 @@
     "source": "shine",
     "title": "Hardware Design Engineer - Embedded Design, PCB Designing, PCB Design Engineer"
   },
+  "79c7202b2d245e57c621188f1397796f46c90b2f": {
+    "company": "GNDSOlutions",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Embedded Software Engineer"
+  },
   "79e1ec0375d2557056d73a5604f7bbb6df348b2c": {
     "company": "Cadence",
     "first_seen": "2026-12-21T09:32:26.694604+00:00",
@@ -1504,6 +1588,13 @@
     "source": "shine",
     "title": "Electronics Technician - ITI"
   },
+  "894abd02e42c3de66c27763f4b7aa9e73816a361": {
+    "company": "Aeron Systems",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "PCB Design Engineer"
+  },
   "89a2ade9512f06c81db2d5bf1ae8a1de9adf1e3b": {
     "company": "Jobhut Consultancy Private Limited",
     "first_seen": "2026-12-15T22:09:01.305289+00:00",
@@ -1553,12 +1644,26 @@
     "source": "shine",
     "title": "Embedded Systems Engineer - Cdac Embedded, Fresher"
   },
+  "8d1eb605e393e9a541121ed2e5803fa69593a6d3": {
+    "company": "NTECH IT SOLUTIONS PRIVATE LIMITED",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Embedded Software Engineer - Bios, Uefi, Embedded C"
+  },
   "8d487fb03fb92df020bdaafaa6eb35f1a0a55fd5": {
     "company": "SyncroSquad",
     "first_seen": "2026-12-16T13:47:48.875368+00:00",
     "last_seen": "2026-12-16T13:47:48.875368+00:00",
     "source": "shine",
     "title": "Embedded Software Engineer - Embedded C, BSP, Testing"
+  },
+  "8dabed329a2a74980bbba2ffaaa01b05e1ef2cdc": {
+    "company": "Sanlayan",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Engineer/ Sr Engineer Hardware Design"
   },
   "8fbbeb1a2ef0f75d01d380432d5bdcb3ada5df18": {
     "company": "HelixBeat",
@@ -1587,6 +1692,13 @@
     "last_seen": "2026-12-16T13:47:48.875368+00:00",
     "source": "shine",
     "title": "Audio System Software Engineer - C/c++, Embedded Systems, Audio Drivers"
+  },
+  "91e266ae17f9d28b3bdbe0052a5597447df6e4a3": {
+    "company": "Capgemini",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Hardware Engineer"
   },
   "9221339c92336068b32b4f171ddbb8ed72fef64f": {
     "company": "Sprint Inc Systems",
@@ -1784,6 +1896,13 @@
     "source": "shine",
     "title": "Embedded Audio Software Engineer (C/C++)"
   },
+  "a1400fcbe0beadd22c920f18c67a0b7be7efbdef": {
+    "company": "GNDSOlutions",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Embedded Software Engineer"
+  },
   "a271cdb789579bd07413d6f4730f1643ba134572": {
     "company": "Neo Plus",
     "first_seen": "2026-12-08T03:56:48.993281+00:00",
@@ -1945,6 +2064,13 @@
     "source": "ashby",
     "title": "SoC RTL Design Engineer"
   },
+  "ae1d3715d6ea5fd81b8989d610f2d87cf083f1c0": {
+    "company": "Ajira Services",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Diploma Electronics Engineer"
+  },
   "ae1e50a128b5c2d169b7c876fd510f5e48cc1cf1": {
     "company": "Siera IT Services Private Limited",
     "first_seen": "2026-12-12T17:23:30.360071+00:00",
@@ -2021,6 +2147,13 @@
     "last_seen": "2026-12-15T22:09:01.305289+00:00",
     "source": "shine",
     "title": "Embedded C Developer - C++, Python, Linux"
+  },
+  "b2b56c99b65f33de37292e159c8da9bb0b641c74": {
+    "company": "AMETEK",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "FPGA Engineer"
   },
   "b2e83126831a4a4fecabacf9ea79c68f482e0af2": {
     "company": "IQuest Management Consultants Pvt Ltd. Hiring For Client of Iquest Consultant",
@@ -2365,6 +2498,13 @@
     "source": "shine",
     "title": "Signal Integrity Engineer - Power Integrity, PCB"
   },
+  "cc51d716c4636e654cbdba0dc598b9593b21cd16": {
+    "company": "Skyroot Aerospace",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Embedded Software Engineer"
+  },
   "cc6adbc908dca07755c565fdbad5a0f9e2afb664": {
     "company": "Motive",
     "first_seen": "2026-12-06T10:47:38.218318+00:00",
@@ -2406,6 +2546,13 @@
     "last_seen": "2026-12-08T03:56:48.993281+00:00",
     "source": "shine",
     "title": "Hiring Hardware Design Engineer (Fire & Safety Domain)"
+  },
+  "cf4cf1cc626f47ed074340b17acac1eac77dc7d0": {
+    "company": "A2MAC1",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Costing and Insights Engineer - Power Electronics & Inveter"
   },
   "cfa573f7500b6b35d926391c300f8da574a9cf1c": {
     "company": "UST",
@@ -2504,6 +2651,13 @@
     "last_seen": "2026-12-06T10:47:38.218318+00:00",
     "source": "shine",
     "title": "Hardware (TK57ST RM 4626)"
+  },
+  "db5ef7acc434b72a0b2b5ba0acd1094e3d8467b7": {
+    "company": "Capgemini",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Electronics & Semiconductor Engineer"
   },
   "dbb7506ebc02d7856854a3f5aa6e8d20893f431c": {
     "company": "BANGALORE JOBHUNTERR INDIA PRIVATE LIMITED",
@@ -2715,6 +2869,13 @@
     "source": "shine",
     "title": "Walk-in | Firmware Developer"
   },
+  "e953613a507ac92e07080ae02482f363e129a2dc": {
+    "company": "Magna",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Electronics Engineer"
+  },
   "e961744f1d1edf8e4e2491ac639181e8b096da33": {
     "company": "Analogics Tech India",
     "first_seen": "2026-12-08T03:56:48.993281+00:00",
@@ -2812,6 +2973,13 @@
     "last_seen": "2026-12-19T18:48:09.303730+00:00",
     "source": "shine",
     "title": "Hardware Engineer"
+  },
+  "f0562d1ad1be4536b7cbcb63d27069d073e9e1fe": {
+    "company": "AMETEK",
+    "first_seen": "2026-12-23T09:11:10.437374+00:00",
+    "last_seen": "2026-12-23T09:11:10.437374+00:00",
+    "source": "shine",
+    "title": "Electronics Technician"
   },
   "f05d37a61e0886fc41e95dbb8f7e6c8a41e94c3f": {
     "company": "LIVEC STAFFING SERVICES PRIVATE LIMITED",

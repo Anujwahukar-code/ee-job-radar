@@ -2891,5 +2891,271 @@
       "harness design documentation"
     ],
     "reason": "Role focuses on wiring harness design, not embedded software/firmware or PCB design."
+  },
+  "e8bad1de74f49d4f4f513b9a61ae6f00d414654fafcb3d36b1288d37a63c61a4": {
+    "score": 90,
+    "matched": [
+      "Embedded C",
+      "SPI",
+      "I2C",
+      "Hyderabad location",
+      "Experience 0-4 years"
+    ],
+    "missing": [
+      "FreeRTOS"
+    ],
+    "reason": "Strong match on core embedded skills and location, but FreeRTOS not listed in candidate profile."
+  },
+  "1f276075d18a2d639da137839b6d30d3f2c7b2b71b02e040cb95893cb6188169": {
+    "score": 55,
+    "matched": [
+      "Embedded C",
+      "Embedded software development"
+    ],
+    "missing": [
+      "RTOS"
+    ],
+    "reason": "Candidate has Embedded C but lacks RTOS experience and has less experience than required."
+  },
+  "bce3d79de395e0fe364eca43ad9214468fc9ff51647e338ebf6f0d2671f63eec": {
+    "score": 30,
+    "matched": [
+      "Altium",
+      "KiCad"
+    ],
+    "missing": [
+      "Cadence Allegro",
+      "SPICE",
+      "3-7 years experience"
+    ],
+    "reason": "Candidate has only 1 year experience vs 3-7 required, and core embedded software skills don't align with hardware design focus."
+  },
+  "1a5c4f694d8075aea02588544f82ce074d87b3beedecbaf7faf5b4daecc6e6a8": {
+    "score": 45,
+    "matched": [
+      "Embedded C"
+    ],
+    "missing": [
+      "BIOS",
+      "UEFI",
+      "EDK"
+    ],
+    "reason": "Candidate lacks BIOS/UEFI/EDK experience and has only 1 year vs required 3 years."
+  },
+  "52a8fa1e7a89e8ebd539e9cc7ff3b585bde5dae261162e3eaebc9d9b7044619c": {
+    "score": 65,
+    "matched": [
+      "Hardware Engineer title",
+      "Pune location",
+      "0-4 years experience",
+      "FPGA (nice-to-have)"
+    ],
+    "missing": [
+      "Core embedded skills (Embedded C, STM32, etc.) not required",
+      "PCB design tools not mentioned"
+    ],
+    "reason": "Role matches target title and location but only requires FPGA, which is a nice-to-have for the candidate."
+  },
+  "29393ace4b14043a5682f5c4e14481456ec3916a9378771ec7fbbe0685b4e9ee": {
+    "score": 90,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++"
+    ],
+    "missing": [],
+    "reason": "Good match for embedded software role with matching core skills and location."
+  },
+  "9bed1f0c6a1c4ea7a8ddd7a855131d18fb6ba3ab5349b6039afc898bc15c8889": {
+    "score": 65,
+    "matched": [
+      "PCB Design Engineer",
+      "Pune",
+      "Altium",
+      "PCB"
+    ],
+    "missing": [
+      "2-6 years experience",
+      "Manufacturing"
+    ],
+    "reason": "Role matches target title and location, but experience requirement exceeds candidate's 1 year and core skills are more firmware-oriented."
+  },
+  "0ee807f256afb570fc13493d768bf72801f1c04ce0effa444e645c8f1e4ef4aa": {
+    "score": 30,
+    "matched": [
+      "Altium"
+    ],
+    "missing": [
+      "Ansys",
+      "Data Analysis",
+      "Data Science",
+      "3-10 years experience"
+    ],
+    "reason": "Seniority mismatch (3-10 years vs 1 year) and core embedded skills not required."
+  },
+  "cc19ee0f8cd884a1fd71fbd6dbe32ac56b3e235e83c01d315527b34ade3dbaf9": {
+    "score": 55,
+    "matched": [
+      "Electronics Engineer",
+      "Pune",
+      "0-1 years experience"
+    ],
+    "missing": [
+      "Diploma qualification",
+      "Embedded C",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "AUTOSAR",
+      "Linux",
+      "Yocto",
+      "Device Driver",
+      "Bootloader",
+      "PCB",
+      "Altium",
+      "KiCad",
+      "MATLAB",
+      "Simulink",
+      "Verilog",
+      "VHDL",
+      "SystemVerilog",
+      "FPGA",
+      "Python",
+      "Git",
+      "Debugging",
+      "Oscilloscope",
+      "Logic Analyzer"
+    ],
+    "reason": "Job requires diploma and lacks embedded specifics; candidate's embedded skills not mentioned."
+  },
+  "96c21786a19a231c4bfbb557b298ed65770d8c5810907592c9144c5aa64054e8": {
+    "score": 78,
+    "matched": [
+      "Verilog",
+      "VHDL",
+      "SystemVerilog",
+      "I2C"
+    ],
+    "missing": [],
+    "reason": "Good match for entry-level FPGA role with matching HDL and I2C skills."
+  },
+  "602707f721b8edbbeddfa95209f9b153d1bd4770a5556e53417db37d88a25d51": {
+    "score": 20,
+    "matched": [
+      "Verification Engineer target title",
+      "Hyderabad location"
+    ],
+    "missing": [
+      "RTL verification",
+      "3-7 years experience",
+      "Mentoring",
+      "Training",
+      "Testplan development"
+    ],
+    "reason": "Candidate's embedded firmware experience doesn't match RTL verification requirements and seniority level."
+  },
+  "e5925835aee0c5a426caaffb23cd56feda6f0c885eab989602ef28151b28375d": {
+    "score": 65,
+    "matched": [
+      "FPGA"
+    ],
+    "missing": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM"
+    ],
+    "reason": "Role requires FPGA expertise; candidate's core skills are embedded software with only nice-to-have FPGA exposure."
+  },
+  "1beead48be470a305693604f207ba699623c04ce5e9a107792eb1d3931a164c9": {
+    "score": 75,
+    "matched": [
+      "Embedded",
+      "FPGA"
+    ],
+    "missing": [
+      "Ethernet"
+    ],
+    "reason": "Good match for hardware design role with embedded and FPGA skills, but lacks Ethernet experience."
+  },
+  "c28f850cac41f31858b4940f791850f88206eb4ccb06154e2b6a7bd9008b8c8a": {
+    "score": 20,
+    "matched": [
+      "PCB"
+    ],
+    "missing": [
+      "Inverter",
+      "Casting",
+      "Forging",
+      "Costing",
+      "Power Electronics"
+    ],
+    "reason": "Role focuses on costing and insights for power electronics/inverter manufacturing, not embedded software/hardware design."
+  },
+  "3a6eae9741e1acb528ed21ac9afc9b45eb79584aed3669de561d767c1ee3e040": {
+    "score": 20,
+    "matched": [
+      "oscilloscope"
+    ],
+    "missing": [
+      "manual dexterity",
+      "DMM",
+      "soldering techniques",
+      "3-7 years experience"
+    ],
+    "reason": "Technician role requires more experience and hands-on hardware skills not aligned with candidate's embedded development profile."
+  },
+  "76e9802126c0a3253b480bd71c472a2820782d10ca8fd3d48d1583d056ac1179": {
+    "score": 30,
+    "matched": [
+      "Location: Hyderabad",
+      "Title: Embedded Developer"
+    ],
+    "missing": [
+      "Experience: 2-6 years required (candidate has 1 year)",
+      "Core embedded skills (Embedded C, Microcontroller, STM32, UART, SPI, I2C, CAN, GPIO, ADC, PWM) not mentioned",
+      "Required skills: Agile, Analytics, Automation, Data Science not in candidate profile"
+    ],
+    "reason": "Job requires more experience and a skill set focused on Agile/Analytics/Automation/Data Science, not matching candidate's embedded firmware background."
+  },
+  "1273ca4a9c137b0cc84f6be1ed9a095913de41411518c014a8c6a1a39cdf09ea": {
+    "score": 15,
+    "matched": [
+      "Location match (Chennai)"
+    ],
+    "missing": [
+      "Embedded software/firmware skills",
+      "Engineering role",
+      "Experience level (1 vs 3-6 years)"
+    ],
+    "reason": "Job is a technician repair/maintenance role requiring 3-6 years experience, not an embedded engineering position."
+  },
+  "71225eae5de0e5d6aa7b3a74403e7e67f25dde80b31aa5d58e8cd4dc6b52200c": {
+    "score": 25,
+    "matched": [],
+    "missing": [
+      "automation",
+      "PLC",
+      "servo"
+    ],
+    "reason": "Job requires industrial automation (PLC, servo) experience not in candidate's embedded firmware/hardware background."
   }
 }
