@@ -55,6 +55,13 @@
     "source": "shine",
     "title": "Embedded C++ Developer - Linux"
   },
+  "05d617c0cbec0c49b68129bb28a30fac8b65c0d7": {
+    "company": "Microchip Technology",
+    "first_seen": "2026-12-28T10:15:26.437137+00:00",
+    "last_seen": "2026-12-28T10:15:26.437137+00:00",
+    "source": "shine",
+    "title": "PCB Design Engineer"
+  },
   "06416112b0da2fc392c4ee3fd6ef4e8f0ee4e230": {
     "company": "MEEDEN LABS PRIVATE LIMITED",
     "first_seen": "2026-12-17T09:00:53.591377+00:00",
@@ -313,6 +320,13 @@
     "last_seen": "2026-12-06T10:47:38.218318+00:00",
     "source": "shine",
     "title": "Embedded Engineer"
+  },
+  "1b37abc433065400a6843a1a6422679ed4e09a43": {
+    "company": "G-TEK CORPORATION PRIVATE LIMITED",
+    "first_seen": "2026-12-28T10:15:26.437137+00:00",
+    "last_seen": "2026-12-28T10:15:26.437137+00:00",
+    "source": "shine",
+    "title": "Firmware Engineer"
   },
   "1b406bd7f8a94defe1c50fe7b244f9f4e42b33d1": {
     "company": "Randstad Sourceright",
@@ -1098,6 +1112,13 @@
     "source": "shine",
     "title": "Power Electronics Engineer - EV Chargers, Rd"
   },
+  "4d77c63fd39457a3efea575a4073478662b975ea": {
+    "company": "YASH Technologies",
+    "first_seen": "2026-12-28T10:15:26.437137+00:00",
+    "last_seen": "2026-12-28T10:15:26.437137+00:00",
+    "source": "shine",
+    "title": "Sr Consultant - Embedded Platform Security"
+  },
   "4e1d8d892e4cc2e9ab5c653c8fbf33c810fc8e5f": {
     "company": "Infovision HR Consulting Services Pvt Ltd",
     "first_seen": "2026-12-19T08:33:11.579231+00:00",
@@ -1279,6 +1300,13 @@
     "last_seen": "2026-12-18T08:56:19.745879+00:00",
     "source": "shine",
     "title": "PCB Design Engineer - Cadence, Orcad, Virtuoso"
+  },
+  "579f190b9fa07093c901129705206872e3326bce": {
+    "company": "YASH Technologies",
+    "first_seen": "2026-12-28T10:15:26.437137+00:00",
+    "last_seen": "2026-12-28T10:15:26.437137+00:00",
+    "source": "shine",
+    "title": "Sr Consultant - Embedded Platform Security"
   },
   "588f4f0f70188e473fe47a01de04ac37e6ec6fdb": {
     "company": "Capgemini Engineering",
@@ -2281,12 +2309,26 @@
     "source": "shine",
     "title": "Embedded Software Engineer"
   },
+  "94b98039aa31b7f8a1dcc35e0ec966acf1501dd7": {
+    "company": "Truminds Software Systems",
+    "first_seen": "2026-12-28T10:15:26.437137+00:00",
+    "last_seen": "2026-12-28T10:15:26.437137+00:00",
+    "source": "shine",
+    "title": "Embedded Developer"
+  },
   "94c1931819b24c7b0b4ae1c6632258f9386b60cd": {
     "company": "Super One Infotech Pvt. Ltd.",
     "first_seen": "2026-12-12T17:23:30.360071+00:00",
     "last_seen": "2026-12-12T17:23:30.360071+00:00",
     "source": "shine",
     "title": "PCB Layout Engineer - Dc-dc Converters"
+  },
+  "94d3ca69871ca4b12c7c182ec7d7fee3a3c0cd2d": {
+    "company": "Baker Hughes",
+    "first_seen": "2026-12-28T10:15:26.437137+00:00",
+    "last_seen": "2026-12-28T10:15:26.437137+00:00",
+    "source": "shine",
+    "title": "Electrical/Electronics Design Engineer"
   },
   "9541354a9019614c7b74808fffbe4aec9d45899f": {
     "company": "Sii Poland",
@@ -2364,6 +2406,13 @@
     "last_seen": "2026-12-08T03:56:48.993281+00:00",
     "source": "shine",
     "title": "C/C++ Developer (Embedded Systems) (Secunderabad)"
+  },
+  "99c73c671f0d9d2b6e40714695029c48830f1bc8": {
+    "company": "Resideo",
+    "first_seen": "2026-12-28T10:15:26.437137+00:00",
+    "last_seen": "2026-12-28T10:15:26.437137+00:00",
+    "source": "shine",
+    "title": "Sr Firmware Engineer II"
   },
   "9a160d3887f7afdfe9475218c71f8d7e59eb91c4": {
     "company": "SSD TRACETECH PCB PRIVATE LIMITED",
@@ -2553,6 +2602,13 @@
     "last_seen": "2026-12-26T08:59:46.687683+00:00",
     "source": "shine",
     "title": "PCB Layout Engineer - PCB Layout Design, Altium Designer, Multilayer PCB"
+  },
+  "a62bb92f26f63a9eb0c39cdc2f00fe8efae545ab": {
+    "company": "Wirelesscar 1601021574",
+    "first_seen": "2026-12-28T10:15:26.437137+00:00",
+    "last_seen": "2026-12-28T10:15:26.437137+00:00",
+    "source": "shine",
+    "title": "Service Reliability Engineer"
   },
   "a65fd1fefcab0f1d129e4a317334958d39216ee4": {
     "company": "Vision Krest Embedded Technologies",
@@ -2966,6 +3022,13 @@
     "last_seen": "2026-12-24T09:15:04.057423+00:00",
     "source": "shine",
     "title": "Electrical Design Engineer - Electrical Design Autocad, Power Electronics"
+  },
+  "bc7aeb90eac71e9403c563054d9c3065458fcde7": {
+    "company": "Hitachi",
+    "first_seen": "2026-12-28T10:15:26.437137+00:00",
+    "last_seen": "2026-12-28T10:15:26.437137+00:00",
+    "source": "shine",
+    "title": "C&P HVDC Hardware Design Engineer"
   },
   "bcb25c684da890188651d424bb74e2eb5057c7bb": {
     "company": "SyncroSquad",
@@ -3422,6 +3485,13 @@
     "source": "shine",
     "title": "Embedded C Developer"
   },
+  "d846ded0cbc414bedaac7a9e9d5877981165c441": {
+    "company": "Unistring Tech Solutions Pvt. Ltd.",
+    "first_seen": "2026-12-28T10:15:26.437137+00:00",
+    "last_seen": "2026-12-28T10:15:26.437137+00:00",
+    "source": "shine",
+    "title": "SoC Design Engineer"
+  },
   "d9149a720cd5f655d8b597fccede6bbc951aedb8": {
     "company": "EPIROC",
     "first_seen": "2026-12-25T09:27:49.735403+00:00",
@@ -3456,6 +3526,13 @@
     "last_seen": "2026-12-23T09:11:10.437374+00:00",
     "source": "shine",
     "title": "Electronics & Semiconductor Engineer"
+  },
+  "dba587c9d0a51c76c6834eda1510c0214ab39080": {
+    "company": "Venture Center",
+    "first_seen": "2026-12-28T10:15:26.437137+00:00",
+    "last_seen": "2026-12-28T10:15:26.437137+00:00",
+    "source": "shine",
+    "title": "Electronics & Communication Engineer-Embedded Systems, AI & Product Development"
   },
   "dbb7506ebc02d7856854a3f5aa6e8d20893f431c": {
     "company": "BANGALORE JOBHUNTERR INDIA PRIVATE LIMITED",
@@ -3722,6 +3799,13 @@
     "last_seen": "2026-12-14T17:59:08.320982+00:00",
     "source": "shine",
     "title": "Firmware / Device Driver Developer | Mirafra Technologies | Bangalore"
+  },
+  "e9c008414e34445fa1ca51ab37749ce17dbbd2e1": {
+    "company": "Weekday",
+    "first_seen": "2026-12-28T10:15:26.437137+00:00",
+    "last_seen": "2026-12-28T10:15:26.437137+00:00",
+    "source": "shine",
+    "title": "Analog Layout Engineer"
   },
   "ea208142053ef5a12bd64790f22b9a63bac169e2": {
     "company": "GoGlobal Solutions",
