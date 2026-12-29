@@ -3157,5 +3157,23 @@
       "servo"
     ],
     "reason": "Job requires industrial automation (PLC, servo) experience not in candidate's embedded firmware/hardware background."
+  },
+  "4a64b950553ae2aac278f71e258b73a8d132417105a154874c412f7f41aeaf8a": {
+    "score": 55,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "ARM Cortex",
+      "CAN"
+    ],
+    "missing": [
+      "radar",
+      "electrification",
+      "hydrogen",
+      "3-7 years experience"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; domain skills (radar, electrification, hydrogen) not in profile."
   }
 }
