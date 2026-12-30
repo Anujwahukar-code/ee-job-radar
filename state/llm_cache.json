@@ -3175,5 +3175,88 @@
       "3-7 years experience"
     ],
     "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; domain skills (radar, electrification, hydrogen) not in profile."
+  },
+  "ae03c0503fb1d42f658db194facb5169bd4cbecd789ff9d9279e0477988d0282": {
+    "score": 55,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "Device Driver"
+    ],
+    "missing": [
+      "RTOS",
+      "Zephyr",
+      "RISC-V",
+      "Device Drivers",
+      "2+ years experience"
+    ],
+    "reason": "Role matches target but requires RTOS/Zephyr/RISC-V expertise and 2 years experience which candidate lacks."
+  },
+  "0c3f0302e0b43aae54bc3157b560d2d87d1ad0c0dc4976675fd90d53e4b92ba2": {
+    "score": 35,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Linux"
+    ],
+    "missing": [
+      "RTOS",
+      "ThreadX",
+      "FreeRTOS",
+      "3-7 years experience"
+    ],
+    "reason": "Senior role requiring 3-7 years experience and RTOS expertise not matching candidate's 1-year profile."
+  },
+  "816ccbc8e42de235cd2b8dc9a2f460b24ef732f5a522e3fa641fd94211e49b6c": {
+    "score": 35,
+    "matched": [
+      "FreeRTOS",
+      "Linux"
+    ],
+    "missing": [
+      "RTOS",
+      "ThreadX"
+    ],
+    "reason": "Senior role requiring 3-7 years experience, candidate has 1 year; missing ThreadX and RTOS expertise."
+  },
+  "2efab5651d082d72ef39a4a1243aaca8acae1f0395b52373ab926839721d64db": {
+    "score": 30,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++"
+    ],
+    "missing": [
+      "Security",
+      "Penetration Testing",
+      "3-8 years experience"
+    ],
+    "reason": "Experience requirement (3-8 years) exceeds candidate's 1 year; security/penetration skills not in profile."
+  },
+  "84a92c0286c2a4a602e7dd7d8950c1d8741e99c0522db3037fdf28141a860a3b": {
+    "score": 35,
+    "matched": [
+      "embedded",
+      "firmware"
+    ],
+    "missing": [
+      "security",
+      "penetration",
+      "3-8 years experience"
+    ],
+    "reason": "Experience requirement (3-8 years) exceeds candidate's 1 year; security and penetration testing skills not in profile."
+  },
+  "a8d6415c5ac0c64cf85eed6bcf9b0781e6432ff80f3d1b0b0c4f861a9a1343aa": {
+    "score": 20,
+    "matched": [],
+    "missing": [
+      "penetration testing",
+      "security",
+      "3-8 years experience"
+    ],
+    "reason": "Role requires penetration testing/security expertise and 3-8 years experience; candidate has 1 year embedded development without security background."
   }
 }
