@@ -3258,5 +3258,276 @@
       "3-8 years experience"
     ],
     "reason": "Role requires penetration testing/security expertise and 3-8 years experience; candidate has 1 year embedded development without security background."
+  },
+  "12ef0cb3d31d7936975f2608c1285e3e5a46327439afcee26f1c4ee708f2186a": {
+    "score": 85,
+    "matched": [
+      "Embedded C",
+      "Microcontroller"
+    ],
+    "missing": [
+      "Hardware Support",
+      "Schematic"
+    ],
+    "reason": "Good match for embedded firmware role with core skills in Embedded C and microcontroller."
+  },
+  "42d4f2b32b8177f04f4aa054389411eccd89f14140fc9071c5c60c161fe60d04": {
+    "score": 85,
+    "matched": [
+      "Embedded C",
+      "Linux"
+    ],
+    "missing": [
+      "RTOS",
+      "IoT gateways"
+    ],
+    "reason": "Good match for embedded QA role with core Embedded C skill and preferred location."
+  },
+  "3d8c006326d22c12022d9e223d5a07a0c860e9bc06decb34c000b4f4f8918373": {
+    "score": 70,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "Device Driver"
+    ],
+    "missing": [
+      "RTOS",
+      "Zephyr"
+    ],
+    "reason": "Good core embedded skills match but lacks RTOS/Zephyr experience and requires 2 years experience."
+  },
+  "46d91cdfb1dcb9542cc59116ff503e2775fd6097a4457005dcc14fff1a7bddbc": {
+    "score": 70,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "ARM Cortex",
+      "Device Driver"
+    ],
+    "missing": [
+      "RTOS",
+      "Zephyr",
+      "RISC-V"
+    ],
+    "reason": "Candidate matches core embedded skills but lacks RTOS, Zephyr, and RISC-V experience required."
+  },
+  "bdeccb8606156772d12d740991102f8ddc28c5fdf6eafc6ff83d4dd66f3d935d": {
+    "score": 88,
+    "matched": [
+      "Embedded Product Test Engineer",
+      "Test Engineer",
+      "Hardware Test Engineer",
+      "Validation Engineer",
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "Debugging",
+      "Oscilloscope",
+      "Logic Analyzer",
+      "Python",
+      "Git",
+      "Pune"
+    ],
+    "missing": [],
+    "reason": "Role matches target titles and core embedded skills; location aligns with preferences."
+  },
+  "e8453cd257c93821469c07051d593acd6db51ea2809ce76196d705c33f50e9a9": {
+    "score": 90,
+    "matched": [
+      "Test Engineer",
+      "Hardware Test Engineer",
+      "Validation Engineer",
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "Debugging",
+      "Oscilloscope",
+      "Logic Analyzer"
+    ],
+    "missing": [
+      "Functional Testing",
+      "Product Validation",
+      "Reporting"
+    ],
+    "reason": "Strong match for embedded hardware test role with relevant embedded skills and preferred location."
+  },
+  "a6b33a4c9ebd46c6984ef6213174a8636b14b97c63dfcb709bc62fbcfd1c90c2": {
+    "score": 70,
+    "matched": [
+      "Embedded",
+      "Embedded Software"
+    ],
+    "missing": [
+      "Analytics",
+      "Data Analytics"
+    ],
+    "reason": "Job requires analytics skills not in candidate's core profile."
+  },
+  "eb4ad5718dff314345219cded000bff8afc4202dc959cde96dcbdde65d8e34a0": {
+    "score": 60,
+    "matched": [
+      "Embedded Software",
+      "Embedded"
+    ],
+    "missing": [
+      "3-7 years experience",
+      "Automation",
+      "Communication Skills"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; limited job description details."
+  },
+  "6ff6362dcb8bf1348476b00de8fc66f353674a354c9f64ff22d24f5cee48a2ca": {
+    "score": 70,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "CAN",
+      "UART",
+      "SPI",
+      "I2C",
+      "GPIO",
+      "ADC",
+      "PWM"
+    ],
+    "missing": [
+      "BMS",
+      "CMS",
+      "HIL testing",
+      "2-6 years experience",
+      "AUTOSAR",
+      "Linux",
+      "Yocto",
+      "Device Driver",
+      "Bootloader"
+    ],
+    "reason": "Role matches embedded domain but requires more experience and BMS/CMS domain expertise."
+  },
+  "2686fa95c71e1952ff5cf561220be30c6223d58bdee05a8876e81a0f801e0730": {
+    "score": 35,
+    "matched": [
+      "Python",
+      "UART"
+    ],
+    "missing": [
+      "USB",
+      "CLI"
+    ],
+    "reason": "Candidate has only 1 year experience vs 3-8 required, and lacks USB and CLI skills."
+  },
+  "8b7765d77e3243c466f259cfb233a0cf76dd11e51ccb929669d8d08f85e5d67d": {
+    "score": 45,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "Firmware"
+    ],
+    "missing": [
+      "Security",
+      "Penetration Testing",
+      "Firmware Security Analysis",
+      "Reverse Engineering",
+      "Cryptography",
+      "Secure Boot"
+    ],
+    "reason": "Experience gap (1 vs 3-8 years) and missing security/penetration testing skills."
+  },
+  "6fa5b12d196f17f1fd6da35ff723f20d4b0ffc5b59dada5f841e8920dd138466": {
+    "score": 30,
+    "matched": [
+      "embedded",
+      "firmware"
+    ],
+    "missing": [
+      "security",
+      "penetration",
+      "3-8 years experience"
+    ],
+    "reason": "Role requires firmware security/penetration expertise and 3-8 years experience, candidate has 1 year and no security skills."
+  },
+  "803e80b419da90752ceef7ae2b0afdb55698044fb82e6e27a607a1cba1fc21cb": {
+    "score": 20,
+    "matched": [
+      "embedded",
+      "firmware"
+    ],
+    "missing": [
+      "penetration testing",
+      "security",
+      "3-8 years experience"
+    ],
+    "reason": "Role requires penetration testing/security expertise and 3-8 years experience; candidate has 1 year embedded development experience without security background."
+  },
+  "8e6d67af18ed3e0e4630febdc5d5c2ebf6f4e613d126adc9c76ff99cc320d369": {
+    "score": 30,
+    "matched": [
+      "Python"
+    ],
+    "missing": [
+      "Jenkins",
+      "Azure DevOps",
+      "Bash",
+      "3-7 years experience"
+    ],
+    "reason": "Role requires DevOps tools (Jenkins, Azure DevOps) and 3-7 years experience, not matching candidate's embedded firmware background."
+  },
+  "7902852064968ec3509a596478c988366e798a4e65a2333b63c940276155792d": {
+    "score": 35,
+    "matched": [
+      "Chennai",
+      "Hardware Engineering"
+    ],
+    "missing": [
+      "3-7 years experience",
+      "PMIC Design Verification",
+      "SystemVerilog/UVM",
+      "Verification methodologies"
+    ],
+    "reason": "Senior verification role requiring 3-7 years experience and specialized PMIC verification skills not aligned with candidate's 1-year embedded firmware background."
   }
 }
