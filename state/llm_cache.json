@@ -3529,5 +3529,140 @@
       "Verification methodologies"
     ],
     "reason": "Senior verification role requiring 3-7 years experience and specialized PMIC verification skills not aligned with candidate's 1-year embedded firmware background."
+  },
+  "0508f6466aade3131c87a0e0586a6e2b54ce84eb8dc22ff48edaf8dcc5dd31aa": {
+    "score": 65,
+    "matched": [
+      "PCB",
+      "Altium"
+    ],
+    "missing": [
+      "High Speed Design",
+      "DDR"
+    ],
+    "reason": "Role matches target hardware titles but requires advanced PCB skills not in candidate's core experience."
+  },
+  "f8a32170a1491398d2199539c4ad73e85389e28906a490e5a172ce1f90225e47": {
+    "score": 30,
+    "matched": [
+      "PCB"
+    ],
+    "missing": [
+      "3-7 years experience",
+      "PCB design expertise",
+      "Process improvement",
+      "Manufacturing",
+      "Compliance"
+    ],
+    "reason": "Experience mismatch (1 vs 3-7 years) and core skills are embedded firmware not PCB design."
+  },
+  "d44108ccf753cfe30294fd440464a9bbeab93f404141cddde6984c4e6347772e": {
+    "score": 35,
+    "matched": [
+      "PCB Design Engineer",
+      "Hyderabad",
+      "PCB"
+    ],
+    "missing": [
+      "3-7 years experience",
+      "Regulatory Compliance",
+      "Technical documentation",
+      "New product development"
+    ],
+    "reason": "Experience mismatch (1 yr vs 3-7 yrs) and core skills focused on firmware not PCB design."
+  },
+  "850919cafc37a3e7cb818dd3afa84e90eca4c7d2a5205be1ed4d97169c788dd9": {
+    "score": 65,
+    "matched": [
+      "Test Engineer",
+      "Gurugram",
+      "0-4 years experience"
+    ],
+    "missing": [
+      "Embedded C",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM",
+      "AUTOSAR",
+      "Linux",
+      "Yocto",
+      "Device Driver",
+      "Bootloader",
+      "PCB",
+      "Altium",
+      "KiCad",
+      "MATLAB",
+      "Simulink",
+      "Verilog",
+      "VHDL",
+      "SystemVerilog",
+      "FPGA",
+      "Python",
+      "Git",
+      "Debugging",
+      "Oscilloscope",
+      "Logic Analyzer"
+    ],
+    "reason": "Job description is generic software testing without explicit embedded/electronics hardware requirements."
+  },
+  "9275383a7709983bb861177f9d818550a0e4ceaa9f56fbe2e0da945f96cf793b": {
+    "score": 30,
+    "matched": [
+      "embedded",
+      "firmware"
+    ],
+    "missing": [
+      "security",
+      "penetration",
+      "3-8 years experience"
+    ],
+    "reason": "Role requires senior experience and security/penetration skills not in candidate profile."
+  },
+  "1d702ddcb48b65cc4d39a561b88cbfd4d23ac9fd0657bdabb92e30f0470be59f": {
+    "score": 45,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "STM32",
+      "ESP32",
+      "ARM Cortex",
+      "UART",
+      "SPI",
+      "I2C",
+      "CAN",
+      "GPIO",
+      "ADC",
+      "PWM"
+    ],
+    "missing": [
+      "Security",
+      "Penetration Testing",
+      "Firmware Security",
+      "3-8 years experience"
+    ],
+    "reason": "Experience mismatch (1 vs 3-8 years) and missing security/penetration skills."
+  },
+  "76d374e9c3284726f5c27086cb871cb32086b88b523bec515087aa73057e20fb": {
+    "score": 25,
+    "matched": [
+      "Embedded",
+      "Firmware"
+    ],
+    "missing": [
+      "Penetration Testing",
+      "Security Testing",
+      "3-8 years experience"
+    ],
+    "reason": "Role requires penetration testing/security expertise and 3-8 years experience; candidate has 1 year embedded development without security background."
   }
 }

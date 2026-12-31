@@ -160,6 +160,13 @@
     "source": "shine",
     "title": "Electronics Embedded Engineer"
   },
+  "0bfa8113bb1cf75a48bc604c0b0e028a4dd62493": {
+    "company": "NTECH IT SOLUTIONS PRIVATE LIMITED",
+    "first_seen": "2026-12-31T09:51:33.234168+00:00",
+    "last_seen": "2026-12-31T09:51:33.234168+00:00",
+    "source": "shine",
+    "title": "Embedded Firmware Engineer - Rtos, Zephyr, Risc-v"
+  },
   "0cab1021316e5416591666e1a6654ba5260cf4bb": {
     "company": "call 2 connect pvt ltd",
     "first_seen": "2026-12-24T09:15:04.057423+00:00",
@@ -195,12 +202,26 @@
     "source": "shine",
     "title": "Rapid Growth Processing Firm Electronics Engineer (Chennai)"
   },
+  "0e8f74c92c2ac35d7f34cabeab8aa1545c0597fe": {
+    "company": "Weekday",
+    "first_seen": "2026-12-31T09:51:33.234168+00:00",
+    "last_seen": "2026-12-31T09:51:33.234168+00:00",
+    "source": "shine",
+    "title": "PCB Design Engineer"
+  },
   "0e9ccc6436783c26bf8afd5601de499421c3b1e8": {
     "company": "NTECH IT SOLUTIONS PRIVATE LIMITED",
     "first_seen": "2026-12-25T20:05:08.433947+00:00",
     "last_seen": "2026-12-25T20:05:08.433947+00:00",
     "source": "shine",
     "title": "Hardware Engineer - Board Design, Hardware Validation, Embedded Hardware"
+  },
+  "0f9e439974e1467e3ba442e61067996d0f5b74c2": {
+    "company": "Montek Tech Services Pvt Ltd",
+    "first_seen": "2026-12-31T09:51:33.234168+00:00",
+    "last_seen": "2026-12-31T09:51:33.234168+00:00",
+    "source": "shine",
+    "title": "Penetration Tester - Penetration Testing, Embedded, Firmware"
   },
   "0fb085ba71b10f83825b8a38f29a8e36eaf213ad": {
     "company": "AUTHENTIC ENCON PRIVATE LIMITED",
@@ -489,6 +510,13 @@
     "source": "shine",
     "title": "Hardware Design Engineer - BMS"
   },
+  "21ac2ed9a150ed8f0f7aee59595f62a4175e47e8": {
+    "company": "Montek Tech Services Pvt Ltd",
+    "first_seen": "2026-12-31T09:51:33.234168+00:00",
+    "last_seen": "2026-12-31T09:51:33.234168+00:00",
+    "source": "shine",
+    "title": "Embedded Security Engineer - Penetration, Firmware"
+  },
   "22bc42c9ad3d7afd54f91912056114a04c9286b9": {
     "company": "Philips",
     "first_seen": "2026-12-17T09:00:53.591377+00:00",
@@ -523,6 +551,13 @@
     "last_seen": "2026-12-16T13:47:48.875368+00:00",
     "source": "shine",
     "title": "Hardware Engineer"
+  },
+  "2506bfe10ab90cb9cbc742b0cc69852eb7a81e14": {
+    "company": "Right Advisors Private Limited",
+    "first_seen": "2026-12-31T09:51:33.234168+00:00",
+    "last_seen": "2026-12-31T09:51:33.234168+00:00",
+    "source": "shine",
+    "title": "Firmware Engineer - Firmware Developer, Embedded C, Microcontroller"
   },
   "2518ff01a2bab8aa1ab5f36b7661521d1ca1c3d7": {
     "company": "Capgemini Engineering",
@@ -2302,6 +2337,13 @@
     "source": "shine",
     "title": "Application Engineer - Power Electronics, Power Quality"
   },
+  "83893619286f09c4d83efae61f0f420259f4583a": {
+    "company": "Indraprastha Institute of Information Technology, Delhi",
+    "first_seen": "2026-12-31T09:51:33.234168+00:00",
+    "last_seen": "2026-12-31T09:51:33.234168+00:00",
+    "source": "shine",
+    "title": "Hardware Integration Engineer"
+  },
   "83e793a65750edb5e67c9a2056c76e605c670208": {
     "company": "Emerson Electric Company India Private Limited",
     "first_seen": "2026-12-25T20:05:08.433947+00:00",
@@ -2322,6 +2364,13 @@
     "last_seen": "2026-12-08T03:56:48.993281+00:00",
     "source": "shine",
     "title": "Jr. Embedded Testing Engineer"
+  },
+  "8539b866b60ae138389a69580d9df87afd3f74e9": {
+    "company": "Clarity Medical",
+    "first_seen": "2026-12-31T09:51:33.234168+00:00",
+    "last_seen": "2026-12-31T09:51:33.234168+00:00",
+    "source": "shine",
+    "title": "PCB Design Engineer"
   },
   "857e9a1e692b6fd892c3f490339b1e65df67a117": {
     "company": "Montek Tech Services Pvt Ltd",
@@ -2686,6 +2735,13 @@
     "last_seen": "2026-12-11T18:43:22.654895+00:00",
     "source": "shine",
     "title": "Hardware Design Engineer - Embedded Design, PCB Designing, PLC Layout"
+  },
+  "9ab9580307c864cc64632cb04eb11ff3a8ea98d9": {
+    "company": "NXP Semiconductors",
+    "first_seen": "2026-12-31T09:51:33.234168+00:00",
+    "last_seen": "2026-12-31T09:51:33.234168+00:00",
+    "source": "shine",
+    "title": "Hardware Design/Test Engineer"
   },
   "9af1a5d4084ddc055b764a6ca42e214587dd266b": {
     "company": "Shine.com",
@@ -3317,6 +3373,13 @@
     "source": "shine",
     "title": "Embedded SW Dev C, C++"
   },
+  "bb08fc36ded8ece136d8e34e04a4a516db33bf49": {
+    "company": "Shine.com",
+    "first_seen": "2026-12-31T09:51:33.234168+00:00",
+    "last_seen": "2026-12-31T09:51:33.234168+00:00",
+    "source": "shine",
+    "title": "PCB Design Engineer - Altium, High Speed Design, DDR"
+  },
   "bb38ea27857caff0731f27eb1746ddac8f376a3f": {
     "company": "Ezone Security",
     "first_seen": "2026-12-06T10:47:38.218318+00:00",
@@ -3512,6 +3575,13 @@
     "last_seen": "2026-12-11T18:43:22.654895+00:00",
     "source": "shine",
     "title": "Embedded Hardware Engineer - PCB, PCB Layout Design, PCB Designing"
+  },
+  "c49fe9964ff98351bdcd341d59be8927c65c66ad": {
+    "company": "Croyance Executive Search Pvt. Ltd.",
+    "first_seen": "2026-12-31T09:51:33.234168+00:00",
+    "last_seen": "2026-12-31T09:51:33.234168+00:00",
+    "source": "shine",
+    "title": "Diploma Electrical/Electronics Engineer - Freshers, Fresher Graduate"
   },
   "c4fec886b2e919689b21635a7f4429a78454b360": {
     "company": "Logitech",
@@ -3863,6 +3933,13 @@
     "source": "shine",
     "title": "Urgent Requirement For PCB Testing Engineer Freshers"
   },
+  "d589cbf64d79d602a50bca37a877087563bc39f5": {
+    "company": "Montek Tech Services Pvt Ltd",
+    "first_seen": "2026-12-31T09:51:33.234168+00:00",
+    "last_seen": "2026-12-31T09:51:33.234168+00:00",
+    "source": "shine",
+    "title": "Embedded Firmware Security Engineer - Penetration"
+  },
   "d60fa9d0cc57cffb71c0270bed7fbab3ba098b86": {
     "company": "MEEDEN LABS PRIVATE LIMITED",
     "first_seen": "2026-12-17T09:00:53.591377+00:00",
@@ -3939,6 +4016,13 @@
     "last_seen": "2026-12-26T08:59:46.687683+00:00",
     "source": "shine",
     "title": "PCB Layout Engineer"
+  },
+  "dad0924dec1c449a1714ccb255e5abb80a9d7664": {
+    "company": "Socomec",
+    "first_seen": "2026-12-31T09:51:33.234168+00:00",
+    "last_seen": "2026-12-31T09:51:33.234168+00:00",
+    "source": "shine",
+    "title": "Test Engineer"
   },
   "db5ef7acc434b72a0b2b5ba0acd1094e3d8467b7": {
     "company": "Capgemini",
@@ -4583,6 +4667,13 @@
     "last_seen": "2026-12-25T20:05:08.433947+00:00",
     "source": "shine",
     "title": "Software Engineer, Embedded Systems"
+  },
+  "fecf279a76f98ee5a9734688e321bc8a40f4427e": {
+    "company": "MoMAGIC",
+    "first_seen": "2026-12-31T09:51:33.234168+00:00",
+    "last_seen": "2026-12-31T09:51:33.234168+00:00",
+    "source": "shine",
+    "title": "Embedded Firmware Developer - IoT (Fresher)"
   },
   "fee71d62451762d5b04df0492bf4323c7559cfe6": {
     "company": "Z-Crossing Solutions",
