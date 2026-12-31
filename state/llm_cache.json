@@ -3664,5 +3664,58 @@
       "3-8 years experience"
     ],
     "reason": "Role requires penetration testing/security expertise and 3-8 years experience; candidate has 1 year embedded development without security background."
+  },
+  "f3172f8cb52f7a369673f717d0818fd2ecd4f9794a1766d3b424ac1aea4206d8": {
+    "score": 50,
+    "matched": [
+      "PWM",
+      "MATLAB",
+      "Device Driver",
+      "Debugging"
+    ],
+    "missing": [],
+    "reason": "Role requires 3-7 years experience, candidate has only 1 year."
+  },
+  "be9818e7bcdc203860aea3f8b118823a0b46addfcdd49d8067b6e016d4c8eabd": {
+    "score": 35,
+    "matched": [
+      "Embedded Software",
+      "Linux",
+      "C",
+      "C++"
+    ],
+    "missing": [
+      "graphics",
+      "display drivers",
+      "3-7 years experience"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; lacks graphics/display driver expertise."
+  },
+  "ef212fef8c5d878e14d95a36dae0536bf7cbded7cd3eef7e89661a1c883d6be8": {
+    "score": 85,
+    "matched": [
+      "Embedded C",
+      "C",
+      "C++",
+      "Microcontroller",
+      "Embedded Software"
+    ],
+    "missing": [
+      "Energy Management",
+      "Storage Systems"
+    ],
+    "reason": "Role matches embedded software focus with relevant core skills and location preference."
+  },
+  "36350dba029b80a4d0fd9da3832f08de0f17fa75774a234e5d881b55982c476e": {
+    "score": 55,
+    "matched": [
+      "Embedded C",
+      "Arduino",
+      "debugging"
+    ],
+    "missing": [
+      "assembly language"
+    ],
+    "reason": "Experience requirement (3-7 years) exceeds candidate's 1 year; role is technician-level."
   }
 }
